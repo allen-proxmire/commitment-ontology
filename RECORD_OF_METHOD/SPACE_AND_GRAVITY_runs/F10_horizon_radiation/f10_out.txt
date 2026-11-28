@@ -1,0 +1,15 @@
+horizon cases: b from -1.5 (inside) to -0.5 (outside)
+kappa 0.020  omega/kappa 0.25  k0 0.0100 | predicted 1.7901e-01  measured 1.7894e-01  ratio 1.000 | norm check 1.000000  inside 1.000  mean |k| 2.30  t 9000  near 4.6e-07 seam 4.5e-12 
+kappa 0.020  omega/kappa 0.50  k0 0.0200 | predicted 4.4271e-02  measured 4.4234e-02  ratio 0.999 | norm check 1.000000  inside 1.000  mean |k| 2.31  t 5000  near 2.0e-08 seam 2.8e-20 
+kappa 0.020  omega/kappa 1.00  k0 0.0400 | predicted 2.0108e-03  measured 2.0049e-03  ratio 0.997 | norm check 1.000000  inside 1.000  mean |k| 2.32  t 5000  near 1.1e-08 seam 1.3e-31 
+kappa 0.020  omega/kappa 2.00  k0 0.0801 | predicted 3.7635e-06  measured 3.7045e-06  ratio 0.984 | norm check 1.000000  inside 1.000  mean |k| 2.35  t 5000  near 6.7e-09 seam 7.5e-30 
+/home/claude/commitment-ontology/RECORD_OF_METHOD/SPACE_AND_GRAVITY_runs/F8_horizon_radiation/f8_run.py:26: RuntimeWarning: overflow encountered in exp
+  pred=np.sum(wk/(np.exp(2*np.pi*omk/kap)+1))
+kappa 0.010  omega/kappa 0.25  k0 0.0050 | predicted 1.8833e-01  measured 1.8308e-01  ratio 0.972 | norm check 1.000000  inside 0.999  mean |k| 2.30  t 9000  near 3.9e-04 seam 1.7e-09 NOT A TEST
+kappa 0.010  omega/kappa 0.50  k0 0.0100 | predicted 5.3318e-02  measured 5.3294e-02  ratio 1.000 | norm check 1.000000  inside 1.000  mean |k| 2.31  t 9000  near 9.9e-07 seam 4.5e-12 
+kappa 0.010  omega/kappa 1.00  k0 0.0200 | predicted 2.5283e-03  measured 2.5267e-03  ratio 0.999 | norm check 1.000000  inside 1.000  mean |k| 2.31  t 5500  near 3.4e-09 seam 1.5e-20 
+kappa 0.010  omega/kappa 2.00  k0 0.0400 | predicted 4.7392e-06  measured 4.7222e-06  ratio 0.996 | norm check 1.000000  inside 1.000  mean |k| 2.32  t 5250  near 4.6e-08 seam 9.6e-32 
+control: b from -0.9 to -0.5, no horizon
+gradient 0.008  omega/gradient 0.25 | measured 6.535e-04 | inside 0.998  t 9000 near 7.4e-04 seam 6.1e-05
+gradient 0.008  omega/gradient 1.00 | measured 2.177e-11 | inside 1.000  t 6000 near 7.0e-09 seam 3.2e-13
+F8 FAIL

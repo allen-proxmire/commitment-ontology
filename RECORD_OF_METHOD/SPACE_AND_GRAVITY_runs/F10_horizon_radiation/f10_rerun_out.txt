@@ -1,0 +1,2 @@
+horizon, kappa 0.010, omega/kappa 0.25 | predicted (thermal) 1.7889e-01  measured 1.7887e-01  ratio 1.000 | inside 1.000  mean |k| 2.30  t 20000  near 5.8e-07 seam 1.8e-06
+control (b from -0.9 to -0.5), gradient 0.008, omega/gradient 0.25 | predicted (thermal) 1.8232e-01  measured 1.2250e-05  ratio 0.000 | inside 1.000  mean |k| 0.02  t 20000  near 6.7e-06 seam 2.9e-06

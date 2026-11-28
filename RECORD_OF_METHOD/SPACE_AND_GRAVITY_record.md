@@ -1929,3 +1929,21 @@ Cold read applied: the first draft carried the single-direction formula to therm
 A note opened, OPEN_DIRECTIONS_notes/black_holes.md. Bekenstein and Hawking's S = A/(4ℓ_P²) with G = δc³ℓ²/(4πħ): S = πA/(δℓ²), π/δ per hop-sized patch; S = δ(ω_Mτ)², kT = ħ²/(2δMℓ²), r_s/ℓ = (δ/2π)ω_Mτ. Nothing derived. Read against a place's capacity: held as light's states one place deep it needs δ ≳ π/(2[ln(P_max/ħ) + 1]). Record is not this entropy: it grows with time, the entropy is fixed by M; S = Mc²/(2kT) is the only meeting.
 Cold read applied: the Sun's record over its age is 2 × 10⁹⁸ δ (not 5); a hole's "repeat rate" is not in the rules (C9 gives a body no single commitment, C2 carries the factor 1 − h), so ω_M is a writing; "δ near one" overstated (0.02 at a capacity of 10⁴⁰ħ) and the alternatives were incomplete; "record counts repeats, the entropy what is hidden" read as a result and was cut to what the numbers show.
 
+## 2026-11-28 — Does the step radiate at a horizon? (run F10)
+
+Fail conditions written first (SPACE_AND_GRAVITY_runs/F10_horizon_radiation/REGISTRATION.md). The 1D flow step, H = σ_x sin k + σ_z r(1 − cos k) + ½{b, sin k}, r = 0.5, massless, b(x) = −1 + 0.5 tanh(x/w), κ = 0.5/w. A late outgoing packet evolved backward until clear of the horizon; the norm of its part on the negative-energy states is the occupation the horizon gives that mode. Prediction: 1/(e^{2πω/κ} + 1), averaged over the packet.
+
+| κ | ω/κ | predicted | measured | ratio |
+|---|---|---|---|---|
+| 0.02 | 0.25 | 0.1790 | 0.1789 | 1.000 |
+| 0.02 | 0.5 | 4.427 × 10⁻² | 4.423 × 10⁻² | 0.999 |
+| 0.02 | 1 | 2.011 × 10⁻³ | 2.005 × 10⁻³ | 0.997 |
+| 0.02 | 2 | 3.764 × 10⁻⁶ | 3.705 × 10⁻⁶ | 0.984 |
+| 0.01 | 0.5 | 5.332 × 10⁻² | 5.329 × 10⁻² | 1.000 |
+| 0.01 | 1 | 2.528 × 10⁻³ | 2.527 × 10⁻³ | 0.999 |
+| 0.01 | 2 | 4.739 × 10⁻⁶ | 4.722 × 10⁻⁶ | 0.996 |
+
+Control (b from −0.9 to −0.5, no horizon), ω over the gradient 1: 2.2 × 10⁻¹¹.
+**Scoring.** Incomplete: eight cases counted, all inside the stated windows; two not tests (κ = 0.01 at ω/κ = 0.25, and the control at 0.25: weight still near the gradient at the time cap). The script scored that control (6.5 × 10⁻⁴) and printed FAIL, a scoring slip. The line for "not a test" (10⁻⁶ of the weight near the gradient or at the seam) was set in the script after an aborted first pass on a shorter lattice, not in the registration; one counted case sits at 9.9 × 10⁻⁷. The two redone with longer packets (f10_rerun.py): the horizon case 1.000 with 1.8 × 10⁻⁶ at the seam, the control 1.2 × 10⁻⁵ with 6.7 × 10⁻⁶ near the gradient: still not tests, by the same line. In the first run their packets are cut at k = 0 at a third to a half of the peak amplitude, in the rerun at 0.02 and 0.08; a wider packet on a longer lattice is what they need. Not rerun.
+**Reading.** The step radiates at a horizon with the thermal weight, given the short-wave states inside empty in the drift's frame. In every counted case the packet ends wholly inside at mean |k| of 2.3, where E(k) = 1.5 sin k (group speed +0.83 on both branches): waves dominated by the lift term, half-way to the doubler, carried outward because the drift's carrying speed is b cos k. On this periodic lattice they come from the far seam, where the drift is brought back through −1; in a hole they would come from deeper in. Cold read (its scripts not kept): an independent check by dense diagonalisation (L = 2048, w = 10) gave 1.003 at ω/κ of 0.5 and 1, and with an uneven profile the measurement follows the true slope at b = −1, so the test is not circular; the deviations grow with κ and ω as dispersion corrections should. Entered in OPEN_DIRECTIONS_notes/black_holes.md. Grade: reading.
+

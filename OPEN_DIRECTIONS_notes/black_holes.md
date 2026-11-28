@@ -26,6 +26,16 @@ If the entropy is held on the horizon's places, each patch holds π/δ: about 3 
 
 A body in weak field lays down record at δMc² (C3, C4; appendix §2), δMc²t/ħ quanta in a time t, without limit: for the Sun over its age about 2 × 10⁹⁸ δ, against 10⁷⁷ for the entropy of a hole of the Sun's mass. Record grows with time; the entropy is fixed by M (reading). The two meet only in the identity S = Mc²/(2kT): the entropy is the record laid down in a time ħ/kT, divided by 2δ.
 
+## Radiation at a horizon (run F10)
+
+Matter's step, read as a field with its negative-energy states filled (C6), on a drift with a horizon: the one-dimensional step with the drift entered as in the horizon runs, massless, a model horizon and not a whole hole. An outgoing mode of frequency ω comes out occupied by
+
+$$n(\omega)=\frac{1}{e^{2\pi\omega/\kappa}+1},\qquad kT=\frac{\hbar\kappa}{2\pi},$$
+
+κ the drift's slope at the horizon: the standard thermal weight for a fermion. Measured at 0.984 to 1.000 of it in the seven horizon cases counted (κ of 0.02 and 0.01 c/ℓ, ω/κ from 0.25 to 2), and 2 × 10⁻¹¹ with no horizon ([`F10_horizon_radiation`](../RECORD_OF_METHOD/SPACE_AND_GRAVITY_runs/F10_horizon_radiation/)).
+
+*The condition.* Followed back, the outgoing mode comes from inside the horizon: waves about 2.7 hops long travelling outward. With the drift entered as ½{b, sin k} its carrying speed is b cos k, which reverses beyond k = π/2, so waves shorter than four hops are carried outward by an inward drift and for them the horizon is none. Given those states empty in the drift's frame, the thermal occupation follows; what sets their state lies deeper in. One mode's occupation; no flux and no correlations computed. Grade: reading.
+
 ## Open
 
-Where the entropy is held, and whether CO's count of anything gives the quarter of the area. Whether the step radiates at a horizon. What becomes of the record of what fell in. The centre.
+Where the entropy is held, and whether CO's count of anything gives the quarter of the area. The state of the short waves inside a hole, on which the radiation rests. What becomes of the record of what fell in. The centre.

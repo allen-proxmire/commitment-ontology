@@ -1,0 +1,3 @@
+horizon cases: b from -1.5 (inside) to -0.5 (outside)
+kappa 0.020  omega/kappa 0.25  k0 0.0100 | predicted 1.7654e-01  measured 1.7649e-01  ratio 1.000 | norm check 1.000000  inside 0.176  mean |k| 0.02  t 17500  near 8.8e-10 seam 9.9e-01 NOT A TEST
+kappa 0.020  omega/kappa 0.50  k0 0.0200 | predicted 4.3229e-02  measured 4.3192e-02  ratio 0.999 | norm check 1.000000  inside 1.000  mean |k| 2.31  t 6500  near 3.0e-10 seam 4.4e-09 
