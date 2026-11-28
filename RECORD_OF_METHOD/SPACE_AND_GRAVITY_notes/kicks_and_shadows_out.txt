@@ -1,0 +1,9 @@
+true place 1.30 wavelengths; start spread 2.00
+case A,   1000 arrivals: mean -0.103, spread 1.9593 wavelengths
+case A,  10000 arrivals: mean +0.620, spread 1.8431 wavelengths
+case A, 100000 arrivals: mean +0.876, spread 1.2370 wavelengths
+case B,   1000 arrivals: mean +0.100, spread 1.4827 wavelengths
+case B,  10000 arrivals: mean +1.272, spread 0.0562 wavelengths
+case B, 100000 arrivals: mean +1.304, spread 0.0141 wavelengths
+case B against 1/sqrt(F n) with F = (eps k)^2 / 2 per arrival: 0.0142 at n = 100000 (the toy's own F is about 4% lower)
+in scattered quanta (n_sc = eps^2 n): spread = (lambda / 2 pi) sqrt(2 / n_sc)
