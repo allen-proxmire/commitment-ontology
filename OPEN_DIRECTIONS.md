@@ -1,6 +1,6 @@
 # Open directions
 
-What is open, each with its status and what it would take. Status words: candidate (proposed, open to reversal), posited (decided, not derived), shape (a form without a rule), silence (the rules do not speak). Every route tried is in [`RECORD_OF_METHOD/`](RECORD_OF_METHOD/); longer notes are in [`OPEN_DIRECTIONS_notes/`](OPEN_DIRECTIONS_notes/): how patterns combine; dark matter, and matter over antimatter; the frame with loops.
+What is open, each with its status and what it would take. Status words: candidate (proposed, open to reversal), posited (decided, not derived), shape (a form without a rule), silence (the rules do not speak). Every route tried is in [`RECORD_OF_METHOD/`](RECORD_OF_METHOD/); longer notes are in [`OPEN_DIRECTIONS_notes/`](OPEN_DIRECTIONS_notes/): how patterns combine; dark matter, and matter over antimatter; the frame with loops; black holes.
 
 ## Space and gravity
 
