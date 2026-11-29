@@ -1,0 +1,1 @@
+control: b -0.9 to -0.5, gradient 0.008, omega/gradient 1 | measured 2.193e-11 | norm 1.000000 inside 1.000 mean x -352 mean |k| 0.08 t 5850 near 8.4e-08 seam 3.2e-13 edge 6.3e-29

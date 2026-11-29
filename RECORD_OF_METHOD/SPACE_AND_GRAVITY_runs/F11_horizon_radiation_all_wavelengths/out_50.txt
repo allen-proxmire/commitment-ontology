@@ -1,0 +1,3 @@
+kappa 0.010 omega/kappa 0.50 k0 0.0100 | predicted 5.3320e-02 measured 5.3305e-02 ratio 1.000 | norm 1.000000 inside 0.000 mean x 7277 mean |k| 2.24 t 14000 near 4.0e-07 seam 4.5e-08 edge 3.0e-28 
+kappa 0.010 omega/kappa 1.00 k0 0.0200 | predicted 2.5291e-03 measured 2.5290e-03 ratio 1.000 | norm 1.000000 inside 0.000 mean x 1658 mean |k| 2.24 t 5300 near 7.4e-08 seam 2.0e-20 edge 1.0e-28 
+kappa 0.010 omega/kappa 2.00 k0 0.0400 | predicted 4.7381e-06 measured 4.7378e-06 ratio 1.000 | norm 1.000000 inside 0.000 mean x 1659 mean |k| 2.22 t 5250 near 6.4e-08 seam 2.7e-28 edge 1.0e-28 
