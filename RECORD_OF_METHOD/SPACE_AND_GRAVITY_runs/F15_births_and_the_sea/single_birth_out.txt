@@ -1,0 +1,7 @@
+ring of 400 places; with no rearranging the born place (sz = -1 filled, old places as they were) leaves 1.015
+  reach  1: least energy left 1.415e-02
+  reach  2: least energy left 1.340e-03  (falls by 10.6 per doubling of the reach: power 3.40)
+  reach  4: least energy left 2.162e-04  (falls by 6.2 per doubling of the reach: power 2.63)
+  reach  8: least energy left 3.241e-05  (falls by 6.7 per doubling of the reach: power 2.74)
+  reach 16: least energy left 4.630e-06  (falls by 7.0 per doubling of the reach: power 2.81)
+  reach 32: least energy left 6.169e-07  (falls by 7.5 per doubling of the reach: power 2.91)

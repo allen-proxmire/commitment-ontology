@@ -1,0 +1,7 @@
+own state            pairs per born place 0.526, energy left per born place 1.059 hbar c / l
+mean of neighbours   pairs per born place 0.152, energy left per born place 0.319 hbar c / l
+copy                 pairs per born place 0.240, energy left per born place 0.490 hbar c / l
+l = 6.5 l_P: hbar c / l^4 = 2.6e+110 J/m^3; births 3H per place per unit time, each leaving eps hbar c/l per kind, n kinds:
+     steady density (3/4) n eps hbar c / l^4; to stay under the microwave background (4.2e-14 J/m^3): n eps < 2.2e-124; with eps = 0.32 (mean of neighbours), one kind: 8e+118 times the critical density
+l = 10.0 l_P: hbar c / l^4 = 4.6e+109 J/m^3; births 3H per place per unit time, each leaving eps hbar c/l per kind, n kinds:
+     steady density (3/4) n eps hbar c / l^4; to stay under the microwave background (4.2e-14 J/m^3): n eps < 1.2e-123; with eps = 0.32 (mean of neighbours), one kind: 1e+118 times the critical density
