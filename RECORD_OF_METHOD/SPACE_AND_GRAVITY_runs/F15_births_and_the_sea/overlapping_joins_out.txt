@@ -1,0 +1,15 @@
+joining time 8: one join alone leaves 3.177e-02
+    16 joins on random links, starts spread over 2T (about 1 others under way within reach): 3.169e-02 per born place, 1.00 of one alone
+    40 joins on random links, starts spread over 2T (about 2 others under way within reach): 3.103e-02 per born place, 0.98 of one alone
+    80 joins on random links, starts spread over 2T (about 4 others under way within reach): 3.098e-02 per born place, 0.98 of one alone
+   every fourth link at once, all together: 3.281e-02 per born place, 1.03 of one alone
+joining time 16: one join alone leaves 2.778e-03
+    16 joins on random links, starts spread over 2T (about 2 others under way within reach): 2.834e-03 per born place, 1.02 of one alone
+    40 joins on random links, starts spread over 2T (about 4 others under way within reach): 2.681e-03 per born place, 0.96 of one alone
+    80 joins on random links, starts spread over 2T (about 8 others under way within reach): 2.866e-03 per born place, 1.03 of one alone
+   every fourth link at once, all together: 4.525e-03 per born place, 1.63 of one alone
+joining time 32: one join alone leaves 6.376e-04
+    16 joins on random links, starts spread over 2T (about 3 others under way within reach): 6.712e-04 per born place, 1.05 of one alone
+    40 joins on random links, starts spread over 2T (about 8 others under way within reach): 7.367e-04 per born place, 1.16 of one alone
+    80 joins on random links, starts spread over 2T (about 16 others under way within reach): 7.332e-04 per born place, 1.15 of one alone
+   every fourth link at once, all together: 2.448e-03 per born place, 3.84 of one alone

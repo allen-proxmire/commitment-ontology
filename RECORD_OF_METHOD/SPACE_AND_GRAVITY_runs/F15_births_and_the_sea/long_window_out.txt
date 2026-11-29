@@ -1,0 +1,5 @@
+T = 16, 80 joins on a ring of 160; one alone 2.7782e-03
+  starts spread over 0 T: per born place, of one alone: 2.12 2.13 2.19  (mean 2.15)
+  starts spread over 2 T: per born place, of one alone: 0.98 0.97 1.05  (mean 1.00)
+  starts spread over 4 T: per born place, of one alone: 0.94 0.92 0.99  (mean 0.95)
+  starts spread over 8 T: per born place, of one alone: 0.94 0.94 0.92  (mean 0.93)
