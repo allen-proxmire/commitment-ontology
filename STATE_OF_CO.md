@@ -79,7 +79,7 @@ Einstein's value, twice Newton's. This needs one number fixed by measurement: γ
 
 ## The universe
 
-**The beginning.** All the first possibility in a few places: every place overfilled, so everything commits at once. Those events spread possibility into new places until every place is below the limit and the rush stops. That rapid making of places looks like inflation, with its own end. This is a shape only: no numbers yet for how long it lasted or the ripples it left.
+**The beginning.** All the first possibility in a few places: every place overfilled, so everything commits at once. Those events spread possibility into new places until every place is below the limit and the rush stops. That rapid making of places looks like inflation, with its own end, but short: about 6 e-folds, a growth of a few hundred times in length, against inflation's 60 e-folds. This is a shape only: no numbers yet for the ripples it left.
 
 **Expansion.** New places appear in empty regions at a steady chance per place. That steady chance is the cosmological constant, Λ, which drives the accelerating expansion. Its value comes from data. Newton's law on a growing shell gives the expansion rate H of the matter and radiation eras (Friedmann's equation):
 
@@ -97,11 +97,11 @@ $$p=\left|\sqrt{p_1}\,e^{i\theta_1}+\sqrt{p_2}\,e^{i\theta_2}\right|^2 .$$
 
 $$U=e^{-i\tau_f H},\quad H=\sum_j \alpha_j\sin k_j+\beta\Big(m+r\sum_j(1-\cos k_j)\Big),\quad r=\tfrac12 .$$
 
-At long wavelengths this is Dirac's equation: the electron, with spin ½. A lattice also carries extra copies of each particle. The small extra term (the r term) makes them enormously heavy, at the hop scale. They must not be particles: as particles they would fall at about 0.6 of matter's rate. Treating their weight as not-matter is a choice.
+At long wavelengths this is Dirac's equation: the electron, with spin ½. A lattice also carries extra copies of each pattern. The small extra term (the r term) makes them enormously heavy, at the hop scale. They must not be particles: as particles they would fall at about 0.6 of matter's rate. Treating their weight as not-matter is a choice.
 
 **The moving clock.** A pattern's hops are shared between ticking and travelling, so a moving clock ticks slower: time dilation.
 
-**Charge and light.** A relation also carries which way possibility passed. Its field equations are Maxwell's. Charge is a sign a pattern carries; the antiparticle is the same pattern with the sign reversed. The strength of the force, 1/137, comes from data.
+**Charge and light.** A relation also carries which way possibility passed. Its field equations are Maxwell's. Charge is a sign a pattern carries; the antipattern is the same pattern with the sign reversed. The strength of the force, 1/137, comes from data.
 
 **Atoms.** With two patterns, the standard two-body constructions give helium, positronium and hydrogen's 21 cm line.
 
@@ -109,7 +109,7 @@ At long wavelengths this is Dirac's equation: the electron, with spin ½. A latt
 
 **No collapse.** A pattern left alone is never resolved, however big. Resolution needs an engagement: a contact whose chain reaches N quanta. N is a constant of CO's own, set only by experiment; present data say N is at least about 50.
 
-**The nucleus.** "Colour" is the name physics gives the strong force's charge. In CO there are two kinds of matter pattern as far as colour goes: the electron's, and the quark's. A quark comes in three states, the three colours, which are like three directions an arrow can point in a small inner space that has nothing to do with ordinary space. Only colour-neutral combinations are seen: a quark with an antiquark, or three quarks together. The three is chosen to match measurement. With that, and the colour field's strength put in by hand as in standard physics, confinement and the proton's mass follow by matching to lattice QCD (the standard computer simulations of the strong force). The quark masses and charges are not supplied.
+**The nucleus.** "Colour" is the name physics gives the strong force's charge. In CO there are two kinds of matter pattern as far as colour goes: the electron's, and the quark's. A quark comes in three states, the three colours, which are like three directions an arrow can point in a small inner space that has nothing to do with ordinary space. Only colour-neutral combinations are seen: a quark with an antiquark, or three quarks together. The three is chosen to match measurement. With that, and the colour field's strength put in by hand as in standard physics, confinement and the proton's mass follow by matching to lattice QCD (the standard computer simulations of the strong force). The quark masses go in as measured, as in the standard theories; the quark charges are not supplied.
 
 ## Where it stands
 
@@ -117,12 +117,13 @@ At long wavelengths this is Dirac's equation: the electron, with spin ½. A latt
 
 **What it borrows.** Many results come through known theorems and constructions; where a rule was a choice, the result is a reconstruction, not a derivation. The quark and lepton masses and 1/137 go in as measured, as they do in the standard theories; the weak force is not yet in.
 
-**Its weakest point.** The lattice picks a rest frame (this comes with the grid, the stand-in; whether a web without such a frame is free of what follows is open). Once quantum corrections come in, different particles could get slightly different top speeds unless those speeds are set equal by hand. The tuning is kept in the stand-in on purpose: the same frame is what makes the photon and neutrino tests possible, and the only known way out would remove the photon test (and, in one form, the neutrino test). So it stands at tree level: the simplest level, before those quantum corrections.
+**Its weakest point.** The lattice picks a rest frame (this comes with the grid, the stand-in; whether a web without such a frame is free of what follows is open). Once quantum corrections come in, different kinds of pattern could get slightly different top speeds unless those speeds are set equal by hand. The tuning is kept in the stand-in on purpose: the same frame is what makes the photon and neutrino tests possible, and the only known way out would remove the photon test (and, in one form, the neutrino test). So it stands at tree level: the simplest level, before those quantum corrections.
 
-**How it could be tested.** Three ways, each in [`ONE_PAGE.md`](ONE_PAGE.md) and [`TESTS_FOR_EXPERIMENTERS/`](TESTS_FOR_EXPERIMENTERS/):
+**How it could be tested.** Four ways, each in [`ONE_PAGE.md`](ONE_PAGE.md) and [`TESTS_FOR_EXPERIMENTERS/`](TESTS_FOR_EXPERIMENTERS/):
 - Gravity should never entangle two masses.
 - The number N should be the same in every system.
 - Very high-energy photons should split into electron pairs above a ceiling (a test of the grid, not of CO's core: it needs the web to have a rest frame of its own, as the grid has): roughly 9–16 PeV (peta-electronvolts) at the present candidate bound, higher if the hop is smaller, and the same for every source in a given direction. The highest seen so far is 3.7 PeV.
+- Very high-energy neutrinos crossing the Earth should change kind slightly more than standard physics says, more so at higher energy (candidate; on the same condition as the photon test). IceCube sees none yet, which bounds the hop at about 10⁻³² m.
 
 **Relatives.** Causal sets; energetic causal sets (Cortês and Smolin); lattice fermions and quantum walks; event-based quantum theory (Haag, Blanchard–Jadczyk); quantum graphity; loop quantum gravity.
 

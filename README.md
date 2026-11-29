@@ -3,7 +3,7 @@
 CO is an ontology with two primitives, possibility and commitment. 
 - *Possibility* sits at places on a network and moves between related places; it is never made or lost in passing.
 - A *commitment* is an irreversible event that engages possibility.
-Time is the count of commitments, matter is what keeps re-committing, and gravity is the pull toward where commitments run slow. From these it reaches gravity and, largely by identification with known constructions, quantum mechanics up to 1930 for a fixed number of particles.
+Time is the count of commitments, matter is what keeps re-committing, and gravity is the pull toward where commitments run slow. From these it reaches gravity and, largely by identification with known constructions, quantum mechanics up to 1930 for a fixed number of patterns (pair creation by identification, candidate).
 
 The network is computed on as a cubic lattice. The lattice is a stand-in for the web of relations, the simplest web to compute on; what needs the lattice itself is listed in [`ONE_PAGE.md`](ONE_PAGE.md).
 
@@ -14,7 +14,7 @@ It is incomplete, and says where.
 **What goes in.**
 - The two primitives and their qualities, P1–P8 and C1–C9, each posited or candidate ([`TECHNICAL_APPENDIX.md`](TECHNICAL_APPENDIX.md)).
 - Four constants of CO's own: δ (sets gravity's strength), P_max (a place's capacity), Λ (the birth chance of new places: the cosmological constant) and N (the stopping number for measurement).
-- Matter's step: how a pattern moves on the network each tick, one tick of the lattice Dirac flow with a Wilson term, a small term that keeps the lattice's extra particle copies heavy (chosen, candidate; r = ½ posited).
+- Matter's step: how a pattern moves on the network each tick, one tick of the lattice Dirac flow with a Wilson term, a small term that keeps the lattice's extra pattern copies heavy (chosen, candidate; r = ½ posited).
 - Measured values: G, c, ħ, 1/137, the quark and lepton masses (inputs here, as they are in the standard theories).
 - From quantum mechanics: the Born rule as an identification, Lüders conditioning, the joint law of an entangled pair, an interaction's coupling and pointer basis.
 - For gravity beyond linear order: no backdrop at every order, locality, two derivatives, Lorentz-invariant interactions, the metric identification.

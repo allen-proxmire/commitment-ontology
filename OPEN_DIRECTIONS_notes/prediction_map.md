@@ -18,11 +18,11 @@ With straight light, photons split into an electron pair above E_th = C√(mₑc
 
 ## 3. No entanglement through gravity alone
 
-Amounts are classical, so gravity cannot entangle two masses (the falsifier; shared with semiclassical gravity). Gravity-mediated entanglement experiments (the Bose and Marletto–Vedral proposals) test it directly. **Grade: candidate** (shared with other classical-gravity models; consistent with Page and Geilker 1981). CO's own refinement, that gravity's source follows a body's engagements rather than its unresolved state, separates it from mean-field (Schrödinger–Newton) gravity only for unengaged superpositions; a number for a concrete set-up is owed.
+Amounts are classical, so gravity cannot entangle two masses (the falsifier; shared with semiclassical gravity). Gravity-mediated entanglement experiments (the Bose and Marletto–Vedral proposals) test it directly. **Grade: candidate** (shared with other classical-gravity models; consistent with Page and Geilker 1981). CO's own refinement, that gravity's source follows a body's engagements rather than its unresolved state, separates it from mean-field (Schrödinger–Newton) gravity for unengaged superpositions and for a monitored oscillator's self-gravity line (below); a number for an isolated superposed mass is open.
 
 ## 4. A stopping number for measurement
 
-N is a constant set only by experiment (N ≳ 50 under the stated readings). The prediction is a form: as the coupling to a channel falls, the breadth of loss should stop shrinking once the chain needed to reach N quanta stops forming. **Grade: shape** (the value free; the observable to plateau needs naming).
+N is a constant set only by experiment (N ≳ 50 under the stated readings). The prediction is a form: as the coupling to a channel falls, the breadth at echo loss, in quanta, should stop growing at the same N in every system ([the test](../TESTS_FOR_EXPERIMENTERS/stopping_number_echo.md)). **Grade: shape** (the value free).
 
 ## Not predictions (agreement only, or below every test)
 

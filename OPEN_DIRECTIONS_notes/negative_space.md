@@ -1,5 +1,7 @@
 # Negative space: what the open items wait on (12 Nov 2026)
 
+*A snapshot of 12 Nov. Since then: the doublers are not particles (needed); D checked on the step in weak fields (F1–F5); E reduced at weak field (E1); the tuning chosen.*
+
 The idea: physics has a true shape underneath. Each result chips the block, and the hollows that keep reappearing under separate open items show where the next constraint has to land. This note lays every open item in `OPEN_DIRECTIONS.md` against the missing pieces it waits on, and counts.
 
 ## The missing pieces
@@ -179,4 +181,4 @@ Pieces now: C9 (colour, candidate); B2 + C + H merged as the electroweak block, 
 - **The gravity sector's lattice debts:** E (the nonlinear cost on the lattice carriers) and D (the walk on the curved network).
 - **K**, the vacuum energy.
 
-The frame problem is tuned. Colour, the nucleon and the QED corrections are housed by identification under named conditions. **Where work should go, by the shape:** S is the largest, but it is an import with no CO lead. E and D are CO's own gravity sector, with no external problem attached, and might be climbable with CO's tools. G is CO's cosmology, where C7 and the beginning's numbers already stand.
+The frame problem is tuned. Colour, the nucleon and the QED corrections are housed by identification under named conditions. **Where work should go, by the shape:** S is the largest, but it is an import with no CO handle. E and D are CO's own gravity sector, with no external problem attached, and might be climbable with CO's tools. G is CO's cosmology, where C7 and the beginning's numbers already stand.

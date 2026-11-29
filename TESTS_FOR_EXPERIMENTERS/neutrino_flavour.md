@@ -8,7 +8,7 @@
 
 **Two answers.**
 - *Standard physics:* the oscillation phase between two mass states is Δm²c⁴L/(4Eħc), which fades as energy rises; above a few hundred GeV, ν_μ cross the Earth almost unchanged.
-- *The Commitment Ontology* (a proposed framework in which time is a count of irreversible events, with matter on a lattice of spacing ℓ): a massive particle's top speed on the lattice is raised slightly, by s = ½ r·mcℓ/ħ (r = ½; still below light's). Two neutrino mass states then differ in energy by
+- *The Commitment Ontology* (a proposed framework in which time is a count of irreversible events, with matter on a lattice of spacing ℓ): a massive pattern's (particle's) top speed on the lattice is raised slightly, by s = ½ r·mcℓ/ħ (r = ½; still below light's). Two neutrino mass states then differ in energy by
 
 $$\Delta E=\frac{\Delta m^2c^4}{2E}+E\,\frac{r\,(m_3-m_2)\,c^2}{2E_\ell},\qquad E_\ell=\frac{\hbar c}{\ell}.$$
 

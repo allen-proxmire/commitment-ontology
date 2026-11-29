@@ -1,6 +1,6 @@
 # The frame with loops
 
-**The problem.** CO's matter walks on a lattice with a bounded number of neighbours, and any such lattice picks a frame (Bombelli–Henson–Sorkin 2009; the finite-group argument in the matter record). Gravity's nonlinear rule rests on the same question: Einstein's equations come back by consistent deformation (Wald; Boulanger–Damour–Gualtieri–Henneaux), which assumes Lorentz-invariant interactions. Matter's loops do see it: on a frame-picking lattice they give each species its own top speed at order α/π ≈ 2 × 10⁻³ (Collins et al. 2004, by analogy for QED), against bounds near 5 × 10⁻²⁰. With number change held, CO has no loops yet; nature has them, so the problem is deferred, not avoided.
+**The problem.** CO's matter walks on a lattice with a bounded number of neighbours, and any such lattice picks a frame (Bombelli–Henson–Sorkin 2009; the finite-group argument in the matter record). Gravity's nonlinear rule rests on the same question: Einstein's equations come back by consistent deformation (Wald; Boulanger–Damour–Gualtieri–Henneaux), which assumes Lorentz-invariant interactions. Matter's loops do see it: on a frame-picking lattice they give each species its own top speed at order α/π ≈ 2 × 10⁻³ (Collins et al. 2004, by analogy for QED), against bounds near 5 × 10⁻²⁰. With number change in (C6, the walk read as a field), loops come with it; the frame is kept and the speeds tuned (chosen).
 
 
 ## Technical statement
@@ -9,7 +9,7 @@
 
 E² = p²c_i² + m_i²c_i⁴ + O(p³c²ℓ/ħ),
 
-where the c_i are Coleman and Glashow's dimension-four parametrisation and the p³ term is dimension five (Myers–Pospelov 2003). On CO's palindromic Wilson walk (the earlier step; the flow step keeps the same structure) all species hop on the same network with the same hop rule, so at tree level c_i = c for every species, and the leading Lorentz-violating term is dimension five, a massive pattern outrunning a massless one by s ≈ ½ sin w·mcℓ/ħ (run L1b), which the Crab's PeV electrons bound to ℓ ≲ 3 × 10⁻³² m (with π/4 < w < 3π/8).
+where the c_i are Coleman and Glashow's dimension-four parametrisation and the p³ term is dimension five (Myers–Pospelov 2003). On CO's palindromic Wilson walk (the earlier step; on the flow step a massive pattern no longer outruns light: [`prediction_map.md`](prediction_map.md)) all species hop on the same network with the same hop rule, so at tree level c_i = c for every species, and the leading Lorentz-violating term is dimension five, a massive pattern outrunning a massless one by s ≈ ½ sin w·mcℓ/ħ (run L1b), which the Crab's PeV electrons bound to ℓ ≲ 3 × 10⁻³² m (with π/4 < w < 3π/8).
 
 **The loop problem.** With interactions, self-energies computed with the network as regulator shift each species' limiting speed at dimension four:
 
