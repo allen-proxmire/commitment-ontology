@@ -1,0 +1,1 @@
+half step: kappa 0.0229 omega/kappa 1 | predicted 2.1646e-03 ratio 84.8517 | occupation 1.8367e-01 = outside 3.1651e-03 + inside 0.0000e+00 + not yet born (sz-) 1.8051e-01 ; not yet born sz+ 6.892e-01 | norm 1.000000 | k outside + -0.68 - +1.21, inside +0.00 | t 5750 near 5.9e-08 ends 2.3e-30 
