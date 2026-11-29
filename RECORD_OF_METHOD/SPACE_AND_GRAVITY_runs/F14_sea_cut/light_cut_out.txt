@@ -1,0 +1,17 @@
+(a) one real component, per hop^2:
+   (100): 0.0241 (grid 16, ring 64)  0.0242 (grid 24, ring 128)
+   (110): 0.0279 (grid 16, ring 64)  0.0280 (grid 24, ring 128)
+   (111): 0.0307 (grid 16, ring 64)  0.0307 (grid 24, ring 128)
+(b) light, flux through the severed relations as labels, Gaussian estimate, cut along a lattice plane:
+   alpha = 1/137 : h = 2.441 per hop^2 (mean flux variance 8.69 whole units^2; share of modes with variance < 1/4: 0.003)
+   alpha = 1/60  : h = 2.028 per hop^2 (mean flux variance 3.80 whole units^2; share of modes with variance < 1/4: 0.008)
+   alpha = 1/40  : h = 1.825 per hop^2 (mean flux variance 2.54 whole units^2; share of modes with variance < 1/4: 0.013)
+(c) one severed relation, label entropy + shared-states entropy (and the mean Casimir or variance):
+   U(1)  alpha = 1/55 : 2.04 + 0.00 = 2.04   (3.5)
+   U(1)  alpha = 1/105: 2.37 + 0.00 = 2.37   (6.7)
+   SU(2) alpha = 1/49 : 2.25 + 1.63 = 3.88   (9.1)
+   SU(3) alpha = 1/52 : 4.19 + 4.52 = 8.72   (25.4)
+   SU(2) alpha = 1/25 : 1.92 + 1.29 = 3.21   (4.5)
+   SU(3) alpha = 1/25 : 3.45 + 3.43 = 6.88   (11.7)
+   SU(2) alpha = 1/100: 2.61 + 1.98 = 4.59   (18.8)
+   SU(3) alpha = 1/100: 4.85 + 5.50 = 10.35   (49.7)
