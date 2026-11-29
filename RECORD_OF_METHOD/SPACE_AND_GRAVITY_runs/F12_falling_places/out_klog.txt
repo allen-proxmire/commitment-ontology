@@ -1,0 +1,18 @@
+   t   250 mean x   1593 | + branch weight in k bands (0,pi/2] (pi/2,pi] (-pi,-pi/2] (-pi/2,0]: 1.000 0.000 0.000 0.000 | - branch total 1.03e-16
+   t   500 mean x   1393 | + branch weight in k bands (0,pi/2] (pi/2,pi] (-pi,-pi/2] (-pi/2,0]: 1.000 0.000 0.000 0.000 | - branch total 1.65e-13
+   t   750 mean x   1193 | + branch weight in k bands (0,pi/2] (pi/2,pi] (-pi,-pi/2] (-pi/2,0]: 1.000 0.000 0.000 0.000 | - branch total 9.65e-11
+   t  1000 mean x    994 | + branch weight in k bands (0,pi/2] (pi/2,pi] (-pi,-pi/2] (-pi/2,0]: 1.000 0.000 0.000 0.000 | - branch total 2.09e-08
+   t  1250 mean x    794 | + branch weight in k bands (0,pi/2] (pi/2,pi] (-pi,-pi/2] (-pi/2,0]: 1.000 0.000 0.000 0.000 | - branch total 1.67e-06
+   t  1500 mean x    594 | + branch weight in k bands (0,pi/2] (pi/2,pi] (-pi,-pi/2] (-pi/2,0]: 1.000 0.000 0.000 0.000 | - branch total 4.92e-05
+   t  1750 mean x    396 | + branch weight in k bands (0,pi/2] (pi/2,pi] (-pi,-pi/2] (-pi/2,0]: 0.990 0.004 0.004 0.002 | - branch total 5.41e-04
+   t  2000 mean x    217 | + branch weight in k bands (0,pi/2] (pi/2,pi] (-pi,-pi/2] (-pi/2,0]: 0.908 0.029 0.032 0.028 | - branch total 2.26e-03
+   t  2250 mean x    109 | + branch weight in k bands (0,pi/2] (pi/2,pi] (-pi,-pi/2] (-pi/2,0]: 0.631 0.075 0.109 0.181 | - branch total 3.83e-03
+   t  2500 mean x    122 | + branch weight in k bands (0,pi/2] (pi/2,pi] (-pi,-pi/2] (-pi/2,0]: 0.254 0.071 0.137 0.534 | - branch total 3.33e-03
+   t  2750 mean x    234 | + branch weight in k bands (0,pi/2] (pi/2,pi] (-pi,-pi/2] (-pi/2,0]: 0.048 0.025 0.064 0.860 | - branch total 2.53e-03
+   t  3000 mean x    384 | + branch weight in k bands (0,pi/2] (pi/2,pi] (-pi,-pi/2] (-pi/2,0]: 0.004 0.003 0.011 0.979 | - branch total 2.34e-03
+   t  3250 mean x    543 | + branch weight in k bands (0,pi/2] (pi/2,pi] (-pi,-pi/2] (-pi/2,0]: 0.000 0.000 0.001 0.997 | - branch total 2.33e-03
+   t  3500 mean x    702 | + branch weight in k bands (0,pi/2] (pi/2,pi] (-pi,-pi/2] (-pi/2,0]: 0.000 0.000 0.000 0.998 | - branch total 2.33e-03
+   t  3750 mean x    861 | + branch weight in k bands (0,pi/2] (pi/2,pi] (-pi,-pi/2] (-pi/2,0]: 0.000 0.000 0.000 0.998 | - branch total 2.33e-03
+   t  4000 mean x   1021 | + branch weight in k bands (0,pi/2] (pi/2,pi] (-pi,-pi/2] (-pi/2,0]: 0.000 0.000 0.000 0.998 | - branch total 2.33e-03
+   t  4250 mean x   1180 | + branch weight in k bands (0,pi/2] (pi/2,pi] (-pi,-pi/2] (-pi/2,0]: 0.000 0.000 0.000 0.998 | - branch total 2.33e-03
+logged: kappa 0.0205 omega/kappa 1.00 | predicted 2.2433e-03 measured 2.3300e-03 ratio 1.0386 | norm 1.000000 inside 0.000 mean x 1180 | k on + branch -1.28 (spread 0.01), on - branch +1.22 (spread 0.00) | t 4250 near 1.3e-09 ends 2.0e-26

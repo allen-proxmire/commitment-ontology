@@ -1,0 +1,1 @@
+control: b -0.9 to -0.2, slope 0.0117, omega/slope 1 | measured 4.425e-10 | norm 1.000000 inside 0.018 mean x 2507 | k on + branch -1.25 (spread 0.20), on - branch +0.19 (spread 0.49) | t 7000 near 9.9e-03 ends 6.2e-11

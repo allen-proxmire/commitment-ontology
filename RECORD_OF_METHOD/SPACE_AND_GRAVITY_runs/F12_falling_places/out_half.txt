@@ -1,0 +1,1 @@
+half step: kappa 0.0205 omega/kappa 1.00 | predicted 2.2433e-03 measured 2.3300e-03 ratio 1.0386 | norm 1.000000 inside 0.000 mean x 1180 | k on + branch -1.28 (spread 0.01), on - branch +1.22 (spread 0.00) | t 4250 near 1.3e-09 ends 2.0e-26
