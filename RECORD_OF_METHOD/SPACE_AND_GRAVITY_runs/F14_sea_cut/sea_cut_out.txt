@@ -1,0 +1,12 @@
+r = 0.5, grid  8 x  8 over a quarter of the zone, ring  64: s = 0.3978 per patch
+r = 0.5, grid 12 x 12 over a quarter of the zone, ring  64: s = 0.3980 per patch
+r = 0.5, grid 12 x 12 over a quarter of the zone, ring 128: s = 0.3980 per patch
+r = 0.5, grid 16 x 16 over a quarter of the zone, ring 128: s = 0.3981 per patch
+r = 0.25, grid 12, ring 64: s = 0.5826
+r = 1.00, grid 12, ring 64: s = 0.2207
+r = 0.5 with mass 0.1 per hop, grid 12, ring 64: s = 0.3725
+
+cuts tilted against the lattice, r = 0.5, per unit area (hop^2), per four-component kind
+  (100): 0.3979 (grid 16, ring 64)   0.3981 (grid 24, ring 96)
+  (110): 0.4575 (grid 16, ring 64)   0.4577 (grid 24, ring 96)
+  (111): 0.4960 (grid 16, ring 64)   0.4961 (grid 24, ring 96)

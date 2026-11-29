@@ -22,6 +22,26 @@ These are the standard formulas with G written out. Nothing is derived by them: 
 
 If the entropy is held on the horizon's places, each patch holds π/δ: about 3 at δ = 1 (ℓ = 3.5 ℓ_P), up to 5 × 10⁷ at the lowest δ the photon bound allows and 10⁵ at the neutrino bound's (photon bound needed, neutrino bound candidate; both if the web has the lattice's rest frame). A place filled with light holds about 2[ln(P_max/ħ) + 1] ([`dark_matter.md`](dark_matter.md)), which grows only as the logarithm of the capacity. So, if G's form holds and the entropy is held as light's states one place deep, δ ≳ π/(2[ln(P_max/ħ) + 1]): 0.6 at P_max = 6ħ, 0.02 at 10⁴⁰ħ (the per-place figure is a sketch). Otherwise it is held deeper than one place, or in other states, or not on the horizon's places. Which, is open.
 
+## Held as severed kinship (candidate)
+
+A state of the filled sea (C6) is a pattern spread over many places, its parts kin. A horizon cuts such patterns in two, and the part outside, taken alone, is mixed: the vacuum's entanglement across a surface, which goes as the area over the cutoff squared and has no value without a shortest length. On matter's step it has one. In three dimensions (four components, massless, r = ½, negative-energy states filled) a flat cut severs
+
+$$s = 0.40,\ 0.46,\ 0.50\ \text{per hop}^2\text{ per four-component kind}$$
+
+for a cut along a lattice plane, a face diagonal and a body diagonal ([`F14_sea_cut`](../RECORD_OF_METHOD/SPACE_AND_GRAVITY_runs/F14_sea_cut/)); about 0.45 over all directions. A uniform drift leaves the states filled in its own frame as they are, so a sea falling uniformly through the cut gives the same. At a horizon the drift varies, slowly on the hop scale, and the same is taken to hold to that order (not run).
+
+On this reading the entropy is not a filling of the horizon's places. It lies in the relations that cross the horizon. If all of a hole's entropy is this, the area formula's π/δ per hop² fixes δ by the count n of kinds lighter than the hop scale:
+
+$$\delta=\frac{\pi}{n\,s}\approx\frac{7}{n},\qquad \frac{\ell}{\ell_P}=2\sqrt{n\,s}.$$
+
+With the fermions of the present inventory (eight four-component kinds a generation, three generations, the dark pattern as one): n = 25, δ near 0.3, ℓ near 6.5 ℓ_P; δ ≤ 1 asks for at least seven kinds. Light and the field's own carriers are not counted, and the sign of their share is not settled (Kabat 1995).
+
+*What it would cost.* With δ near 0.3 the photon ceiling stands near 90 to 160 PeV, not the 9 to 16 it has at the candidate neutrino bound, and the neutrino term near 3 × 10⁻³⁰ (normal ordering, lightest near zero), a hundred times under the present reach: neither a near-term test. The stopping number is untouched.
+
+*What it rests on.* The number is the stand-in's: 0.22 to 0.58 as r goes from 1 to ¼ (it counts the lifted states), a quarter between the cut's directions, the free step only. And that severed kinship counts in full toward a hole's entropy is the assumption: where gravity's strength is itself made by the kinds' loops it holds by construction; in CO G has its own origin (δ), so it is a condition on δ, not an identity. The argument is the species bound (Dvali and Solodukhin 2008), on the vacuum's entanglement across a surface (Bombelli, Koul, Lee and Sorkin 1986; Srednicki 1993) and the account of gravity as made by the kinds' loops (Sakharov 1967; Susskind and Uglum 1994; Jacobson 1994); what is put here is s for matter's step and the reading of δ through it.
+
+*The amount.* The step's temperature, kT = ħκ/2π with κ the drift's slope at the horizon (c³/4GM for a hole's drift), fixes the quarter by dS = dE/T, given energy balance dE = c²dM (not run: one mode's occupation, no flux).
+
 ## Record is not this entropy
 
 A body in weak field lays down record at δMc² (C3, C4; appendix §2), δMc²t/ħ quanta in a time t, without limit: for the Sun over its age about 2 × 10⁹⁸ δ, against 10⁷⁷ for the entropy of a hole of the Sun's mass. Record grows with time; the entropy is fixed by M (reading). The two meet only in the identity S = Mc²/(2kT): the entropy is the record laid down in a time ħ/kT, divided by 2δ.
@@ -42,4 +62,4 @@ That the thermal weight survives altered short-wave behaviour, on a lattice incl
 
 ## Open
 
-Where the entropy is held, and whether CO's count of anything gives the quarter of the area. The radiation with places born where the falling ones spread: the one entry tried, which hands the born place a freedom of its own, radiates by itself, horizon or none ([`F13_falling_places_with_births`](../RECORD_OF_METHOD/SPACE_AND_GRAVITY_runs/F13_falling_places_with_births/)). On a uniform row, desk only, a birth can be quiet: the born place copies its neighbours, its two-state part turned to fit the new spacing, the new freedom bringing nothing of its own at long wavelengths, filled in its lowest state; no pairs, with a reach falling as a power of the distance (candidate). At a horizon, and link by link on places spreading unevenly, untried. What becomes of the record of what fell in. The centre.
+Whether a hole's entropy is the sea's severed kinship in full, and what light and the field's carriers add to it. The radiation with places born where the falling ones spread: the one entry tried, which hands the born place a freedom of its own, radiates by itself, horizon or none ([`F13_falling_places_with_births`](../RECORD_OF_METHOD/SPACE_AND_GRAVITY_runs/F13_falling_places_with_births/)). On a uniform row, desk only, a birth can be quiet: the born place copies its neighbours, its two-state part turned to fit the new spacing, the new freedom bringing nothing of its own at long wavelengths, filled in its lowest state; no pairs, with a reach falling as a power of the distance (candidate). At a horizon, and link by link on places spreading unevenly, untried. What becomes of the record of what fell in. The centre.
