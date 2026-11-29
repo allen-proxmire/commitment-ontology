@@ -2,6 +2,18 @@
 
 Open. What a birth must do to the filled states of matter's step (C6), given that the universe is cold. Runs and sums: [`RECORD_OF_METHOD/SPACE_AND_GRAVITY_record.md`](../RECORD_OF_METHOD/SPACE_AND_GRAVITY_record.md), entries of 2026-11-28 and 2026-11-29.
 
+## In plain words
+
+Empty space is not nothing. The field matter is made of sits in its calmest state everywhere, and what is at one place is tied to what is at its neighbours. The universe grows by adding places: over the age of the universe every place gives rise to a few new ones. Each new place has to be fitted into that calm state without a ripple, because a ripple is real energy appearing from nowhere. A new place is the size of one grid step, so even a tiny ripple each time is a great deal of energy, and there are a great many births. Added up, the ripples would make the universe unimaginably hot. It is cold, so each birth must disturb empty space by less than about one part in 10¹²³.
+
+What was tried, in one dimension:
+
+- **A place that appears all at once.** Every way tried leaves a ripple, except one built for a perfectly even row, which leaves none by construction; on an uneven web it is untried. Otherwise even the best rearrangement of the neighbours out to R places on each side leaves about 0.01 to 0.02/R³; meeting the bound that way would need a reach of thousands of kilometres.
+- **A place that fades in over a time.** Better, but the way tried slows to falling off only as one over the time taken. In three dimensions a smooth enough fade-in is expected to fall off much faster, fast enough to meet the bound with a fade-in lasting a few billionths of a billionth of a second or less (scaling only, not computed). It needs a very smooth fade-in, and a link at part strength would be a new freedom the rules do not yet have.
+- **Many fading in at once.** If their start times are independent, each leaves about what it would leave alone: the ripples cancel as much as they add. If they start together, they pile up.
+
+What it means: in one dimension, no sudden way tried manages it. A birth would have to be gentle, with empty space adjusting around it. That runs against the present reading that births are what happens and the flow of space is bookkeeping, which stands for now with this against it. Others met the same wall for simpler fields (Foster and Jacobson). Not shown: three dimensions, an uneven web, matter that interacts.
+
 ## The requirement (needed)
 
 Expansion is births at 3H per place per unit time. If a birth leaves ε ħc/ℓ in the sea for each of n kinds, and that energy thins as radiation does, the density settles at
