@@ -1,0 +1,7 @@
+ring 160; energy left (hbar c / l)
+  feed time tau =  1: exponential fill 4.499e-01   | smooth sin^2 join over T = 4 tau for comparison 2.414e-01
+  feed time tau =  2: exponential fill 2.050e-01   | smooth sin^2 join over T = 4 tau for comparison 3.177e-02
+  feed time tau =  4: exponential fill 6.381e-02   | smooth sin^2 join over T = 4 tau for comparison 2.778e-03
+  feed time tau =  8: exponential fill 1.507e-02   | smooth sin^2 join over T = 4 tau for comparison 6.376e-04
+  feed time tau = 16: exponential fill 3.467e-03   | smooth sin^2 join over T = 4 tau for comparison 3.272e-04
+  feed time tau = 32: exponential fill 9.494e-04   | smooth sin^2 join over T = 4 tau for comparison 1.652e-04

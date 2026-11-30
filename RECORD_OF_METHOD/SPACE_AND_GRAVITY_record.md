@@ -2079,3 +2079,14 @@ C1 said a renewal "releases what it held, less C3's record", without saying wher
 **Does the trail show?** Record is not possibility, draws nothing and does not count in a place's P (C3), so nothing reads the stock directly: it does not shift 1 − h at all (the 10⁻⁶² in rock of 10 Nov is the live engaged share). What it takes from the free stock is made up by the flow from neighbours and, over the whole, by births: matter's drain, δρc² per volume (about 7 × 10⁻¹¹ J m⁻³, action per second per cubic metre, for the mean matter density at δ = 0.3), against births' supply, about 3H P_b/ℓ³ (about 8.5 × 10⁵⁰ at ℓ = 10 ℓ_P, P_b ≈ 5ħ): one part in 10⁶¹. In rock, one in 10³¹.
 **Reading.** The trail is never seen. CO needs it as the sink, not as an observable: given the conservation of P + R (chosen, candidate), the dropped δħ needs somewhere to go, and without the trail a draw would break it. The arrow is carried by the record's growth (C3); the count dates the chain. Grade: reading.
 
+## 2026-11-30 — A join by feeding (desk, one dimension): closed
+
+Tried: the step's hop weight on a new link proportional to the link's feed, which starts at nothing and fills, so that a birth fades in with no freedom added (P7a leaves open whether the stiffness tracks the feed). A posit, and against the record's own reading of a relation as on or off at one quantum. (SPACE_AND_GRAVITY_runs/F15_births_and_the_sea/feed_join.py; entry B of gradual_birth.py with λ = 1 − e^(−t/τ_f); ring of 160.)
+
+| τ_f | 1 | 2 | 4 | 8 | 16 | 32 |
+|---|---|---|---|---|---|---|
+| energy left, ħc/ℓ | 0.45 | 0.21 | 0.064 | 0.015 | 0.0035 | 0.00095 |
+
+About 1/τ_f² (ε τ_f² = 0.96, 0.89, 0.97 at 8, 16, 32): the signature of a ramp whose slope jumps at its start, and the same in any dimension, the shortest waves carrying it (not computed). Against a sin² join of the same rise time it is worse over the range run (0.24, 0.032, 0.0028, 0.00064, 0.00033, 0.00017 for T = 4τ_f). The fill law is not in the rules; with κ = ħ/τ and a feed of a few quanta the time is a few ticks (1 to 6), leaving about 0.03 (by the 1/τ_f² law) to 0.45 a birth. For the bound, 1/τ_f² asks 3 × 10⁶¹ ticks, some forty Hubble times.
+**Reading.** Feeding does not make a birth quiet: too fast by the rules' own times, and kinked however slow. The one slow, smooth time in CO is the river's, 1/H, about 8 × 10⁵⁹ ticks at ℓ = 10 ℓ_P; a join over that time meets the bound if the energy left falls faster than about T^(−2.02) to T^(−2.05). Using it would make the river what happens and the birth the bookkeeping, and asks a rule for a link's strength against its length (F12 used one over the length). Grade: excluded (a join by feeding at a fixed fill rate; one dimension); the rest open.
+
