@@ -11,7 +11,7 @@ A pattern that renews but carries no channel would gravitate fully and be engage
 **What it has to do.**
 - *Collisionless:* no channel, no scattering. Halos stay extended; the dark mass in the Bullet Cluster (Clowe et al. 2006) passes through with the galaxies, while the gas, which has channels, is slowed.
 - *Cold:* a channel-less pattern never comes into heat balance with anything, so it keeps whatever speed the beginning gives it; a heavy pattern made slow stays slow. How slow the beginning makes it is not ruled.
-- *Never detected directly:* every underground search looks for a channel, so CO expects them to keep finding nothing. (Gravity-only dark matter models expect the same, so this does not single CO out.)
+- *Never detected directly:* every underground search looks for a channel, so CO expects them to keep finding nothing. LZ's search over an extended recoil window (arXiv:2609.02823) reports one nuclear-recoil-like event near 248 keV that no background it studied explains: 3.4σ locally at most, 2.6σ globally after the look-elsewhere correction, no discovery claimed. A confirmed dark-matter signal in such a detector would exclude the channel-less pattern as the whole of dark matter. (Gravity-only dark matter models expect the same, so this does not single CO out.)
 - *Made only at the start:* with no channel, nothing later can make it. It would come out of the beginning, when every place was over capacity and committed at once. C7 says matter forms immediately but not which patterns, or how many; that the beginning makes channel-less ones is assumed. Made before the spreading, it faces the same question as ordinary matter made there: how it survives the spreading.
 
 **Two that do not work.**

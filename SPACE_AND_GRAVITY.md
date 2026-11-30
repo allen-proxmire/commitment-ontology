@@ -8,7 +8,7 @@ Results only. Grades are in [`TECHNICAL_APPENDIX.md`](TECHNICAL_APPENDIX.md); ev
 |---|---|
 | **Possibility** | a quantity held at places, moving between related places, counted in quanta of ħ. Never made or lost in passing; what a draw takes becomes record; new places are born with their share |
 | **Commitment** | one irreversible update to possibility, at a place |
-| **Renewal** | a commitment that engages adjacent free possibility into its next commitment and releases what it held, less a share kept as record. It halts when none is adjacent |
+| **Renewal** | a commitment that engages adjacent free possibility into its next commitment and releases what it held back to the free stock, less a share kept as record. It halts when none is adjacent |
 | **Matter** | a commitment that keeps being fed. Mass is renewal frequency, ω = mc²/ħ |
 | **Time** | matter's count, read only by ratio |
 | **Record** | what every draw keeps: δħ per renewal, and a share of travel, light and field energy. Not possibility. It only grows: the arrow of time |
