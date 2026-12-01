@@ -79,7 +79,7 @@ Possibility is conserved in passing: no hop makes or loses it. Its rules:
 - **Capacity (P2).** A place holds at most P_max of free possibility. Above it, the place commits on its own. Grade: posited.
 - **Hold and release (P3).** P_free,i = P_i(1 − h_i). Here h_i is the share of the place's possibility that is not free: engaged by a commitment, or held as Section 4 describes. What a commitment engaged returns to the free stock on completion, less what is kept as record. Grade: posited.
 - **Inertia (P5).** Possibility in transit keeps its mean direction until its own commitment redirects it. Grade: posited.
-- **Draws (P6).** A body draws record from its surroundings: a closed whole draws δ × (turning + 2 × travel), and light draws δ × 2E. Every draw becomes record and sets the held share and stretch of the places around it, against a stiffness of one quantum per relation. Grade: draws candidate; setting the held share and stretch, chosen, candidate.
+- **Draws (P6).** A body draws record from its surroundings: a closed whole draws δ × (turning + 2 × travel), and light draws δ × 2E. Every draw becomes record and sets the held share and stretch of the places around it, against a stiffness of one quantum per relation. Light, a pattern, draws with no engagement and no renewal; that it draws is needed (the route to Einstein's equations needs every energy to source, and the cosmic background's early integrated Sachs–Wolfe effect needs free light to pull). Grade: draws candidate; light's draw needed; setting the held share and stretch, chosen, candidate.
 - **Meeting (P8).** Two routes meeting at a place combine as
   p = |√p₁ e^{iθ₁} + √p₂ e^{iθ₂}|².
   Grade: identified. This is the Goyal–Knuth–Skilling theorem (2010), which forces the rule from the symmetries of combining routes in series and in parallel. CO's conservation in passing and scalelessness are read as supplying those symmetries.
@@ -88,7 +88,7 @@ Possibility is conserved in passing: no hop makes or loses it. Its rules:
 
 Two things move on the network, and they differ:
 
-- A **pattern** is possibility organised in a shape that the step moves, and that has not committed. It engages nothing, renews nothing, and has no commitment count or clock of its own (P9). Light between engagements is one, and so is a quark: what commits is its colour-neutral whole.
+- A **pattern** is possibility organised in a shape that the step moves, and that has not committed. It engages nothing, renews nothing, and has no commitment count or clock of its own (P9). Light between engagements is one, and so is a quark: what commits is its colour-neutral whole. A pattern may carry rest energy as a term in the step; mass as a repeat rate is a particle's.
 - A **particle** is a chain of commitments, each one event at one place, renewing while fed. Between its commitments it moves, and its moving is part of its committing: travel draws, and its clock runs slower while it travels (C10).
 
 - **Renewal (C1).** A particle's commitment engages ħ of adjacent free possibility and releases what it held back to the free stock, less its record. It adds one to its count and repeats while fed. Grade: posited.
@@ -243,7 +243,7 @@ In CO, quantum evolution is the step, between engagements. An engagement is an e
 
 Measurement completes once a contact's chain reaches N quanta (N posited; C8 chosen, candidate). There is no wall in size: a body left alone is not resolved in position however heavy, as in quantum mechanics. This rests on commitments inside a body recording nothing of where it is. That clause is needed, given the interference of sodium clusters above 170 kDa (Pedalino et al. 2026).
 
-**Gravity's source.** Gravity's source follows what a body has engaged, not its unresolved state (chosen, candidate). The field is classical. Here is how CO stands on the standard objections:
+**Gravity's source.** A particle's contribution to gravity's source follows what it has engaged, not its unresolved state (chosen, candidate); a pattern's energy draws without an engagement (P6, P9). The field is classical. Here is how CO stands on the standard objections:
 
 - A mean source of an unresolved state is excluded, since with the Lüders update it would signal faster than light (Bahrami et al. 2014). In CO the source is the body's state given the record of its engagements.
 - Macroscopic bodies are engaged constantly, so Page and Geilker's test (1981) is passed.
@@ -360,6 +360,7 @@ Notes for each experiment are in [`TESTS_FOR_EXPERIMENTERS/`](TESTS_FOR_EXPERIME
 - **Colour** comes in three only as a choice.
 - **Dark matter** is a shape: a particle that renews with no channel. Given CO's present inventory it is a fermion, so, if the shape holds, not ultralight (m ≥ 0.13 keV).
 - **Predictions.** There is no tested prediction that differs from established physics, and no number matched where the standard theories are silent.
+- **Record and sign.** Every draw becomes record, which only grows, so no draw is negative: this holds for whole bodies (a box of light weighs M + E/c², the walls' tension lowering a positive draw) and fails place by place (a Casimir gap; the field between two charges). Whether the source is better read as a signed hold, with record kept only at renewals, is open.
 - **Choices.** Where a quality is a choice, the result is a reconstruction, not a derivation.
 
 ## 11. Summary
