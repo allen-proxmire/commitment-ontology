@@ -1,0 +1,4 @@
+N =  4: 16 field states. Scalar: energies l(l+1), l = 0..3, each 2l+1 times: True. Two-state step: energies -3, -2, -1, +1, +2, +3, +4 with counts [6, 4, 2, 2, 4, 6, 8]; turning symmetry broken by 4e-16
+N =  8: 64 field states. Scalar: energies l(l+1), l = 0..7, each 2l+1 times: True. Two-state step: energies -7, -6, -5, -4, -3, -2, -1, +1, +2, +3, +4, +5, +6, +7, +8 with counts [14, 12, 10, 8, 6, 4, 2, 2, 4, 6, 8, 10, 12, 14, 16]; turning symmetry broken by 4e-15
+N = 12: 144 field states. Scalar: energies l(l+1), l = 0..11, each 2l+1 times: True. Two-state step: energies -11, -10, -9, -8, -7, -6, -5, -4, -3, -2, -1, +1, +2, +3, +4, +5, +6, +7, +8, +9, +10, +11, +12 with counts [22, 20, 18, 16, 14, 12, 10, 8, 6, 4, 2, 2, 4, 6, 8, 10, 12, 14, 16, 18, 20, 22, 24]; turning symmetry broken by 7e-15
+lattice ring for contrast: sin k vanishes at k = 0 and k = pi: one extra low state per direction unless lifted (r = 0.5 in CO)
