@@ -3,7 +3,8 @@
 CO is an ontology with two primitives, possibility and commitment. 
 - *Possibility* sits at places on a network and moves between related places; it is never made or lost in passing.
 - A *commitment* is an irreversible event that engages possibility.
-Time is the count of commitments, matter is what keeps re-committing, and gravity is the pull toward where commitments run slow. From these it reaches gravity and, largely by identification with known constructions, quantum mechanics up to 1930 for a fixed number of patterns (pair creation by identification, candidate).
+Two things are built from them. A *pattern* is possibility organised in a shape that moves and has not committed; it engages nothing and renews nothing. A *particle* is a chain of commitments, each at a place, moving between them and renewing while fed.
+Time is the count of commitments, matter is what keeps re-committing, and gravity is the pull toward where commitments run slow. From these it reaches gravity and, largely by identification with known constructions, quantum mechanics up to 1930 for a fixed number of particles (pair creation by identification, candidate).
 
 The network is computed on as a cubic lattice. The lattice is a stand-in for the web of relations, the simplest web to compute on; what needs the lattice itself is listed in [`ONE_PAGE.md`](ONE_PAGE.md).
 
@@ -12,9 +13,9 @@ GR has no global now; QM has no event. CO takes both as primitives, which places
 It is incomplete, and says where.
 
 **What goes in.**
-- The two primitives and their qualities, P1–P8 and C1–C9, each posited or candidate ([`TECHNICAL_APPENDIX.md`](TECHNICAL_APPENDIX.md)).
+- The two primitives and their qualities, P1–P9 and C1–C10, each posited or candidate ([`TECHNICAL_APPENDIX.md`](TECHNICAL_APPENDIX.md)).
 - Four constants of CO's own: δ (sets gravity's strength), P_max (a place's capacity), Λ (the birth chance of new places: the cosmological constant) and N (the stopping number for measurement).
-- Matter's step: how a pattern moves on the network: a short stretch of the lattice Dirac flow with a Wilson term, a small term that keeps the lattice's extra pattern copies heavy (chosen, candidate; r = ½ posited).
+- Matter's step: how a particle moves on the network between its commitments, and how patterns move: a short stretch of the lattice Dirac flow with a Wilson term, a small term that keeps the lattice's extra copies heavy (chosen, candidate; r = ½ posited).
 - Measured values: G, c, ħ, 1/137, the quark and lepton masses (inputs here, as they are in the standard theories).
 - From quantum mechanics: the Born rule as an identification, Lüders conditioning, the joint law of an entangled pair, an interaction's coupling and pointer basis.
 - For gravity beyond linear order: no backdrop at every order, locality, two derivatives, Lorentz-invariant interactions, the metric identification.
@@ -23,8 +24,8 @@ It is incomplete, and says where.
 **What comes out.**
 - *Gravity* ([`SPACE_AND_GRAVITY.md`](SPACE_AND_GRAVITY.md)): Newton, redshift, free fall; light bending, the Shapiro delay and Mercury's precession once data fix γ = 1 and β = 1; linearised Einstein forced, given no backdrop, locality and two derivatives; full Einstein the only consistent continuation, given the inputs above (continuum). On CO's own step in one and two dimensions, with free fall and light bending also in three (weak uniform field; free fall alike along an axis and a body diagonal) (chosen, candidate): free fall, light bending, the shift's pushes, a fall through a horizon, a 2D black hole and a radial collapse to one, as Einstein has them.
 - *Matter* ([`MATTER.md`](MATTER.md)): Dirac's equation and spin ½; helium, positronium and the 21 cm line at tree level; all by identification with standard constructions; pair creation (candidate).
-- *Nucleus* ([`NUCLEUS.md`](NUCLEUS.md)): quarks as a second kind of pattern in three colour states (chosen, candidate); confinement and the hadron masses by identification with lattice QCD (candidate; conditional on colour, the tunings and the quark masses; confinement numerical, not proved).
-- *Dark matter* (shape, [`OPEN_DIRECTIONS_notes/dark_matter.md`](OPEN_DIRECTIONS_notes/dark_matter.md)): a pattern that renews with no channel, permitted, not predicted; given CO's present inventory a fermion, so, if the shape holds, not ultralight (m ≥ 0.13 keV).
+- *Nucleus* ([`NUCLEUS.md`](NUCLEUS.md)): quarks as patterns in three colour states whose colour-neutral whole commits (chosen, candidate); confinement and the hadron masses by identification with lattice QCD (candidate; conditional on colour, the tunings and the quark masses; confinement numerical, not proved).
+- *Dark matter* (shape, [`OPEN_DIRECTIONS_notes/dark_matter.md`](OPEN_DIRECTIONS_notes/dark_matter.md)): a particle that renews with no channel, permitted, not predicted; given CO's present inventory a fermion, so, if the shape holds, not ultralight (m ≥ 0.13 keV).
 - *Not yet in:* the weak interaction, three generations.
 
 **How it could fail.**

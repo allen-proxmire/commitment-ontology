@@ -6,6 +6,8 @@ Time is a count of things that have happened. Something happens, and it cannot b
 
 CO starts from two things. Picture a network of places, like the points of a grid (the *lattice*). The grid is a stand-in: what CO has is a web of relations, and a regular grid is the simplest one to compute on. **Possibility** is what could happen: it sits at places and moves between places that are related. A **commitment** is something actually happening: an event that takes in some possibility and cannot be undone. Everything else is built from these two.
 
+Two things move on the network, and they are different. A **pattern** is possibility organised in a shape that moves and has not committed: it takes in nothing for itself, renews nothing and has no clock. A **particle** has committed and keeps recommitting: each commitment happens at a place, the particle moves between its commitments, and each recommitment takes in a little possibility and leaves a little record. Travelling is part of committing, so a moving particle's clock runs slow. Light is a pattern; an electron is a particle; a quark is a pattern whose whole (a proton, a neutron, a meson) commits, and that whole is the particle.
+
 Relativity has no single "now" for the whole universe, and quantum mechanics has no event, only chances. CO takes events as basic and adds no universal now: an event's now is everything that could have reached it.
 
 ## The rules, in brief
@@ -93,23 +95,23 @@ $$p=\left|\sqrt{p_1}\,e^{i\theta_1}+\sqrt{p_2}\,e^{i\theta_2}\right|^2 .$$
 
 **Chances.** The chance of an event somewhere is the possibility there. That is the Born rule, taken as a definition, not derived.
 
-**The electron.** A moving pattern on a network with no backdrop needs four components, not one number per place. Matter steps on the lattice by a short flow that treats every direction of the cube alike (α and β are Dirac's matrices, k the wavenumber in each direction, τ_f the step's length in ticks, a convention, m the mass):
+**The electron.** A particle moving on a network with no backdrop needs four components, not one number per place. Matter steps on the lattice by a short flow that treats every direction of the cube alike (α and β are Dirac's matrices, k the wavenumber in each direction, τ_f the step's length in ticks, a convention, m the mass):
 
 $$U=e^{-i\tau_f H},\quad H=\sum_j \alpha_j\sin k_j+\beta\Big(m+r\sum_j(1-\cos k_j)\Big),\quad r=\tfrac12 .$$
 
-At long wavelengths this is Dirac's equation: the electron, with spin ½. A lattice also carries extra copies of each pattern. The small extra term (the r term) makes them enormously heavy, at the hop scale. They must not be particles: as particles they would fall at about 0.6 of matter's rate. Treating their weight as not-matter is a choice.
+At long wavelengths this is Dirac's equation: the electron, with spin ½. A lattice also carries extra copies: patterns that never commit. The small extra term (the r term) gives them enormous rest energy, at the hop scale. They must not be particles: as particles they would fall at about 0.6 of matter's rate. Treating their weight as not-matter is a choice.
 
-**The moving clock.** A pattern's hops are shared between ticking and travelling, so a moving clock ticks slower: time dilation.
+**The moving clock.** A particle's commitments are shared between ticking and travelling: travelling is committing too, so a moving clock ticks slower: time dilation.
 
-**Charge and light.** A relation also carries which way possibility passed. Its field equations are Maxwell's. Charge is a sign a pattern carries; the antipattern is the same pattern with the sign reversed. The strength of the force, 1/137, comes from data.
+**Charge and light.** A relation also carries which way possibility passed. Its field equations are Maxwell's. Charge is a sign a particle carries; the antiparticle is the same particle with the sign reversed. The strength of the force, 1/137, comes from data.
 
-**Atoms.** With two patterns, the standard two-body constructions give helium, positronium and hydrogen's 21 cm line.
+**Atoms.** With two particles, the standard two-body constructions give helium, positronium and hydrogen's 21 cm line.
 
-**Why electrons don't share.** In three dimensions, swapping two identical patterns twice is a loop that shrinks to nothing, so one swap can only keep the sign (+1) or flip it (−1). Which: one swap can be turned into one pattern making a full turn around the other (an assumption, still a candidate). An electron's state flips sign under a full turn, so two electrons cancel and cannot share a state. Light doesn't flip, so photons pile in.
+**Why electrons don't share.** In three dimensions, swapping two identical particles twice is a loop that shrinks to nothing, so one swap can only keep the sign (+1) or flip it (−1). Which: one swap can be turned into one particle making a full turn around the other (an assumption, still a candidate). An electron's state flips sign under a full turn, so two electrons cancel and cannot share a state. Light doesn't flip, so photons pile in.
 
-**No collapse.** A pattern left alone is never resolved, however big. Resolution needs an engagement: a contact whose chain reaches N quanta. N is a constant of CO's own, set only by experiment; present data say N is at least about 50.
+**No collapse.** A particle left alone is never resolved in position, however big: its renewals leave no which-way record. Resolution needs an engagement: a contact whose chain reaches N quanta. N is a constant of CO's own, set only by experiment; present data say N is at least about 50.
 
-**The nucleus.** "Colour" is the name physics gives the strong force's charge. In CO there are two kinds of matter pattern as far as colour goes: the electron's, and the quark's. A quark comes in three states, the three colours, which are like three directions an arrow can point in a small inner space that has nothing to do with ordinary space. Only colour-neutral combinations are seen: a quark with an antiquark, or three quarks together. The three is chosen to match measurement. With that, and the colour field's strength put in by hand as in standard physics, confinement and the proton's mass follow by matching to lattice QCD (the standard computer simulations of the strong force). The quark masses go in as measured, as in the standard theories; the quark charges are not supplied.
+**The nucleus.** "Colour" is the name physics gives the strong force's charge. In CO there are two kinds of matter as far as colour goes: the electron, a particle, and the quark, a pattern whose colour-neutral whole commits. A quark comes in three states, the three colours, which are like three directions an arrow can point in a small inner space that has nothing to do with ordinary space. Only colour-neutral combinations are seen: a quark with an antiquark, or three quarks together. The three is chosen to match measurement. With that, and the colour field's strength put in by hand as in standard physics, confinement and the proton's mass follow by matching to lattice QCD (the standard computer simulations of the strong force). The quark masses go in as measured, as in the standard theories; the quark charges are not supplied.
 
 ## Where it stands
 
@@ -117,7 +119,7 @@ At long wavelengths this is Dirac's equation: the electron, with spin ½. A latt
 
 **What it borrows.** Many results come through known theorems and constructions; where a rule was a choice, the result is a reconstruction, not a derivation. The quark and lepton masses and 1/137 go in as measured, as they do in the standard theories; the weak force is not yet in.
 
-**Its weakest point.** The lattice picks a rest frame (this comes with the grid, the stand-in; whether a web without such a frame is free of what follows is open). Once quantum corrections come in, different kinds of pattern could get slightly different top speeds unless those speeds are set equal by hand. The tuning is kept in the stand-in on purpose: the same frame is what makes the photon and neutrino tests possible, and the only known way out would remove the photon test (and, in one form, the neutrino test). So it stands at tree level: the simplest level, before those quantum corrections.
+**Its weakest point.** The lattice picks a rest frame (this comes with the grid, the stand-in; whether a web without such a frame is free of what follows is open). Once quantum corrections come in, different species could get slightly different top speeds unless those speeds are set equal by hand. The tuning is kept in the stand-in on purpose: the same frame is what makes the photon and neutrino tests possible, and the only known way out would remove the photon test (and, in one form, the neutrino test). So it stands at tree level: the simplest level, before those quantum corrections.
 
 **How it could be tested.** Four ways, each in [`ONE_PAGE.md`](ONE_PAGE.md) and [`TESTS_FOR_EXPERIMENTERS/`](TESTS_FOR_EXPERIMENTERS/):
 - Gravity should never entangle two masses.

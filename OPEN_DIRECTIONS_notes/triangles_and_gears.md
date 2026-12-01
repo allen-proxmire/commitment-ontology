@@ -75,7 +75,7 @@ What is put in. That one does not hold and two do. Two flat nucleons can share o
 
 ## The hidden gear
 
-A picture of the turning itself, posited like the rest. A pattern of spin ½ turned once round comes back with its sign reversed, and turned twice comes back as it was. Draw the turning as a small gear meshed with a hidden gear twice its size: two turns of the small one are one turn of the hidden one. The hidden gear's position is the sign, and the sign is what routes agree or disagree on (routes meeting at a place add with their phases, P8; the sign under a swap is P8b). In the same drawing the part of colour that counts in threes would be a hidden gear of three positions, each quark moving it one step and three bringing it back; the rest of colour is not in the drawing. Nothing here follows from it.
+A picture of the turning itself, posited like the rest. A particle of spin ½ turned once round comes back with its sign reversed, and turned twice comes back as it was. Draw the turning as a small gear meshed with a hidden gear twice its size: two turns of the small one are one turn of the hidden one. The hidden gear's position is the sign, and the sign is what routes agree or disagree on (routes meeting at a place add with their phases, P8; the sign under a swap is P8b). In the same drawing the part of colour that counts in threes would be a hidden gear of three positions, each quark moving it one step and three bringing it back; the rest of colour is not in the drawing. Nothing here follows from it.
 
 ## What is put in
 

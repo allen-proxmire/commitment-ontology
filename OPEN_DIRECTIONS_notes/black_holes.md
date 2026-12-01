@@ -24,7 +24,7 @@ If the entropy is held on the horizon's places, each patch holds π/δ: about 3 
 
 ## Held as the vacuum's severed ties (candidate)
 
-The vacuum of matter's step, read as a field (C6), is not a product of places: what is at one place is tied to what is at others. A horizon cuts these ties, and the part outside, taken alone, is mixed (the ties are the vacuum's; the sea is not a stock of patterns): the vacuum's entanglement across a surface, which goes as the area over the cutoff squared and has no value without a shortest length. On matter's step it has one. In three dimensions (four components, massless, r = ½, negative-energy states filled) a flat cut severs
+The vacuum of matter's step, read as a field (C6), is not a product of places: what is at one place is tied to what is at others. A horizon cuts these ties, and the part outside, taken alone, is mixed (the ties are the vacuum's; the sea is not a stock of particles): the vacuum's entanglement across a surface, which goes as the area over the cutoff squared and has no value without a shortest length. On matter's step it has one. In three dimensions (four components, massless, r = ½, negative-energy states filled) a flat cut severs
 
 $$s = 0.40,\ 0.46,\ 0.50\ \text{per hop}^2\text{ per four-component kind}$$
 
@@ -34,7 +34,7 @@ On this reading the entropy is not a filling of the horizon's places. It lies in
 
 $$\delta=\frac{\pi}{n\,s}\approx\frac{7}{n},\qquad \frac{\ell}{\ell_P}=2\sqrt{n\,s}.$$
 
-With the fermions of the present inventory (eight four-component kinds a generation, three generations, the dark pattern as one): n = 25, δ near 0.3, ℓ near 6.5 ℓ_P; δ ≤ 1 asks for at least seven kinds.
+With the fermions of the present inventory (eight four-component kinds a generation, three generations, the dark particle as one): n = 25, δ near 0.3, ℓ near 6.5 ℓ_P; δ ≤ 1 asks for at least seven kinds.
 
 *Fields on the relations.* As plain components they add little: one real component with neighbour hops gives 0.024 to 0.031 per hop², a quarter of a fermion component's share; thirty such (the gauge fields, a Higgs, gravity's two) add about 0.8 to the fermions' 11. But a cut severs relations, and a severed relation carries a flux. What that adds is not fixed in the standard account (its contact term; Kabat 1995; Donnelly and Wall 2015). With charge in whole units the flux is a whole number, and if it is read as a label of the cut (Donnelly 2012) its distribution is an entropy like any other: for light, per hop² of a cut along a lattice plane (a Gaussian estimate),
 
@@ -72,7 +72,7 @@ That the thermal weight survives altered short-wave behaviour, on a lattice incl
 
 *Its energy and charge.* Energy returns in the radiation if the thermal occupation carries a flux (not computed). Charge is flux on the relations: it shows outside and can be radiated with a bias (the standard result, by identification; not run).
 
-*Its net count.* The count kept since the first commitments is B − L (C6, C7); a hole of the Sun's mass has swallowed about 2 × 10⁵⁶ of it at the Sun's composition, up to 10⁵⁷ from a collapsed core. The radiation makes patterns and antipatterns alike, no field on the relations carrying the count (by identification; not run), so what was swallowed neither comes out nor is cancelled. Exact B − L, radiation at a horizon and complete evaporation cannot all hold, if the radiation runs unbiased to the end. Chosen (posited in C7): B − L is not exact; what a hole has swallowed is lost with it, the standard expectation for a count with no field of its own. Set aside: a remnant keeping the count (10⁵⁶ patterns in a few Planck masses); a field of the count's own, massive or discrete (a massless one coupled to baryon number is excluded at 10⁻⁴⁷, C9; for B − L the same tests apply, by identification).
+*Its net count.* The count kept since the first commitments is B − L (C6, C7); a hole of the Sun's mass has swallowed about 2 × 10⁵⁶ of it at the Sun's composition, up to 10⁵⁷ from a collapsed core. The radiation makes particles and antiparticles alike, no field on the relations carrying the count (by identification; not run), so what was swallowed neither comes out nor is cancelled. Exact B − L, radiation at a horizon and complete evaporation cannot all hold, if the radiation runs unbiased to the end. Chosen (posited in C7): B − L is not exact; what a hole has swallowed is lost with it, the standard expectation for a count with no field of its own. Set aside: a remnant keeping the count (10⁵⁶ particles in a few Planck masses); a field of the count's own, massive or discrete (a massless one coupled to baryon number is excluded at 10⁻⁴⁷, C9; for B − L the same tests apply, by identification).
 
 *Where the account ends.* At r_s = ℓ the mass is ℓc²/2G = √(π/δ) Planck masses, 3 to 5 for ℓ of 6.5 to 10 ℓ_P; below that a horizon has no meaning on the web. The thermal weight is tested only for κℓ/c ≤ 0.02, r_s of 25 hops and more. Silence.
 
@@ -84,7 +84,7 @@ That the thermal weight survives altered short-wave behaviour, on a lattice incl
 
   K^(−1/4) = ℓ at r_c = 12^(1/6)(r_s ℓ²)^(1/3) ≈ 1.51 (r_s ℓ²)^(1/3),
 
-about 5 × 10⁻²⁰ m for the Sun's mass at ℓ = 10⁻³¹ m, some 5 × 10¹¹ hops from the centre. A falling pattern goes from r_c to the centre in
+about 5 × 10⁻²⁰ m for the Sun's mass at ℓ = 10⁻³¹ m, some 5 × 10¹¹ hops from the centre. A falling particle goes from r_c to the centre in
 
   Δτ = (2/3) r_c^(3/2)/(c√r_s) = (2/3)·12^(1/4) ℓ/c ≈ 1.2 ℓ/c,
 

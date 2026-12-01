@@ -13,7 +13,7 @@ The idea: physics has a true shape underneath. Each result chips the block, and 
 | C | a one-handed field on the lattice | a chiral gauge coupling (Ginsparg–Wilson or mirror gapping) |
 | D | the walk on a curved network | the walk with a spin connection |
 | E | the nonlinear cost on the lattice carriers | Einstein–Hilbert's lattice form |
-| F | two patterns' covariant dynamics | the coupled walk between commitments; the joint law |
+| F | two particles' covariant dynamics | the coupled walk between commitments; the joint law |
 | G | the beginning's numbers | P_max, N₀, E₀ |
 | H | a source of masses | symmetry breaking (Higgs-type), every mass |
 | K | vacuum energy | the filled states' energy (the cosmological-constant problem) |
@@ -27,7 +27,7 @@ The idea: physics has a true shape underneath. Each result chips the block, and 
 | the now and the frame | A |
 | Lorentz invariance with loops (the frame problem) | A |
 | statistics (beyond two) | F |
-| two patterns | F, A at loop level |
+| two particles | F, A at loop level |
 | doublers | C |
 | number change (its costs) | A, K |
 | the weak interaction | B, C, H |
@@ -83,7 +83,7 @@ With tuning chosen, A's frame part is settled (tuned), and loops on the lattice 
 | inside matter, the radiation era | D |
 | the now and the frame | settled by tuning (the frame stays picked at (kℓ)²) |
 | statistics (beyond two) | F |
-| two patterns | F |
+| two particles | F |
 | doublers | C |
 | number change (its costs) | K (loops: tuned) |
 | the weak interaction | B, C, H |
@@ -106,15 +106,15 @@ With tuning chosen, A's frame part is settled (tuned), and loops on the lattice 
 
 **Two chips the tuning makes cheap.**
 - *Loop effects* move from silence toward identification: with species' speeds tuned, CO's walk with its U(1) links is lattice QED, and the anomalous moment, the Lamb shift and the running of α follow as they do there (a reading, conditional on tuning).
-- *F (two patterns, statistics, the joint law) may already be paid by C6.* The walk is read as a field with filled negative states, and a filled sea needs exclusion, so walk patterns obey Fermi statistics, which excludes parastatistics for them. Two patterns are then two excitations of one field, with QFT's joint law. To check before claiming.
+- *F (two particles, statistics, the joint law) may already be paid by C6.* The walk is read as a field with filled negative states, and a filled sea needs exclusion, so the walk's states obey Fermi statistics, which excludes parastatistics for them. Two particles are then, between commitments, two excitations of one field, with QFT's joint law. To check before claiming.
 
-**Where work should go, by the shape.** B is the largest hollow, and it is a ruling (the price list, held). F may be a free chip: one reading to see whether C6's field identification already pays statistics, the two-pattern dynamics and the joint law.
+**Where work should go, by the shape.** B is the largest hollow, and it is a ruling (the price list, held). F may be a free chip: one reading to see whether C6's field identification already pays statistics, the two-particle dynamics and the joint law.
 
 ## The free chip, checked: what C6's field reading pays (12 Nov, reading)
 
-**Statistics.** A filled sea of negative-energy states is stable only if each mode holds a bounded number. Bosonic quantisation of the walk has no ground state, so the walk field is not bosonic (equivalently, spin–statistics: positivity plus locality forces anticommutators; on a discrete-time walk which quasi-energies count as negative is a convention). Exclusion alone, though, does not pick ordinary Fermi statistics. Parafermions of order p also fill a sea, with up to p per mode (Green 1953). Parastatistics is equivalent to ordinary statistics plus an internal compact (global) symmetry group (Doplicher and Roberts 1990; Drühl, Haag and Roberts 1970): order-3 parafermions are fermions with a hidden O(3) label. Greenberg's 1964 paraquarks were colour's precursor; colour itself is SU(3), a gauged label that O(3) does not match (O(3) also allows quark–quark singlets). So excluding parastatistics for three or more is the same question as B. With no internal label, a walk pattern is an ordinary fermion (leptons); colour is the gauged SU(3) refinement of what order-3 parastatistics first expressed. The statistics item joins B rather than being paid free. Its spin–statistics part stays as before (P8b: (−1)^{2s} from frame transport, agreeing with the field reading).
+**Statistics.** A filled sea of negative-energy states is stable only if each mode holds a bounded number. Bosonic quantisation of the walk has no ground state, so the walk field is not bosonic (equivalently, spin–statistics: positivity plus locality forces anticommutators; on a discrete-time walk which quasi-energies count as negative is a convention). Exclusion alone, though, does not pick ordinary Fermi statistics. Parafermions of order p also fill a sea, with up to p per mode (Green 1953). Parastatistics is equivalent to ordinary statistics plus an internal compact (global) symmetry group (Doplicher and Roberts 1990; Drühl, Haag and Roberts 1970): order-3 parafermions are fermions with a hidden O(3) label. Greenberg's 1964 paraquarks were colour's precursor; colour itself is SU(3), a gauged label that O(3) does not match (O(3) also allows quark–quark singlets). So excluding parastatistics for three or more is the same question as B. With no internal label, a lepton is an ordinary fermion; colour is the gauged SU(3) refinement of what order-3 parastatistics first expressed. The statistics item joins B rather than being paid free. Its spin–statistics part stays as before (P8b: (−1)^{2s} from frame transport, agreeing with the field reading).
 
-**Two patterns.** With the walk a field (C6) and species' speeds tuned, two patterns are two excitations of one field coupled through the links, which is lattice QED's two-body sector. The covariant coupled walk between commitments is then that sector, by identification, conditional on tuning; it gives positronium, and helium and the 21 cm line given the nucleus and the proton's moment (g ≈ 5.59, from B) as inputs. The identification's claim is that CO's branching and bound/emitted rules coincide with the field's two-body dynamics; that coincidence is the candidate.
+**Two particles.** With the walk a field (C6) and species' speeds tuned, two particles are two excitations of one field coupled through the links, which is lattice QED's two-body sector. The covariant coupled walk between commitments is then that sector, by identification, conditional on tuning; it gives positronium, and helium and the 21 cm line given the nucleus and the proton's moment (g ≈ 5.59, from B) as inputs. The identification's claim is that CO's branching and bound/emitted rules coincide with the field's two-body dynamics; that coincidence is the candidate.
 
 **Entanglement's joint law.** It comes with the field identification instead of as a separate input, but it is still inherited: the Born rule is an identification. No change in grade.
 
@@ -131,7 +131,7 @@ B splits in two: B1, colour (now C9, candidate) and B2, the kind label (a shape,
 | gravity's nonlinear rule | E |
 | inside matter, the radiation era | D |
 | statistics beyond two | settled under C9 (the one hidden label is colour; leptons ordinary) |
-| two patterns | by identification (lattice QED's two-body sector, given tuning) |
+| two particles | by identification (lattice QED's two-body sector, given tuning) |
 | doublers | C |
 | number change (its costs) | K |
 | the weak interaction | B2, C, H |
@@ -169,7 +169,7 @@ Pieces now: C9 (colour, candidate); B2 + C + H merged as the electroweak block, 
 | dark matter (its mass) | G, H |
 | the photon ratio η | G |
 | colour; confinement; the spectrum; the nucleon's mass | C9 (candidate) and identification with lattice QCD (conditional) |
-| statistics; two patterns; QED loop effects | settled or by identification (conditional on tuning) |
+| statistics; two particles; QED loop effects | settled or by identification (conditional on tuning) |
 | entanglement's joint law | inherited |
 | N | experiment only |
 

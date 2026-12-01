@@ -2,7 +2,7 @@
 
 *Grades: candidate (proposed, open to reversal), needed (forced by data or exclusion), posited (decided, not derived), chosen (a reading the rules leave open, picked), excluded, shape (a form without a rule), silence (the rules do not speak), reading, open.*
 
-**What it is.** An ontology with two primitives, possibility and commitment. Possibility sits at places on a network and moves between related places; a commitment is an irreversible event that engages it. Time is the count of commitments, matter is what keeps re-committing, and gravity is the pull toward where commitments run slow. Matter moves by short steps: a short flow of the lattice Dirac Hamiltonian that treats every direction of the cube alike, with a Wilson term giving the lattice's extra copies of each pattern a mass at the hop scale (chosen, candidate; r = ½ posited). The lattice is a stand-in for the web of relations: the simplest web to compute on, not a claim that the web is a regular grid with a rest frame of its own.
+**What it is.** An ontology with two primitives, possibility and commitment. Possibility sits at places on a network and moves between related places; a commitment is an irreversible event that engages it. A *pattern* is possibility organised in a shape that moves and has not committed: it engages nothing, renews nothing, and has no commitment count or clock. A *particle* is a chain of commitments, each at a place, moving between them and renewing while fed: it carries the count, the phase and the mass, and leaves its record at places. Time is the count of commitments, matter is what keeps re-committing, and gravity is the pull toward where commitments run slow. Matter moves by short steps: a short flow of the lattice Dirac Hamiltonian that treats every direction of the cube alike, with a Wilson term giving the lattice's extra copies a mass at the hop scale (chosen, candidate; r = ½ posited). The lattice is a stand-in for the web of relations: the simplest web to compute on, not a claim that the web is a regular grid with a rest frame of its own.
 
 ## Where each result comes from
 
@@ -11,7 +11,7 @@
 - The clock rate, ω = (mc²/ħ)(1 − h), from the commitment cycle under the free-share rule; redshift and free fall alike for every mass.
 - Newton's 1/r and the weak-field clock factor through second order (places compare neighbours by ratio; Mercury's orbit picks one of two ways to pair them).
 - The moving clock: energy splits into turning m²c⁴/E and travel pv.
-- Gravity on CO's own step, in one and two dimensions (the field entering through the clock, the hop's stretch and a directed drift; chosen, candidate): free fall with every mass alike up to the lattice factor (1 + rm), m in hop units; light bending twice the clock-only value, also past a point mass; two patterns whose fields cross at light's speed and pull as Newton says; a radial fall through a horizon on the path of a body dropped from infinity; the shift's gravitomagnetic and Coriolis pushes; a 2D black hole, light escaping from outside its horizon and swept in from inside; a ball of matter sourcing its own drift, collapsing toward GR's dust path, closer as the cloud grows, and crossing its horizons on time (radial reduction); a spinning ring dragging the frames inside it in its own sense (2D analogue of Thirring's). In three dimensions, in a weak uniform field: free fall the same along a cube axis and a body diagonal to 10⁻⁵, and light bending twice the clock-only value, also past a point mass.
+- Gravity on CO's own step, in one and two dimensions (the field entering through the clock, the hop's stretch and a directed drift; chosen, candidate): free fall with every mass alike up to the lattice factor (1 + rm), m in hop units; light bending twice the clock-only value, also past a point mass; two particles whose fields cross at light's speed and pull as Newton says; a radial fall through a horizon on the path of a body dropped from infinity; the shift's gravitomagnetic and Coriolis pushes; a 2D black hole, light escaping from outside its horizon and swept in from inside; a ball of matter sourcing its own drift, collapsing toward GR's dust path, closer as the cloud grows, and crossing its horizons on time (radial reduction); a spinning ring dragging the frames inside it in its own sense (2D analogue of Thirring's). In three dimensions, in a weak uniform field: free fall the same along a cube axis and a body diagonal to 10⁻⁵, and light bending twice the clock-only value, also past a point mass.
 - Linearised Einstein on the cubic lattice, forced given that moving places and resetting clocks cost nothing, with locality and two derivatives; isotropic up to (kℓ)² terms.
 
 **By identification** (CO's rules matched to a known theorem or construction, which then does the work).
@@ -19,7 +19,7 @@
 - Light bending, the Shapiro delay, Mercury's precession, once Cassini fixes γ = 1 and Mercury β = 1. Gravity Probe B's two precessions (candidate).
 - The Dirac equation and spin ½ (lattice Dirac fermions); Maxwell's equations from the which-way phase (the phase a relation carries for the direction possibility passed).
 - Helium, positronium and hydrogen's 21 cm line at tree level; pair creation and annihilation (lattice QED, candidate); the exchange sign, ±1 in three dimensions given a flat exchange factor, and (−1)^{2s} (candidate).
-- Colour as three states of a second kind of pattern, turned into each other by SU(3) (C9, chosen, candidate); confinement and the hadron masses (lattice QCD, candidate; conditional on C9, the tunings and the quark masses).
+- Colour as three states of a pattern whose colour-neutral whole commits (quarks), turned into each other by SU(3) (C9, chosen, candidate); confinement and the hadron masses (lattice QCD, candidate; conditional on C9, the tunings and the quark masses).
 - Friedmann's eras.
 
 **Imported** (taken from standard physics without a reason of CO's own).
@@ -27,7 +27,7 @@
 - Measured inputs: G, c, ħ, 1/137, the quark and lepton masses (inputs here, as they are in the standard theories).
 
 **Posited** (decided, beyond the two primitives).
-- The qualities P1–P8, C1–C9, each posited or candidate ([`TECHNICAL_APPENDIX.md`](TECHNICAL_APPENDIX.md)).
+- The qualities P1–P9, C1–C10, each posited or candidate ([`TECHNICAL_APPENDIX.md`](TECHNICAL_APPENDIX.md)).
 - Four constants of CO's own (below) and a birth share whose value is open.
 - r = ½, the Wilson parameter in matter's step.
 
@@ -39,7 +39,7 @@
 **What needs the lattice.** The lattice adds two things to a web of relations: regular axes, and a rest frame (one tick common to every place).
 - *Neither a lattice nor a smallest length:* one-way time, the clock rate, redshift and free fall, the moving clock, gravity's source following engagements, the stopping number N and its test, the shared commitment in a nucleon; Einstein's equations by identification (continuum; assumes Lorentz-invariant interactions, which a web with a frame does not give for free).
 - *A smallest length ℓ:* G's form, δc³ℓ²/ħ (the 4π is the cubic lattice's); a place's capacity; the first ball's count.
-- *The lattice as the web computed on* (candidate that another web with the same long-wavelength form gives the same; shown for a free massless pattern on a few uneven webs in two dimensions, [`OPEN_DIRECTIONS_notes/the_web.md`](OPEN_DIRECTIONS_notes/the_web.md)): Newton's 1/r and three dimensions, Dirac's and Maxwell's equations, the atoms, confinement by identification, linearised Einstein, the gravity runs on matter's step. The extra copies of each pattern are here too: an uneven web alone does not remove them.
+- *The lattice as the web computed on* (candidate that another web with the same long-wavelength form gives the same; shown for a free massless pattern on a few uneven webs in two dimensions, [`OPEN_DIRECTIONS_notes/the_web.md`](OPEN_DIRECTIONS_notes/the_web.md)): Newton's 1/r and three dimensions, Dirac's and Maxwell's equations, the atoms, confinement by identification, linearised Einstein, the gravity runs on matter's step. The lattice's extra copies are here too: an uneven web alone does not remove them.
 - *A rest frame* (every web run so far has one): the photon ceiling, the neutrino flavour term, the synchrotron bound, the bounds on ℓ and δ drawn from them, free fall's factor (1 + rm), the tunings below.
 - *Regular axes as well:* the ceiling's sky pattern; isotropy only up to (kℓ)².
 
@@ -50,7 +50,7 @@ For the primitives, what has committed, for a commitment, is its past light cone
 - A counter-term per fermion mass, unless matter is the mode bound to a wall in a short inner direction (candidate; one-handed at each wall in three space dimensions, free fermions; no interactions yet).
 - A straight lattice form for every field between places (light, gluons, gravity), so none slows at short wavelength (the window needed by cosmic rays, the zero posited).
 
-**Shapes.** G's form, G = δc³ℓ²/(4πħ), resting on a relation's stiffness equalling the hop's conductance; a beginning in which every place is over capacity and commits at once, ending as an inflation-like epoch; the ratio of matter to light set by that beginning (its value open); dark matter as a pattern that renews with no channel (given CO's present inventory a fermion, so, if the shape holds, not ultralight, m ≥ 0.13 keV; [`OPEN_DIRECTIONS_notes/dark_matter.md`](OPEN_DIRECTIONS_notes/dark_matter.md)); the weak interaction (a kind label with a one-handed field of its own; not built).
+**Shapes.** G's form, G = δc³ℓ²/(4πħ), resting on a relation's stiffness equalling the hop's conductance; a beginning in which every place is over capacity and commits at once, ending as an inflation-like epoch; the ratio of matter to light set by that beginning (its value open); dark matter as a particle that renews with no channel (given CO's present inventory a fermion, so, if the shape holds, not ultralight, m ≥ 0.13 keV; [`OPEN_DIRECTIONS_notes/dark_matter.md`](OPEN_DIRECTIONS_notes/dark_matter.md)); the weak interaction (a kind label with a one-handed field of its own; not built).
 
 **Silences.** Three generations, the first ripples.
 
@@ -72,11 +72,11 @@ Notes for the experiments: [`TESTS_FOR_EXPERIMENTERS/`](TESTS_FOR_EXPERIMENTERS/
 
 ## Bounds and exclusions the data already set
 
-- If the web has the lattice's rest frame: hop length ℓ ≲ 2.4 × 10⁻³¹ m, δ ≳ 6 × 10⁻⁸ (LHAASO's 3.7 PeV photon from Cygnus X-3 has not split; needed); candidate ℓ ≲ 1.0 × 10⁻³² m, δ ≳ 3 × 10⁻⁵ (IceCube's atmospheric neutrinos show no extra flavour change growing with energy; given a massive pattern's speed excess kept, chosen, and neutrinos as patterns on the step with Dirac masses, the weak interaction being absent, the lightest near zero).
-- Excluded: a sequential hop order (on the earlier walk), a scalar gravitational wave, a one-way hop, a newborn place left empty, ticks that come by chance (atomic-clock coherence, if h counts every mass), the sea as a stock of actual patterns (newborn places would make antimatter at 3H per place, or break C7; the field reading kept).
+- If the web has the lattice's rest frame: hop length ℓ ≲ 2.4 × 10⁻³¹ m, δ ≳ 6 × 10⁻⁸ (LHAASO's 3.7 PeV photon from Cygnus X-3 has not split; needed); candidate ℓ ≲ 1.0 × 10⁻³² m, δ ≳ 3 × 10⁻⁵ (IceCube's atmospheric neutrinos show no extra flavour change growing with energy; given a massive particle's speed excess kept, chosen, and neutrinos as particles on the step with Dirac masses, the weak interaction being absent, the lightest near zero).
+- Excluded: a sequential hop order (on the earlier walk), a scalar gravitational wave, a one-way hop, a newborn place left empty, ticks that come by chance (atomic-clock coherence, if h counts every mass), the sea as a stock of actual particles (newborn places would make antimatter at 3H per place, or break C7; the field reading kept).
 
 ## What it does not do
 
-Quantum mechanics only for a fixed number of patterns (with pair creation by identification, candidate). No weak interaction, no reason for three generations; three colours only as a choice. No tested prediction that differs from established physics, and no number matched where the standard theories are silent. Where a quality is a choice, the result is a reconstruction, not a derivation. The gravity runs on matter's step (CO's lattice Dirac walk) are in one and two dimensions, with free fall and light bending in a weak uniform field in three; three dimensions beyond that (a spinning body's exterior and Kerr among them) and strong fields beyond a 2D hole and a radial collapse are open. The tunings are its weakest point.
+Quantum mechanics only for a fixed number of particles (with pair creation by identification, candidate). No weak interaction, no reason for three generations; three colours only as a choice. No tested prediction that differs from established physics, and no number matched where the standard theories are silent. Where a quality is a choice, the result is a reconstruction, not a derivation. The gravity runs on matter's step (CO's lattice Dirac walk) are in one and two dimensions, with free fall and light bending in a weak uniform field in three; three dimensions beyond that (a spinning body's exterior and Kerr among them) and strong fields beyond a 2D hole and a radial collapse are open. The tunings are its weakest point.
 
 **Where to read more.** [`README.md`](README.md) (overview), [`STATE_OF_CO.md`](STATE_OF_CO.md) (the theory in plain language), [`TECHNICAL_APPENDIX.md`](TECHNICAL_APPENDIX.md) (every quality and its grade), [`OPEN_DIRECTIONS.md`](OPEN_DIRECTIONS.md) (what is open), [`RECORD_OF_METHOD/`](RECORD_OF_METHOD/) (how each step was reached).

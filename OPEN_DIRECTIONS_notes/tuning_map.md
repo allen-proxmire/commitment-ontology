@@ -9,7 +9,7 @@
 | gravity | loops of all species | ≲ 10⁻¹⁵ (GW170817) | about 1 part in 10¹² |
 | ~~light's terms by direction (tuning 4)~~ | on the earlier palindromic walk only; removed by the flow step's cube symmetry | birefringence ≲ 10⁻³² | — |
 
-**What the tuning does not touch** (earlier walk; superseded by 'The flow step' below). The counter-terms are dimension-four speeds. The walk's tree-level speed excess for a massive pattern, s = ½ sin w·mcℓ/ħ, grows with mass and is not a dimension-four speed; nor is the massless walk's quadratic dispersion (at w = 5π/16: −0.086 (kℓ)² along an axis, −0.068 and −0.062 along face and body diagonals). The first is swallowed if each species' physical speed is tuned to light's; the second is not a speed and stays (prediction_map.md).
+**What the tuning does not touch** (earlier walk; superseded by 'The flow step' below). The counter-terms are dimension-four speeds. The walk's tree-level speed excess for a massive particle, s = ½ sin w·mcℓ/ħ, grows with mass and is not a dimension-four speed; nor is the massless walk's quadratic dispersion (at w = 5π/16: −0.086 (kℓ)² along an axis, −0.068 and −0.062 along face and body diagonals). The first is swallowed if each species' physical speed is tuned to light's; the second is not a speed and stays (prediction_map.md).
 
 **Ways the counter-terms might be fixed by CO instead of by hand.**
 - *Running to equal speeds at long wavelength* (Chadha and Nielsen 1983): in gauge theories, unequal speeds flow together toward low energies, but only logarithmically. From the hop scale to laboratory energies that leaves splits of order α/π divided by a logarithm, far above the bounds. Excluded as the whole fix (as found in the literature on emergent Lorentz invariance).

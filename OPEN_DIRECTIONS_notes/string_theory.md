@@ -5,7 +5,7 @@ Two questions: where string theory's tools answer something CO leaves open, and 
 ## In plain words
 
 - **Same starting split, in one corner.** String theory's matrix models keep time and have no space. Space shows up only where the matrices nearly commute (applying them in either order gives nearly the same result). CO also keeps time (as a count) and builds space from relations. That is the closest the two come.
-- **No way round CO's frame wall.** A fuzzy sphere (a solution of some matrix models) gives exact turning symmetry with a finite number of states and no extra copies of each pattern, at a price paid elsewhere. It gives no way round the preferred frame, which is CO's real wall.
+- **No way round CO's frame wall.** A fuzzy sphere (a solution of some matrix models) gives exact turning symmetry with a finite number of states and no extra copies, at a price paid elsewhere. It gives no way round the preferred frame, which is CO's real wall.
 - **Black holes.** String theory counts a hole's entropy exactly for special holes and computes it for some hot ones; one of its tools puts entropy on ties across a surface. CO's candidate puts it on the vacuum's ties cut by the horizon. CO's is a condition on δ, not a count.
 - **The sharpest difference is a test.** String theory, like any account where gravity is quantum, says gravity should entangle two masses; CO says it never does. Entanglement seen would rule CO's gravity out. None seen, with the apparatus shown able to see it, would count against every quantum account of gravity, string theory included, though it would not single out CO. The experiments are decades away.
 

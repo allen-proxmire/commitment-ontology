@@ -9,7 +9,7 @@ Relativity denies a global time, which quantum mechanics assumes. Relativity is 
 - Possibility sits at places on a network and moves between related places, conserved in passing.
 - A commitment is an irreversible event that engages possibility.
 
-Time is the count of commitments, matter is a commitment that keeps repeating, and gravity is the pull toward where commitments run slow.
+Time is the count of commitments, matter is commitments that keep repeating (a particle is one such chain), and gravity is the pull toward where commitments run slow.
 
 The inputs are:
 
@@ -65,7 +65,7 @@ It asks to be judged as interpretations and ontologies are judged: internal cons
 
 ## 2. The primitives
 
-The rule labels (P1–P8, C1–C9) follow the technical appendix, which states every rule and grade in full. Rules not listed here are stated where they are used.
+The rule labels (P1–P9, C1–C10) follow the technical appendix, which states every rule and grade in full. Rules not listed here are stated where they are used.
 
 ### 2.1 Possibility
 
@@ -86,12 +86,15 @@ Possibility is conserved in passing: no hop makes or loses it. Its rules:
 
 ### 2.2 Commitment
 
-A **pattern** is possibility in transit between the commitments of one renewing whole: what physics calls a particle.
+Two things move on the network, and they differ:
 
-- **Renewal (C1).** A commitment of a pattern engages ħ of adjacent free possibility and releases what it held back to the free stock, less its record. It adds one to its count and repeats while fed. Grade: posited.
+- A **pattern** is possibility organised in a shape that the step moves, and that has not committed. It engages nothing, renews nothing, and has no commitment count or clock of its own (P9). Light between engagements is one, and so is a quark: what commits is its colour-neutral whole.
+- A **particle** is a chain of commitments, each one event at one place, renewing while fed. Between its commitments it moves, and its moving is part of its committing: travel draws, and its clock runs slower while it travels (C10).
+
+- **Renewal (C1).** A particle's commitment engages ħ of adjacent free possibility and releases what it held back to the free stock, less its record. It adds one to its count and repeats while fed. Grade: posited.
 - **Mass is a rate (C4).** Every commitment engages ħ. Mass is the repeat rate, ω₀ = mc²/ħ. Grade: posited.
 - **Record (C3).** Each repeat keeps δħ as record. Record only grows, dR/dt ≥ 0, and it is not possibility. Grade: posited (retention); candidate (the fixed share δħ).
-- **Phase (C5).** A pattern in transit carries a phase that advances one cycle per repeat. This is the matter sector's one addition. Grade: posited.
+- **Phase (C5).** A particle carries a phase that advances one cycle per repeat: where it stands within its current cycle. This is the matter sector's one addition. Grade: posited.
 - **Engagement (C8).** A commitment may engage a quantum in transit through a channel: a final state with its width Γ. Which engager takes it is drawn from |a|² at the engagers' places. A contact is an engagement when two things hold:
   - its final state is broad against the coupling, |V| < ħΓ/4;
   - the chain it opens reaches N quanta, counted as quanta handed on by the system's own interactions.
@@ -111,7 +114,7 @@ Since record only grows, time has one direction (immediate from C3).
 
 ## 3. The clock
 
-A pattern's commitment engages only the free share 1 − h of what it meets. Each beat advances the commitment by that share, carrying the rest, and a repeat completes when a whole ħ has been engaged. This is the free-share rule (posited, candidate). So a commitment repeats more slowly where more is held:
+A particle's commitment engages only the free share 1 − h of what it meets. Each beat advances the commitment by that share, carrying the rest, and a repeat completes when a whole ħ has been engaged. This is the free-share rule (posited, candidate). So a commitment repeats more slowly where more is held:
 
   ω = (mc²/ħ)(1 − h).
 
@@ -120,7 +123,7 @@ This is C2. Its derivation from C1 and C4 under the free-share rule is a candida
 Two things follow.
 
 - **Redshift and universality.** Two clocks at different held shares tick at different rates. The factor (1 − h) does not depend on m, so redshift and free fall are the same for every mass. This is derived for the clock factor; on the lattice step a correction of order rmcℓ/ħ remains (Section 4.3).
-- **The moving clock.** Given the step's relativistic dispersion, a moving pattern's energy splits into turning, m²c⁴/E, and travel, pv. The turning part sets its proper rate, ω₀mc²/E = ω₀/γ.
+- **The moving clock.** Given the step's relativistic dispersion, a moving particle's energy splits into turning, m²c⁴/E, and travel, pv. The turning part sets its proper rate, ω₀mc²/E = ω₀/γ.
 
 ## 4. Gravity
 
@@ -128,7 +131,7 @@ Two things follow.
 
 **The static balance.** At rest, every place's inflow balances its sink. By P1 the net inflow to place i is κ_h Σ_j ln(P_free,j / P_free,i).
 
-A pattern of mass M is a sink: it keeps δħ per repeat at ω₀ = Mc²/ħ, to leading order in the potential. With κ_h = ħ/τ per relation (a choice) and the lattice Laplacian Σ_j(f_j − f_i) → ℓ²∇²f, the per-place sink becomes a point source ℓ³δ_D³(r):
+A particle of mass M is a sink: it keeps δħ per repeat at ω₀ = Mc²/ħ, to leading order in the potential. With κ_h = ħ/τ per relation (a choice) and the lattice Laplacian Σ_j(f_j − f_i) → ℓ²∇²f, the per-place sink becomes a point source ℓ³δ_D³(r):
 
   ∇² ln P_free = σ δ_D³(r),  σ = δMcℓ²/ħ.
 
@@ -188,7 +191,7 @@ The field enters matter's step (Section 5) through the lapse, the hop's stretch 
 
 - Free fall with every mass alike, up to a lattice factor (1 + rm), with m in hop units. For a nucleon at ℓ ≲ 2.4 × 10⁻³¹ m, rmcℓ/ħ ≲ 6 × 10⁻¹⁶, before composition differences; MICROSCOPE bounds such violations near 10⁻¹⁵.
 - Light bending at twice the clock-only value, also past a point mass.
-- Two patterns that pull as Newton's law in that dimension says, only after their fields have crossed at light's speed.
+- Two particles that pull as Newton's law in that dimension says, only after their fields have crossed at light's speed.
 - A radial fall through a horizon on the path of a body dropped from infinity, within 0.4%.
 - The shift's gravitomagnetic and Coriolis pushes.
 - A 2D black hole with a prescribed drift: light escapes from just outside the horizon and is swept in from just inside.
@@ -210,7 +213,7 @@ Matter's step is a short stretch of the lattice Dirac flow with a Wilson term (c
 in units of ħc/ℓ. Here α_j and β_D are Dirac's matrices, r = ½ (posited), and τ_f is a convention: the step's length in ticks.
 
 - The mass term turns the internal state without moving it, at the rate mc²/ħ, as C4 asks.
-- The Wilson term gives the lattice's extra copies of each pattern a mass at the hop scale.
+- The Wilson term gives the lattice's extra copies, which never commit, a mass at the hop scale.
 
 **The internal state.** It is four-component. A Hamiltonian first-order in the hops, with three anticommuting hop terms and a mass term anticommuting with all three, needs at least four components (Dirac's α and β). For discrete-time walks, Meyer (1996) shows that scalar amplitudes allow no non-trivial homogeneous walk.
 
@@ -220,12 +223,12 @@ in units of ħc/ℓ. Here α_j and β_D are Dirac's matrices, r = ½ (posited), 
 
 - **Light.** A relation carries a which-way phase φ_ij ∈ U(1) for the direction possibility passed (candidate). The link's unique local, gauge-invariant quadratic cost gives Maxwell's equations. Minimal coupling of the step to it gives g = 2 at tree level.
 - **Atoms.** Helium, positronium and hydrogen's 21 cm line follow at tree level.
-- **Antimatter.** The step is read as a field: its negative-energy states are filled, and an antipattern is a missing one (chosen, candidate). Pair creation and annihilation follow by identification with lattice quantum electrodynamics (candidate).
-- **Statistics.** On a flat graph the exchange of two identical patterns gives ±1 in three dimensions (Leinaas and Myrheim 1977). Its value is (−1)^{2s} (candidate).
+- **Antimatter.** The step is read as a field: its negative-energy states are filled, and a missing one is an antiparticle's pattern, which commits as a particle of opposite sign (chosen, candidate). Pair creation and annihilation follow by identification with lattice quantum electrodynamics (candidate).
+- **Statistics.** On a flat graph the exchange of two identical particles gives ±1 in three dimensions (Leinaas and Myrheim 1977). Its value is (−1)^{2s} (candidate).
 
 ### 5.3 The nucleus (chosen, candidate)
 
-Quarks are read as a second kind of pattern in three colour states, turned into each other by SU(3) (C9). A quark has no commitment of its own. What commits is the smallest colour-neutral whole with a mass.
+Quarks are read as patterns in three colour states, turned into each other by SU(3) (C9). A quark has no commitment of its own. What commits is the smallest colour-neutral whole with a mass: that whole is the particle.
 
 Confinement and the hadron masses follow by identification with lattice QCD. They are conditional on the colour reading, the tunings and the quark masses. Confinement is numerical, not proved.
 
@@ -308,7 +311,7 @@ The lattice adds two things to a web of relations: regular axes, and a rest fram
 
 **Tunings.** CO stands at tree level. This is its weakest point.
 
-- **Equal top speeds.** A lattice picks a rest frame, and its loops would give each kind of pattern its own top speed. Counter-terms set by hand keep the speeds equal to the 10⁻²⁰ the data require. Collins et al. (2004) show the problem for Yukawa theory. The one exit known on a lattice is a network whose coordinates do not commute, which would remove the photon test.
+- **Equal top speeds.** A lattice picks a rest frame, and its loops would give each species its own top speed. Counter-terms set by hand keep the speeds equal to the 10⁻²⁰ the data require. Collins et al. (2004) show the problem for Yukawa theory. The one exit known on a lattice is a network whose coordinates do not commute, which would remove the photon test.
 - **Fermion masses.** Each fermion mass needs a counter-term, unless matter is the mode bound to a wall in a short inner direction (candidate).
 - **Straight link forms.** Every field between places (light, gluons, gravity) is given a straight lattice form, so none slows at short wavelength (posited).
 
@@ -349,13 +352,13 @@ Notes for each experiment are in [`TESTS_FOR_EXPERIMENTERS/`](TESTS_FOR_EXPERIME
 ## 10. What it does not do
 
 - **Masses and couplings.** The masses and 1/137 are inputs, as they are in the standard theories.
-- **Quantum mechanics** is recovered only for a fixed number of patterns, with pair creation by identification (candidate).
+- **Quantum mechanics** is recovered only for a fixed number of particles, with pair creation by identification (candidate).
 - **Not in CO:**
   - the weak interaction (a shape: a kind label with a one-handed field of its own, not built);
   - a reason for three generations (silence);
   - the first ripples of the early universe (silence).
 - **Colour** comes in three only as a choice.
-- **Dark matter** is a shape: a pattern that renews with no channel. Given CO's present inventory it is a fermion, so, if the shape holds, not ultralight (m ≥ 0.13 keV).
+- **Dark matter** is a shape: a particle that renews with no channel. Given CO's present inventory it is a fermion, so, if the shape holds, not ultralight (m ≥ 0.13 keV).
 - **Predictions.** There is no tested prediction that differs from established physics, and no number matched where the standard theories are silent.
 - **Choices.** Where a quality is a choice, the result is a reconstruction, not a derivation.
 
