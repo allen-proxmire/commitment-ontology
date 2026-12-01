@@ -48,7 +48,7 @@ A measurement is when something finally happens. Picture news passed along a cha
 ## What goes in
 
 - **The rules.** A short list of rules for possibility and for commitment. Some are posited (decided, not derived); others are candidates, open to reversal.
-- **How matter steps** on the grid from one tick to the next: a chosen rule (candidate), matched to a standard construction.
+- **How matter steps** on the grid, step by step: a chosen rule (candidate), matched to a standard construction.
 - **Four numbers of CO's own:**
   - δ, the share of each beat kept as record. It sets the strength of gravity.
   - P_max, how much possibility a place can hold.

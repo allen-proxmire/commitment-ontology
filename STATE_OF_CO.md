@@ -93,7 +93,7 @@ $$p=\left|\sqrt{p_1}\,e^{i\theta_1}+\sqrt{p_2}\,e^{i\theta_2}\right|^2 .$$
 
 **Chances.** The chance of an event somewhere is the possibility there. That is the Born rule, taken as a definition, not derived.
 
-**The electron.** A moving pattern on a network with no backdrop needs four components, not one number per place. Matter steps on the lattice by a short flow that treats every direction of the cube alike (α and β are Dirac's matrices, k the wavenumber in each direction, τ_f the flow per tick, m the mass):
+**The electron.** A moving pattern on a network with no backdrop needs four components, not one number per place. Matter steps on the lattice by a short flow that treats every direction of the cube alike (α and β are Dirac's matrices, k the wavenumber in each direction, τ_f the step's length in ticks, a convention, m the mass):
 
 $$U=e^{-i\tau_f H},\quad H=\sum_j \alpha_j\sin k_j+\beta\Big(m+r\sum_j(1-\cos k_j)\Big),\quad r=\tfrac12 .$$
 

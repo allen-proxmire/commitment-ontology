@@ -2,7 +2,7 @@
 
 *Grades: candidate (proposed, open to reversal), needed (forced by data or exclusion), posited (decided, not derived), chosen (a reading the rules leave open, picked), excluded, shape (a form without a rule), silence (the rules do not speak), reading, open.*
 
-**What it is.** An ontology with two primitives, possibility and commitment. Possibility sits at places on a network and moves between related places; a commitment is an irreversible event that engages it. Time is the count of commitments, matter is what keeps re-committing, and gravity is the pull toward where commitments run slow. Matter moves by one step per tick: a short flow of the lattice Dirac Hamiltonian that treats every direction of the cube alike, with a Wilson term giving the lattice's extra copies of each pattern a mass at the hop scale (chosen, candidate; r = ½ posited). The lattice is a stand-in for the web of relations: the simplest web to compute on, not a claim that the web is a regular grid with a rest frame of its own.
+**What it is.** An ontology with two primitives, possibility and commitment. Possibility sits at places on a network and moves between related places; a commitment is an irreversible event that engages it. Time is the count of commitments, matter is what keeps re-committing, and gravity is the pull toward where commitments run slow. Matter moves by short steps: a short flow of the lattice Dirac Hamiltonian that treats every direction of the cube alike, with a Wilson term giving the lattice's extra copies of each pattern a mass at the hop scale (chosen, candidate; r = ½ posited). The lattice is a stand-in for the web of relations: the simplest web to compute on, not a claim that the web is a regular grid with a rest frame of its own.
 
 ## Where each result comes from
 
@@ -32,7 +32,7 @@
 - r = ½, the Wilson parameter in matter's step.
 
 **Chosen** (readings the rules leave open, picked; candidate).
-- Matter's step: one tick of the lattice Dirac flow with a Wilson term.
+- Matter's step: a short stretch of the lattice Dirac flow with a Wilson term.
 - Locality as a reach that fades fast at the hop scale.
 - How the field enters matter's step; gravity's source following engagements; no backdrop at every order; colour as a three-state kind (C9); measurement completing at N quanta (C8).
 

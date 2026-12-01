@@ -14,7 +14,7 @@ It is incomplete, and says where.
 **What goes in.**
 - The two primitives and their qualities, P1–P8 and C1–C9, each posited or candidate ([`TECHNICAL_APPENDIX.md`](TECHNICAL_APPENDIX.md)).
 - Four constants of CO's own: δ (sets gravity's strength), P_max (a place's capacity), Λ (the birth chance of new places: the cosmological constant) and N (the stopping number for measurement).
-- Matter's step: how a pattern moves on the network each tick, one tick of the lattice Dirac flow with a Wilson term, a small term that keeps the lattice's extra pattern copies heavy (chosen, candidate; r = ½ posited).
+- Matter's step: how a pattern moves on the network: a short stretch of the lattice Dirac flow with a Wilson term, a small term that keeps the lattice's extra pattern copies heavy (chosen, candidate; r = ½ posited).
 - Measured values: G, c, ħ, 1/137, the quark and lepton masses (inputs here, as they are in the standard theories).
 - From quantum mechanics: the Born rule as an identification, Lüders conditioning, the joint law of an entangled pair, an interaction's coupling and pointer basis.
 - For gravity beyond linear order: no backdrop at every order, locality, two derivatives, Lorentz-invariant interactions, the metric identification.

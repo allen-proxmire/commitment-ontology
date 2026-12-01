@@ -52,6 +52,10 @@ With CO's kinds of matter, δ comes out near 0.3 and the grid spacing near 6 to 
 - **Its count of matter over antimatter.** The glow makes matter and antimatter alike, so a black hole that glows away completely cannot give back the matter it swallowed. CO's rules said that count is kept forever. Chosen: the count is kept everywhere except what a black hole swallows, which is lost with it. That is what standard physics expects too.
 - **Where the account ends.** A black hole smaller than one grid spacing, about 3 to 5 Planck masses (a Planck mass is about 20 micrograms), has no edge on the web at all. There CO says nothing.
 
+## What is at the centre?
+
+In Einstein's theory everything falling in reaches a point at the centre where the bending of space becomes infinite. CO's smooth picture of the grid stops where the bending gets as sharp as one hop. That happens a long way from the centre in hops (for a hole of the Sun's mass, at about 5 × 10⁻²⁰ m, still some five hundred billion hops out), but very close in time: from there, anything falling reaches the centre in about one tick by its own clock, for any hole bigger than about two hops. Up to that last tick, falling follows Einstein's path, which CO's rule for how matter moves follows where it has been run. What happens in the last tick is something the rules don't yet say.
+
 ## Black holes and new places
 
 The universe grows by adding places, and a falling grid near a black hole spreads out. One way of filling the gaps was tried: the new place gets a state of its own. It glows by itself, edge or no edge, so it is ruled out. A gentler way exists on paper. This is the same question as for the universe's expansion: see [`births_and_the_sea.md`](births_and_the_sea.md).

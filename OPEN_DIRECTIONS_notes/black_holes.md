@@ -4,7 +4,7 @@ What the rules say of a black hole, and what they leave unsaid. Open note; no ru
 
 ## What is run
 
-On matter's step with the field entering as a drift: a fall through a horizon in one dimension, a hole's horizon and interior in two (light escaping from outside, swept in from inside), and a hole forming from collapsing matter in a radial reduction, horizons crossed within 0.7% of general relativity's times (the field as the shift alone: candidate; [`SPACE_AND_GRAVITY.md`](../SPACE_AND_GRAVITY.md)). The centre is not modelled.
+On matter's step with the field entering as a drift: a fall through a horizon in one dimension, a hole's horizon and interior in two (light escaping from outside, swept in from inside), and a hole forming from collapsing matter in a radial reduction, horizons crossed within 0.7% of general relativity's times (the field as the shift alone: candidate; [`SPACE_AND_GRAVITY.md`](../SPACE_AND_GRAVITY.md)). The centre is not modelled; the fall to it is read below (The centre).
 
 ## The area formula in CO's constants (a restatement)
 
@@ -75,6 +75,20 @@ That the thermal weight survives altered short-wave behaviour, on a lattice incl
 *Its net count.* The count kept since the first commitments is B − L (C6, C7); a hole of the Sun's mass has swallowed about 2 × 10⁵⁶ of it at the Sun's composition, up to 10⁵⁷ from a collapsed core. The radiation makes patterns and antipatterns alike, no field on the relations carrying the count (by identification; not run), so what was swallowed neither comes out nor is cancelled. Exact B − L, radiation at a horizon and complete evaporation cannot all hold, if the radiation runs unbiased to the end. Chosen (posited in C7): B − L is not exact; what a hole has swallowed is lost with it, the standard expectation for a count with no field of its own. Set aside: a remnant keeping the count (10⁵⁶ patterns in a few Planck masses); a field of the count's own, massive or discrete (a massless one coupled to baryon number is excluded at 10⁻⁴⁷, C9; for B − L the same tests apply, by identification).
 
 *Where the account ends.* At r_s = ℓ the mass is ℓc²/2G = √(π/δ) Planck masses, 3 to 5 for ℓ of 6.5 to 10 ℓ_P; below that a horizon has no meaning on the web. The thermal weight is tested only for κℓ/c ≤ 0.02, r_s of 25 hops and more. Silence.
+
+## The centre (reading)
+
+*The step's limit is not an edge.* At a fixed step length the step's only limit (τ_f(3·N/ψ² + mN + ‖b‖₁) < π as a sufficient bound; the exact limit for a uniform drift at m = 0, run C9, applied locally) is reached by a hole's inflow, c√(r_s/r), between r_s/26 (along an axis) and r_s/10 (along a body diagonal) at τ_f = 0.4. It is a condition that quasi-energies not wrap: H is bounded once the centre is cut off at one hop, U(τ_f)ⁿ = e^{−iHnτ_f} exactly for a static field, and any smaller τ_f carries the same flow. For a hole of the Sun's mass at ℓ = 10⁻³¹ m, τ_f ≲ 10⁻¹⁷ keeps every place inside the limit down to one hop from the centre.
+
+*Where the smooth web stops.* The step's carriers stop where the curvature's radius reaches the hop. With K = 12r_s²/r⁶,
+
+  K^(−1/4) = ℓ at r_c = 12^(1/6)(r_s ℓ²)^(1/3) ≈ 1.51 (r_s ℓ²)^(1/3),
+
+about 5 × 10⁻²⁰ m for the Sun's mass at ℓ = 10⁻³¹ m, some 5 × 10¹¹ hops from the centre. A falling pattern goes from r_c to the centre in
+
+  Δτ = (2/3) r_c^(3/2)/(c√r_s) = (2/3)·12^(1/4) ℓ/c ≈ 1.2 ℓ/c,
+
+for any hole larger than about two hops, r_s > 12^(1/4)ℓ, where r_c lies inside the horizon (exact for a fall from rest far away, the leading term for any radial fall that starts outside). Taking the radial tidal stretch r_s/r³ as the measure instead gives (r_s ℓ²)^(1/3) and (2/3) ℓ/c. So, by the free-fall path the step follows where run (1D, to 0.3 r_s), a hole's centre is about one tick of the faller's own time (in the Painlevé–Gullstrand slicing the step uses, also the step's time): everything before it is the step on a smooth web; what that last tick does is not in the rules. Silence.
 
 ## Open
 

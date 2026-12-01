@@ -33,7 +33,7 @@ For expansion the births are what happens and the river is the bookkeeping (chos
 
 *If births cannot exceed one per place per tick:* 3Hτ ≤ 1 needs δε ≤ 1/6; at ε ≈ 0.66, δ ≤ 0.25 and ℓ ≥ 1.15 × 10⁻³⁴ m. Conditional on item 1 and on that cap; not a bound.
 
-*The river and the tick.* The river grows with distance from the chosen centre, and the tick's limit on a drift (about π/τ_f − 3 times light's speed along an axis) is reached at that many Hubble lengths: 4.9 at τ_f = 0.4, 13 at 0.2, 28 at 0.1 (about 2.8 along a body diagonal at 0.4). Since τ_f is a convention and any place can be the centre, this is a limit on one description's reach, not an edge of the network; in the comoving description (births, no river) it does not arise.
+*The river and the step.* The river grows with distance from the chosen centre, and the step's limit on a drift (about π/τ_f − 3 times light's speed along an axis) is reached at that many Hubble lengths: 4.9 at τ_f = 0.4, 13 at 0.2, 28 at 0.1 (about 2.8 along a body diagonal at 0.4). Since τ_f is a convention and any place can be the centre, this is a limit on one description's reach, not an edge of the network; in the comoving description (births, no river) it does not arise.
 
 Grade: reading. With births following the river (chosen, candidate), the birth rate is gravity's constraint and flatness is the stretch being uniform across the ball; that uniformity rests on the beginning and is not shown.
 
