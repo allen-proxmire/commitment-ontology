@@ -24,7 +24,7 @@ With ħc/ℓ⁴ = 4.6 × 10¹⁰⁹ J/m³ at ℓ = 10 ℓ_P and the microwave ba
 
 $$n\,\varepsilon\lesssim10^{-123}.$$
 
-Other bars (the critical density; the high-energy backgrounds) move the exponent by a few. A birth must leave the sea in its lowest state to that precision.
+The bound goes as ℓ⁴, with ℓ = ℓ_P√(4π/δ): about 2 × 10⁻¹²⁵ at δ = 1, 3 × 10⁻¹²⁴ at δ = 0.27, 10⁻¹²³ at δ = 0.13 and 5 × 10⁻¹¹¹ at the photon bound δ = 6 × 10⁻⁸. Other bars (the critical density; the high-energy backgrounds) move the exponent by a few. A birth must leave the sea in its lowest state to that precision.
 
 ## What births leave (desk, one dimension, two components)
 
