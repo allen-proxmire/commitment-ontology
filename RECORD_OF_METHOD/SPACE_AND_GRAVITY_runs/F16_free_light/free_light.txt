@@ -1,0 +1,6 @@
+D_M with free photons gravitating 13868.11 Mpc, without 13907.20 Mpc, shift 0.282%
+1089 H change -7.41%
+500 H change -3.85%
+200 H change -1.65%
+50 H change -0.43%
+theta* precision 0.03% -> shift in sigmas: 9
