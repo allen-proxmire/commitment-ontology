@@ -4,7 +4,7 @@
 
 ## Abstract
 
-Relativity denies a global time, which quantum mechanics assumes. Relativity is built on events, which quantum mechanics does not place. The Commitment Ontology (CO) takes events as primitive. It has two primitives, possibility and commitment:
+Relativity denies a global time, which quantum mechanics assumes. Relativity is built on events, which quantum mechanics does not place. The Commitment Ontology (CO) takes events as foundational. It has two primitives, possibility and commitment:
 
 - Possibility sits at places on a network and moves between related places, conserved in passing.
 - A commitment is an irreversible event that engages possibility.
