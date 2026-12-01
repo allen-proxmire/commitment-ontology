@@ -65,7 +65,7 @@ It asks to be judged as interpretations and ontologies are judged: internal cons
 
 ## 2. The primitives
 
-The rule labels (P1–P9, C1–C10) follow the technical appendix, which states every rule and grade in full. Rules not listed here are stated where they are used.
+Each primitive has a set of qualities, these rule labels (P1–P9, C1–C10) are detailed in the technical appendix, which states every rule and grade in full. Rules not listed here are stated where they are used.
 
 ### 2.1 Possibility
 
