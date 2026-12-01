@@ -69,7 +69,7 @@ Each primitive has a set of qualities, these rule labels (P1–P9, C1–C10) are
 
 ### 2.1 Possibility
 
-The network's places are joined by relations. It is computed on as a cubic lattice with hop length ℓ and tick τ = ℓ/c. The lattice is a stand-in for the web of relations, the simplest web to compute on. It is not a claim that the web is a regular grid. Section 8 lists what needs the lattice itself.
+The network's places are joined by relations. Testing is run on a cubic lattice with hop length ℓ and tick τ = ℓ/c. The lattice is a stand-in for the web of relations, the simplest web to compute on. It is not a claim that the web is a regular grid. Section 8 lists what needs the lattice itself.
 
 Possibility is conserved in passing: no hop makes or loses it. Its rules:
 
