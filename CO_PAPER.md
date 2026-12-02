@@ -2,7 +2,7 @@
 
 *Allen Proxmire*
 
-*December 2026*
+December 2026
 
 ## Abstract
 
