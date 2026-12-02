@@ -1,0 +1,32 @@
+{
+ "with nu^c (16)": {
+  "Weyl fermions": "16",
+  "weak doublets (Witten: must be even)": "4",
+  "sum Y (gravity^2 Y)": "0",
+  "sum Y^3": "0",
+  "SU(2)^2 Y": "0",
+  "SU(3)^2 Y": "0",
+  "SU(3)^3": "0",
+  "sum (B-L) (gravity^2 (B-L))": "0",
+  "sum (B-L)^3": "0",
+  "Y^2 (B-L)": "0",
+  "Y (B-L)^2": "0",
+  "SU(2)^2 (B-L)": "0",
+  "SU(3)^2 (B-L)": "0"
+ },
+ "without nu^c (15)": {
+  "Weyl fermions": "15",
+  "weak doublets (Witten: must be even)": "4",
+  "sum Y (gravity^2 Y)": "0",
+  "sum Y^3": "0",
+  "SU(2)^2 Y": "0",
+  "SU(3)^2 Y": "0",
+  "SU(3)^3": "0",
+  "sum (B-L) (gravity^2 (B-L))": "-1",
+  "sum (B-L)^3": "-1",
+  "Y^2 (B-L)": "0",
+  "Y (B-L)^2": "0",
+  "SU(2)^2 (B-L)": "0",
+  "SU(3)^2 (B-L)": "0"
+ }
+}

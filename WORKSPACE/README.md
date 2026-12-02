@@ -7,3 +7,5 @@ Work in progress, to be sorted into the results docs, open notes and record.
 - `D2_walls_limit/`: the mass walls as the ring grows, against the overlap Hamiltonian.
 - `D3_exact_chirality/`: an exact chiral symmetry of the massless step.
 - `D4_weak_doublet/`: Gioia–Thorngren's doublet charges on the step, against the weak SU(2).
+- `weak_mirrors.md`, `D5_mirror_count/`: gapping the mirror wall by interactions (symmetric mass generation); the anomaly count for one generation.
+- `capacity_admissibility.md`: capacity (P2) against the admissibility bound of lattice chiral constructions.
