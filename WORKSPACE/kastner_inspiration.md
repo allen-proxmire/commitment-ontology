@@ -60,3 +60,5 @@ She says buckyballs (60 atoms) collapse about half the time in a two-slit setup,
 - Her complaint that "abstract" gets used to mean "not real" is the gap "pre-thing" fills: real, not a thing.
 
 References: Kastner, *The Transactional Interpretation of Quantum Mechanics: A Relativistic Treatment* (CUP 2022); Schlatter and Kastner, J. Phys. Commun. 7, 065009 (2023), arXiv:2209.04025; Kastner and Schlatter, arXiv:2604.14239 (2026); Fein et al., Nature Physics 15, 1242 (2019).
+
+**Done (2 Dec).** Leads 4–7: the positioning line and Wigner's friend in CO_PAPER (§1, §6); the agreements, the Born weighting, the size difference and "pre-thing" against "abstract" in CO_PHILOSOPHY_PAPER §4.5. The large-molecule check was already covered by the sodium clusters above 170 kDa.

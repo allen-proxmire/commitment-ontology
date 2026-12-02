@@ -43,7 +43,7 @@ Each result is graded by where it comes from, and every withdrawn step is kept o
 
 Quantum mechanics assumes a global time that relativity denies. Relativity is built on events, which quantum mechanics does not place: its amplitudes evolve smoothly, and the update on measurement has no stated location or trigger.
 
-CO takes the irreversible event as primitive. It belongs with event theories such as Haag's programme (Haag 1990) and Blanchard and Jadczyk's event-enhanced quantum theory (1993, 1995).
+CO takes the irreversible event as primitive. It belongs with event theories such as Haag's programme (Haag 1990) and Blanchard and Jadczyk's event-enhanced quantum theory (1993, 1995), and near Kastner's possibilist transactional interpretation (Kastner 2022), which also takes possibility as real and events as actual. That account says when an event happens and makes the same predictions as standard quantum mechanics; CO's criterion carries a number, N, that experiment could find wrong.
 
 It adds no stochastic or nonlinear term to the evolution between events. It places the Lüders update at engagements, an objective criterion. Like collapse models, this makes a testable departure (Section 9).
 
@@ -245,6 +245,8 @@ In CO, quantum evolution is the step, between engagements. An engagement is an e
 
 Measurement completes once a contact's chain reaches N quanta (N posited; C8 chosen, candidate). There is no wall in size: a body left alone is not resolved in position however heavy, as in quantum mechanics. This rests on commitments inside a body recording nothing of where it is. That clause is needed, given the interference of sodium clusters above 170 kDa (Pedalino et al. 2026).
 
+**Wigner's friend.** With a real update at engagements, a friend's laboratory reaches N at once, so the friend is not in a superposition for anyone outside. The contradiction of Frauchiger and Renner (2018) needs the outer observer to treat the friend's laboratory as evolving unitarily throughout, so it does not arise.
+
 **Gravity's source.** A particle's contribution to gravity's source follows what it has engaged, not its unresolved state (chosen, candidate); a pattern's energy draws without an engagement (P6, P9). The field is classical. Here is how CO stands on the standard objections:
 
 - A mean source of an unresolved state is excluded, since with the Lüders update it would signal faster than light (Bahrami et al. 2014). In CO the source is the body's state given the record of its engagements.
@@ -394,10 +396,12 @@ It is incomplete, and the places are named. It can be broken by two experiments 
 - Corley, Jacobson, Phys. Rev. D 54, 1568 (1996).
 - Deser, Gen. Rel. Grav. 1, 9 (1970).
 - Dvali, Solodukhin, arXiv:0806.3976 (2008).
+- Frauchiger, Renner, Nat. Commun. 9, 3711 (2018).
 - Goyal, Knuth, Skilling, Phys. Rev. A 81, 022109 (2010).
 - Haag, Commun. Math. Phys. 132, 245 (1990).
 - Jacobson, arXiv:gr-qc/9404039 (1994).
 - Jacobson, Liberati, Mattingly, Phys. Rev. D 67, 124011 (2003).
+- Kastner, *The Transactional Interpretation of Quantum Mechanics: A Relativistic Treatment* (Cambridge University Press, 2022).
 - Kogut, Susskind, Phys. Rev. D 11, 395 (1975).
 - LHAASO Collaboration, arXiv:2512.16638 (2025).
 - Leinaas, Myrheim, Nuovo Cimento B 37, 1 (1977).
