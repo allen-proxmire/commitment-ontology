@@ -81,7 +81,7 @@ Einstein's value, twice Newton's. This needs one number fixed by measurement: γ
 
 ## The universe
 
-**The beginning.** All the first possibility in a few places: every place overfilled, so everything commits at once. Those events spread possibility into new places until every place is below the limit and the rush stops. That rapid making of places looks like inflation, with its own end, but short: about 6 e-folds, a growth of a few hundred times in length, against inflation's 60 e-folds. This is a shape only: no numbers yet for the ripples it left.
+**The beginning.** The first possibility is in no place at all. It cannot stay uncommitted, so it commits, all at once: each first commitment makes a place. The first places are overfilled, so they go on committing, and possibility moving between them makes the links between them. Those events spread possibility into new places until every place is below the limit and the rush stops. That rapid making of places looks like inflation, with its own end, but short: about 6 e-folds, a growth of a few hundred times in length, against inflation's 60 e-folds. This is a shape only: no numbers yet for the ripples it left.
 
 **Expansion.** New places appear in empty regions at a steady chance per place. That steady chance is the cosmological constant, Λ, which drives the accelerating expansion. Its value comes from data. Newton's law on a growing shell gives the expansion rate H of the matter and radiation eras (Friedmann's equation):
 

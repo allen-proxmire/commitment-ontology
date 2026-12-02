@@ -1,4 +1,4 @@
-# The Commitment Ontology: Time as a Count of Events, and the Physics the Follows from it
+# The Commitment Ontology: Time as a Count of Events, and the Physics that Follows from it
 
 *Allen Proxmire*
 
