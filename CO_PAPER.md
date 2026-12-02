@@ -110,7 +110,7 @@ Since record only grows, time has one direction (immediate from C3).
 | constant | what it is | what it sets | value |
 |---|---|---|---|
 | δ | the share of each renewal kept as record | gravity's strength, G = δc³ℓ²/(4πħ), so with G measured it fixes ℓ | δ ≤ 1; δ ≳ 6 × 10⁻⁸ if the web has a rest frame (Section 9) |
-| P_max | a place's capacity | the beginning (every place over capacity, committing at once) and how it ends | not given |
+| P_max | a place's capacity | the beginning (every first place over capacity) and how it ends | not given |
 | λ_b | the chance per place per tick that a new place is born, with a birth share P_b | the cosmological constant: λ_b = τc√(3Λ) | 5.5 × 10⁻¹⁸ s⁻¹ per place, from data, that is about 1.8 × 10⁻²⁶ (ℓ/1 m) per tick; P_b open |
 | N | the stopping number: a contact's chain completes a measurement at N quanta | where measurement ends | set by experiment; N ≳ 50 |
 
@@ -256,6 +256,8 @@ This is CO's sharpest difference from quantum accounts of gravity (Section 9).
 
 ## 7. Expansion and black holes
 
+**The beginning (posited, chosen, candidate).** The first possibility is in no place: no place exists before a commitment, and possibility in no place cannot stay uncommitted. Each first commitment makes a place and is that place's first commitment, so every place commits at once, with no order among them. The first commitments are single events: each releases what carries the net count, of one sign, a colour-neutral set of three quark patterns (B = 1) or a dark particle, and none starts a clock. No bound hadron exists at that heat; the sets bind into baryons near the QCD crossover, and, if the weak interaction is the standard one, its trading keeps (28/79)B₀ of the count (reading, conditional; two-handed neutrinos assumed). The first places hold all of the possibility, so they are over capacity, and commitments forced by over-capacity follow until births have spread it below capacity: an epoch of about 6 e-folds in length (not inflation's 60) that ends as inflation's does. A relation is possibility passing between places (candidate). Open: how the first total is divided among the first places, and which first places first relate.
+
 **Expansion.** New places are born in the voids at a constant chance λ_b per place per tick, which gives the cosmological constant. Expansion is births at the rate 3Hτ per place per tick. Births are what happens, and the river of the Painlevé–Gullstrand form is the bookkeeping (chosen, candidate). Friedmann's eras follow by identification.
 
 What a birth requires is that the filled states be left in their lowest state, to about 10⁻¹²³ ħc/ℓ per birth (needed). No rule tried within a short reach meets it (one dimension). For the filled states, the river reads as what happens and the birth as the bookkeeping, in tension with the reading above. Open.
@@ -360,7 +362,7 @@ Notes for each experiment are in [`TESTS_FOR_EXPERIMENTERS/`](TESTS_FOR_EXPERIME
   - a reason for three generations (silence);
   - the first ripples of the early universe (silence).
 - **Colour** comes in three only as a choice.
-- **Dark matter** is a shape: a particle that renews with no channel. Given CO's present inventory it is a fermion, so, if the shape holds, not ultralight (m ≥ 0.13 keV).
+- **Dark matter** is a shape: a particle that renews with no channel. Given CO's present inventory it is a fermion, so, if the shape holds, not ultralight (m ≥ 0.13 keV). A second shape, a closed whole of four patterns under a hidden colour-like count, is a boson and needs new inventory.
 - **Predictions.** There is no tested prediction that differs from established physics, and no number matched where the standard theories are silent.
 - **Record and sign.** Every draw becomes record, which only grows, so no draw is negative: this holds for whole bodies (a box of light weighs M + E/c², the walls' tension lowering a positive draw) and fails place by place (a Casimir gap; the field between two charges). Whether the source is better read as a signed hold, with record kept only at renewals, is open.
 - **Choices.** Where a quality is a choice, the result is a reconstruction, not a derivation.
