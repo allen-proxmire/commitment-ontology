@@ -2020,3 +2020,16 @@ Left open by the split: light is a pattern yet draws (P6), so either a pattern's
 
 Tried: the place a particle renews at moving by Bell's jump process on the step's H (Bell 1986; Dürr, Goldstein, Tumulka and Zanghì 2005): current J_nm = (2/ħ) Im(ψ_n† H_nm ψ_m), rate σ_{n←m} = max(J_nm, 0)/|ψ_m|², jumps only along relations; a |ψ|² distribution of places stays |ψ|² (equivariance). The hope: the |a|² draw at engagements (C8) follows from the place, so the Born rule is earned.
 **Reading.** Nothing is earned beyond Bell-type theory: the rates are built from ψ to keep |ψ|² equivariant, so the jump law is an import, and quantum equilibrium a further one; the Born rule's standing would be Bohmian mechanics', not better. Costs: a definite place makes the renewal's record mark the way, against the dents and the sodium-cluster clause (C10, needed), unless the record is not at the place; light, a pattern (P9), has no place, so photodetection keeps the draw; Bell's beable takes in the filled states, against P9; outcomes of channels that select frequency and direction are not diagonal in place. Not taken; C10 stands.
+
+## 2026-12-02 — Lattice chirality, the walls and the weak interaction (desk, runs D1–D7)
+
+Desk runs, none registered (no ruling rested on them); files in `WORKSPACE/`.
+- D1, D1b: learned-map calibration of the free walk against Dirac. Below the hop scale the map is fixed by the step's own constants (m_B = m, c_B = √(1 + rm), to about 1%); it fails at the hop scale. The copies carry most of the short-time signal; a continuum species per corner cell does not describe any cell, light or corner.
+- D2: the walls as the ring grows, against the Creutz–Horváth–Neuberger overlap Hamiltonian. Same structure (one light handed species per sign, the same edge, no light copies), not the same operator; the Euclidean bridge to the overlap does not apply on a real-time step. Entered in MATTER.md (tuning 2).
+- D3: an exact, non-on-site, non-quantized chiral symmetry of the massless step (γ₅ projected onto the bands), zero on the copies, tail d^{−6}. Entered in OPEN_DIRECTIONS.md (Doublers).
+- D4: Gioia–Thorngren's doublet charges on the step. Present (charge conjugation holds for the Wilson step), but the su(2) they give is particle–hole, not the weak SU(2). Not taken.
+- D5: anomaly count for one generation; 16 with ν^c passes with B − L kept.
+- D6: the two walls are mirror images (P and C swap them, CP keeps each); nothing at the free level tells them apart.
+- D7: a steady diffusion from one wall has the Grabowska–Kaplan form but weakens nothing physical on a short ring.
+Also: capacity (P2) read as an admissibility bound has the right form and is about ten times too loose at ħc/ℓ (WORKSPACE/capacity_admissibility.md). MATTER.md's random-lattice citation corrected (Christ, Friedberg and Lee's free fermions are doubler-free; Griffin and Kieu 1992 find the doublers return with gauge invariance).
+Entered in weak_interaction.md (The two walls) and OPEN_DIRECTIONS.md (The weak interaction).
