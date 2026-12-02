@@ -1,6 +1,8 @@
-# Possibility as a pre-thing: an event ontology tested against physics
+# Possibility as a Pre-thing: an Event Ontology Tested Against Physics
 
-*Allen Proxmire. Independent researcher. Draft, December 2026.*
+*Allen Proxmire
+
+December 2026*
 
 ## Abstract
 
