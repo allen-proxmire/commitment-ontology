@@ -22,4 +22,19 @@ at 25 displacements (axis, face diagonal, body diagonal, |x| up to 12). Map (m, 
 
 **Reading.** Calibration passes: the method recovers the identification with no free knob below the hop scale and shows its edge at the hop scale, as the dispersion predicts. It says nothing about whether the copies are particles; that rests on C1, C4 and run F1d.
 
-Files: `d1_run.py`, `d1_out.json`.
+**D1b: the copies kept to their own corners** (`d1b_corners.py`, `d1b_out.json`). The zone split into eight cells, each k assigned to its nearest corner; in each cell a continuum species with the step's own quadratic expansion about that corner, E² = M₀² + (1 + rM₀)q_u² + (1 − rM₀)q_f², M₀ = m + 2rn (q_u, q_f the momentum along unflipped and flipped directions); m = 0.2.
+
+| model B | median error, t = 3–6 | median error, t = 1–2 (held out) |
+|---|---|---|
+| light species over the whole zone (D1's map, unfitted) | 9.2% | 32% |
+| light species in its own cell only | 8.8% | 72% |
+| all eight, weights 1 | 7.7% | 66% |
+| all eight, weights fitted on t = 3–6 | 6.1% | 83% |
+
+The fitted weights again come out signed and large (light 1.01, the others −17.7 to +9.0).
+
+1. The corners carry much of the short-time signal: in the step's own correlator at x = 0 the corner cells give 73% at t = 1, 40% at t = 3 and 6% at t = 6. That is their share of the signal, not of the mismatch. Control: the light species against the step's own light cell only, corners left out on both sides, misses by 31% at t = 1 and 33% at t = 2, as large as D1's whole short-time mismatch (32%). The light cell's own quadratic expansion is off by that much at short times.
+2. No cell, light or corner, is described by a continuum species using the step's quadratic expansion over its whole cell; the expansion fails well inside each cell. Adding the corners makes the held-out fit worse, and fitted weights do not settle near 1. Two corner types are not particle-like at all: for n = 2 and 3, 1 − rM₀ = −0.1 and −0.6, so those corners are energy maxima along their flipped directions (saddles and a maximum, as in run C8).
+3. Neutral for "the copies are not particles". That ruling is about commitment (C1, C4, F1d). This result is about continuum descriptions of the corner bands.
+
+Files: `d1_run.py`, `d1_out.json`, `d1b_corners.py`, `d1b_out.json`.
