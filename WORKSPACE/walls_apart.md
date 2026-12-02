@@ -21,4 +21,6 @@
 
 **Question to carry (no ruling).** The flow that carries the kind field across the ring is irreversible, and irreversibility is CO's own primitive (commitment; record). Possibility's ratio hopping is already a diffusion (appendix, the static derivation). Can the flow along the inner direction be read as something CO has, the spreading of possibility or of record from the wall where matter commits, so that the wall the kind field starts on is the wall where commitments happen? If so the walls are told apart by which one commits, with no new ingredient. Open: a pattern's not committing does not by itself decouple it (weak_mirrors.md), so this would have to work through where the kind field is sourced, not through the mirrors' silence.
 
+**Taken up (run D7).** A field sourced on one wall and spread by a steady diffusion reaches the far wall weakened as 1/cosh(κL) ≈ 2e^{−|k|L}: the right form, sourced and dissipative, so it tells the walls apart. On a ring of tens of places it weakens nothing physical, since every wavelength longer than the ring passes; decoupling needs |k|L large for physical k, about 10¹³ places for 100 GeV, or relations along the ring that conduct far worse than space's. See `D7_ring_diffusion/D7_result.md`.
+
 References: Grabowska and Kaplan, Phys. Rev. Lett. 116, 211602 (2016).

@@ -31,4 +31,4 @@ The gauge group's anomalies cancel either way. With continuous B − L kept, Σ(
 
 **What tells the walls apart.** Taken up in `walls_apart.md` (run D6).
 
-References: Wen, arXiv:1305.1045 (2013); Wang and Wen, arXiv:1809.11171 (2018); García-Etxebarria and Montero, arXiv:1808.00009 (2018); Razamat and Tong, arXiv:2009.05037 (2021); Zeng, Zhu, Wang and You, arXiv:2202.12355 (2022); Griffin and Kieu, arXiv:hep-lat/9211022 (1992); Tong, JHEP 07 (2022) 001; Wang and You, Symmetry 14, 1475 (2022); Zakharov, Ueda, Verstraete and Beenakker, arXiv:2606.24713 (2026); Golterman and Shamir, arXiv:2603.15985 (2026); Karsten and Smit (1981).
+References: Wen, arXiv:1305.1045 (2013); Wang and Wen, arXiv:1809.11171 (2018); García-Etxebarria and Montero, arXiv:1808.00009 (2018); Razamat and Tong, arXiv:2009.05037 (2021); Zeng, Zhu, Wang and You, arXiv:2202.12355 (2022); Griffin and Kieu, arXiv:hep-lat/9210005 (1992); Tong, JHEP 07 (2022) 001; Wang and You, Symmetry 14, 1475 (2022); Zakharov, Ueda, Verstraete and Beenakker, arXiv:2606.24713 (2026); Golterman and Shamir, arXiv:2603.15985 (2026); Karsten and Smit (1981).

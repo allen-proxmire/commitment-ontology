@@ -66,10 +66,10 @@ Number change (identification with lattice QED, candidate; costs: the filled sta
 
 ## Negative results
 
-No classical current gives g = 2 (loops give g = 1); spin from orbital circulation is not ħ/2; the lattice loop is not the electron's orbit. The one-way hop is excluded: it gives the electron a lifetime of about 10⁻¹⁵ s. A relational lattice alone does not remove the doublers (Christ, Friedberg and Lee 1982).
+No classical current gives g = 2 (loops give g = 1); spin from orbital circulation is not ħ/2; the lattice loop is not the electron's orbit. The one-way hop is excluded: it gives the electron a lifetime of about 10⁻¹⁵ s. A relational lattice alone does not remove the doublers: on a random web the step gives no single light species (run R8). Free fermions on random lattices (Christ, Friedberg and Lee 1982) are doubler-free, but the doublers return once gauge invariance is kept (Griffin and Kieu 1992).
 
 ## Open
 
 The anomalous moment (needs loops); what two particles do on one stock; the covariant coupled walk between commitments; the value of N.
 
-References: Goyal, Knuth and Skilling (2010); Meyer (1996); Bialynicki-Birula (1994); Feynman and Hibbs (1965); Nielsen and Ninomiya (1981); Karsten and Smit (1981); Kaplan (1992); Wilson (1977); Kogut and Susskind (1975); Strang (1968); Collins, Pérez, Sudarsky, Urrutia and Vucetich (2004); Christ, Friedberg and Lee (1982); Perantonis and Wheater (1988); Gupta and Short (2026); Hylleraas (1929); Pauli (1940); Tilloy and Diósi (2016); D'Ariano and Perinotti (2014); Bisio, D'Ariano and Tosini (2015).
+References: Goyal, Knuth and Skilling (2010); Meyer (1996); Bialynicki-Birula (1994); Feynman and Hibbs (1965); Nielsen and Ninomiya (1981); Karsten and Smit (1981); Kaplan (1992); Wilson (1977); Kogut and Susskind (1975); Strang (1968); Collins, Pérez, Sudarsky, Urrutia and Vucetich (2004); Christ, Friedberg and Lee (1982); Griffin and Kieu (1992, hep-lat/9210005); Perantonis and Wheater (1988); Gupta and Short (2026); Hylleraas (1929); Pauli (1940); Tilloy and Diósi (2016); D'Ariano and Perinotti (2014); Bisio, D'Ariano and Tosini (2015).
