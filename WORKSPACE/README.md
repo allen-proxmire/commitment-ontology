@@ -13,3 +13,4 @@ Work in progress, to be sorted into the results docs, open notes and record.
 - `D7_ring_diffusion/`: a field sourced on one wall and spread across the ring by a diffusion.
 
 **Sorted (2 Dec 2026).** Entered elsewhere: D2 in MATTER.md (tuning 2); D3 in OPEN_DIRECTIONS.md (Doublers); D4–D7 and the mirror-image result in OPEN_DIRECTIONS_notes/weak_interaction.md (The two walls) and OPEN_DIRECTIONS.md (The weak interaction); all runs in RECORD_OF_METHOD/MATTER_record.md. Not entered elsewhere: D1 (method calibration) and capacity_admissibility.md. The folders and notes stay here; the entries link to them.
+- `D8_weak_inner/`: an inner direction weaker than space; the second conductance closed.
