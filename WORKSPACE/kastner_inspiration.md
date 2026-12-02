@@ -28,7 +28,7 @@ Question: in CO, does every engagement go through light (the which-way coupling)
 - The spitball of 1 Dec: light "commits without record", the go-between of commitments.
 If yes: a sentence in C8 ("engagements are mediated by light"), which also says why the weak and strong interactions leave no record of their own.
 
-**Checked (engagements_through_light.md).** Partly: of the force carriers only light carries quanta between bodies, so weak contacts start passages light completes; strong hand-ons inside a nucleus or shower may count toward N, which is open. Entered in MATTER.md (Channels) as a reading.
+**Checked (engagements_through_light.md).** Yes, by choice (2 Dec): a chain counts quanta of light only, so every engagement completes through light. Entered in C8, CO_PAPER and MATTER.md.
 
 ## 3. Gravity from events: a close cousin of B2
 

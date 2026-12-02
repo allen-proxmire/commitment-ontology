@@ -2,7 +2,7 @@
 
 Lead 2 of kastner_inspiration.md. In Kastner's account only the massless electromagnetic field makes events; the weak and strong interactions act on possibility. Question: does every engagement in CO go through light?
 
-**Point.** Partly. Read *light* as CO's which-way coupling (C6's and C8's light): free photons and the coupling between charges, so ionization and phonons count. Of the exchanged fields only light is long-ranged; particles in transit (neutrinos, neutrons) also carry quanta between bodies and land through weak or strong contacts, whose products light usually completes. Gluons are confined. The weak force reaches about 10⁻¹⁸ m, and real W and Z decay within about 10⁻¹⁶ m. Gravity adds no engagements of its own. So weak contacts start passages that light completes. Massive particles (electrons, ions, neutrons, neutrinos) also bring quanta in transit. Inside a nucleus or a hadron shower, the strong force hands quanta on among many nucleons, and C8 does not limit a chain's hand-ons to light. So "every engagement completes through light" holds only if a chain's quanta are ruled to be electromagnetic. That is open. Reading.
+**Point.** Yes, by choice (2 Dec, candidate): a chain counts only quanta handed on through light, the electromagnetic (which-way) coupling of free photons and of charges and magnetic moments on each other. Of the exchanged fields only light is long-ranged: gluons are confined; the weak force reaches about 10⁻¹⁸ m, and real W and Z decay within about 10⁻¹⁶ m; gravity adds no engagements. Particles in transit (neutrinos, neutrons) land through weak or strong contacts, and the light that follows carries the chain. So every engagement completes through light.
 
 **Checked against the repo.**
 
@@ -23,8 +23,8 @@ Lead 2 of kastner_inspiration.md. In Kastner's account only the massless electro
 - A gravitational wave or a mass's pull: no engagement; the detector's record runs through light (the interferometer's photons).
 
 **What it sharpens.**
-- *N's unit (candidate).* If a chain's quanta are those handed on through the which-way coupling, every known engagement completes through light. If strong hand-ons count too, a compound nucleus or a hadron shower can reach N by itself. Which is open.
+- *N's unit (chosen, candidate).* A chain's quanta are those handed on through light; a compound nucleus or a hadron shower does not reach N by strong hand-ons, only through the light that follows.
 - *Dark matter.* Unchanged: "no channel" means no contact with ordinary matter by any force but gravity, matching the shape (collisionless, never detected directly).
 - *Why light.* Kastner's reason is that events need a massless field. CO's would be narrower: of the force carriers, light is the one that can carry a quantum between separate bodies.
 
-**Entered (2 Dec).** In MATTER.md, Channels, as a reading, with the open question about strong hand-ons. dark_matter.md unchanged: its line stands.
+**Entered (2 Dec).** Chosen: a chain counts quanta of light only. In the appendix (C8), CO_PAPER and MATTER.md (Channels): every engagement completes through light. dark_matter.md unchanged: its line stands.
