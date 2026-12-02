@@ -16,6 +16,8 @@ If each possible engager i couples with V_i = g·a(x_i), where a(x_i) is the pat
 
 Question: can C8's "which engager takes it is drawn from |a|²" be restated as "the first engagement of a race at rates R_i"? Then the Born weights follow from C8's own exceptional-point rule, and what stays imported is narrower: the reading of a rate of norm leaving the source as a chance per unit time. Checkable on the step: a pattern spread over several engager sites with equal couplings; compare first-engagement statistics with |a_i|². Grade if it holds: candidate. It would remove the one point CO_PHILOSOPHY_PAPER §4.5 concedes to her view.
 
+**Run D10.** The race reproduces standard detection and corrects C8's draw clause: unlike engagers weigh as R_i|a|², which the clause read alone misses. The import is not reduced: the race uses the same Born identification, applied to rates. Neither CO nor her account earns the Born rule outright; §4.5's concession stands as written.
+
 ## 2. Only light makes events
 
 In her account only the massless electromagnetic field makes spacetime events. The weak and strong interactions act on possibility (unitary, "submerged") and make no events of their own.

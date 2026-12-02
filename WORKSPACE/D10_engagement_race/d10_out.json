@@ -1,0 +1,81 @@
+{
+ "A frozen, equal (V=0.05, Gamma=1)": {
+  "|a|^2": [
+   0.5,
+   0.3,
+   0.2
+  ],
+  "race": [
+   0.5,
+   0.3,
+   0.2
+  ],
+  "C8 as written": [
+   0.5,
+   0.3,
+   0.2
+  ],
+  "C8 with line weight R_i": [
+   0.5,
+   0.3,
+   0.2
+  ],
+  "left": 0.0
+ },
+ "A frozen, unequal (V=0.05,0.02,0.08; Gamma=1,0.5,2)": {
+  "|a|^2": [
+   0.5,
+   0.3,
+   0.2
+  ],
+  "race": [
+   0.5,
+   0.3,
+   0.2
+  ],
+  "C8 as written": [
+   0.3569,
+   0.5288,
+   0.1143
+  ],
+  "C8 with line weight R_i": [
+   0.4989,
+   0.3039,
+   0.1973
+  ],
+  "left": 0.0
+ },
+ "B moving packet, three equal engagers": {
+  "race": [
+   0.0102,
+   0.0132,
+   0.0149
+  ],
+  "C8 as written": [
+   0.0106,
+   0.0134,
+   0.0143
+  ],
+  "C8 with line weight R_i": [
+   0.0106,
+   0.0134,
+   0.0143
+  ],
+  "left": 0.9616
+ },
+ "C split packet, two unequal engagers (V=0.05, 0.10)": {
+  "race": [
+   0.0062,
+   0.0251
+  ],
+  "C8 as written": [
+   0.0152,
+   0.0161
+  ],
+  "C8 with line weight R_i": [
+   0.0077,
+   0.0236
+  ],
+  "left": 0.9686
+ }
+}

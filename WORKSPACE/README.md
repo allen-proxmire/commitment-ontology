@@ -17,3 +17,4 @@ Work in progress, to be sorted into the results docs, open notes and record.
 - `mirror_contact.md`, `D9_count_anomaly/`: the contact that would gap the mirrors; capacity keeps the count, which is anomalous.
 - `the_trading.md`: the trading read as spectral flow between the walls; its rate; too weak to gap the mirrors.
 - `kastner_inspiration.md`: leads for CO from two Kastner interviews (the Born weight as a race between engagements; only light makes events; gravity from events).
+- `D10_engagement_race/`: which engager takes a pattern, as a race at C8's own contact rates; C8's draw clause read alone fails for unlike engagers.
