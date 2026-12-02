@@ -1,0 +1,8 @@
+# WORKSPACE
+
+Work in progress, to be sorted into the results docs, open notes and record.
+
+- `chiral_lattice.md`: CO's mass walls and step against lattice chirality (overlap, Craig's measure, Gioia–Thorngren); open questions.
+- `D1_learned_map/`: learned-map calibration of the free walk against Dirac, and the copies by corner cell (D1, D1b).
+- `D2_walls_limit/`: the mass walls as the ring grows, against the overlap Hamiltonian.
+- `D3_exact_chirality/`: an exact chiral symmetry of the massless step.
