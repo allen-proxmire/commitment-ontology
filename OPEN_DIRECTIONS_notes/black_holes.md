@@ -4,7 +4,7 @@ What the rules say of a black hole, and what they leave unsaid. Open note; no ru
 
 ## What is run
 
-On matter's step with the field entering as a drift: a fall through a horizon in one dimension, a hole's horizon and interior in two (light escaping from outside, swept in from inside), and a hole forming from collapsing matter in a radial reduction, horizons crossed within 0.7% of general relativity's times (the field as the shift alone: candidate; [`SPACE_AND_GRAVITY.md`](../SPACE_AND_GRAVITY.md)). The centre is not modelled; the fall to it is read below (The centre).
+On matter's step with the field entering as a drift: a fall through a horizon in one dimension, a hole's horizon and interior in two (light escaping from outside, swept in from inside), and a hole forming from collapsing matter in a radial reduction, horizons crossed within 0.7% of general relativity's times (the field as the shift alone: candidate; [`SPACE_AND_GRAVITY.md`](../PHYSICS/SPACE_AND_GRAVITY.md)). The centre is not modelled; the fall to it is read below (The centre).
 
 ## The area formula in CO's constants (a restatement)
 
@@ -68,7 +68,7 @@ That the thermal weight survives altered short-wave behaviour, on a lattice incl
 
 ## What falls in
 
-*Its state.* No rule recovers it, and none is broken if it is lost: the step is reversible between engagements, but an engagement's update is not (C8), so CO does not ask the whole to evolve reversibly. The cost is the known one: a state lost this way tends to break energy conservation (Banks, Peskin and Susskind 1984), by amounts that need not be large (Unruh and Wald 1995); gravity's classical source already conserves energy only on average ([`SPACE_AND_GRAVITY.md`](../SPACE_AND_GRAVITY.md), Classical source). The runs above do not show what the radiation carries: free, one mode, no correlations. Open.
+*Its state.* No rule recovers it, and none is broken if it is lost: the step is reversible between engagements, but an engagement's update is not (C8), so CO does not ask the whole to evolve reversibly. The cost is the known one: a state lost this way tends to break energy conservation (Banks, Peskin and Susskind 1984), by amounts that need not be large (Unruh and Wald 1995); gravity's classical source already conserves energy only on average ([`SPACE_AND_GRAVITY.md`](../PHYSICS/SPACE_AND_GRAVITY.md), Classical source). The runs above do not show what the radiation carries: free, one mode, no correlations. Open.
 
 *Its energy and charge.* Energy returns in the radiation if the thermal occupation carries a flux (not computed). Charge is flux on the relations: it shows outside and can be radiated with a bias (the standard result, by identification; not run).
 

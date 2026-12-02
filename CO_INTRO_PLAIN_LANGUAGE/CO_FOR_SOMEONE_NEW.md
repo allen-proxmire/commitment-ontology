@@ -1,6 +1,6 @@
 # CO for someone new
 
-*For anyone. No physics background needed. Every picture below is only a picture; the real statements are in [`STATE_OF_CO.md`](STATE_OF_CO.md) and [`ONE_PAGE.md`](ONE_PAGE.md).*
+*For anyone. No physics background needed. Every picture below is only a picture; the real statements are in [`CO_PLAIN_LANGUAGE.md`](CO_PLAIN_LANGUAGE.md) and [`ONE_PAGE.md`](../ONE_PAGE.md).*
 
 ## The one idea
 
@@ -83,7 +83,7 @@ No weak force (the one behind radioactivity). No reason for the three families o
 - The tunings, which come with the grid's rest frame.
 - Strong gravity and spinning bodies in three dimensions.
 - The weak force.
-- **New places and empty space.** Empty space is not nothing: the field matter is made of sits in its calmest state everywhere. When the universe adds a place, the place has to be fitted in without a ripple, to about one part in 10¹²³. A sudden birth does not manage it; a gentle one might. Plain account: [`births_and_the_sea.md`](OPEN_DIRECTIONS_notes/births_and_the_sea.md).
-- **Where a black hole keeps its entropy.** A candidate: not in the places of its edge, but in the links of empty space that the edge cuts. Plain account: [`black_holes_in_plain_words.md`](OPEN_DIRECTIONS_notes/black_holes_in_plain_words.md).
+- **New places and empty space.** Empty space is not nothing: the field matter is made of sits in its calmest state everywhere. When the universe adds a place, the place has to be fitted in without a ripple, to about one part in 10¹²³. A sudden birth does not manage it; a gentle one might. Plain account: [`births_and_the_sea.md`](../OPEN_DIRECTIONS_notes/births_and_the_sea.md).
+- **Where a black hole keeps its entropy.** A candidate: not in the places of its edge, but in the links of empty space that the edge cuts. Plain account: [`black_holes_in_plain_words.md`](../OPEN_DIRECTIONS_notes/black_holes_in_plain_words.md).
 
 Independent, speculative, not peer-reviewed.

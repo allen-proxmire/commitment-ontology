@@ -411,4 +411,4 @@ It is incomplete, and the places are named. It can be broken by two experiments 
 - Wald, Phys. Rev. D 33, 3613 (1986).
 - Wilson, in *New Phenomena in Subnuclear Physics*, ed. A. Zichichi (Plenum, 1977) (Erice lectures, 1975).
 
-The full rules and grades are in [`TECHNICAL_APPENDIX.md`](TECHNICAL_APPENDIX.md), what is open in [`OPEN_DIRECTIONS.md`](OPEN_DIRECTIONS.md), and every route tried in [`RECORD_OF_METHOD/`](RECORD_OF_METHOD/).
+The full rules and grades are in [`TECHNICAL_APPENDIX.md`](TECHNICAL_APPENDIX.md), what is open in [`OPEN_DIRECTIONS.md`](OPEN_DIRECTIONS_notes/OPEN_DIRECTIONS.md), and every route tried in [`RECORD_OF_METHOD/`](RECORD_OF_METHOD/).

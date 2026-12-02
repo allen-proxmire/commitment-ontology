@@ -29,7 +29,7 @@ Commitment (the C rules):
 - At the beginning, every place was overfilled and everything committed at once.
 - A measurement is an event taking in a passing quantum through a matching channel; once the chain of contacts reaches N quanta, it cannot be undone.
 
-The full list, with equations and grades, is in [`TECHNICAL_APPENDIX.md`](TECHNICAL_APPENDIX.md).
+The full list, with equations and grades, is in [`TECHNICAL_APPENDIX.md`](../TECHNICAL_APPENDIX.md).
 
 ## What follows
 
@@ -121,7 +121,7 @@ At long wavelengths this is Dirac's equation: the electron, with spin ½. A latt
 
 **Its weakest point.** The lattice picks a rest frame (this comes with the grid, the stand-in; whether a web without such a frame is free of what follows is open). Once quantum corrections come in, different species could get slightly different top speeds unless those speeds are set equal by hand. The tuning is kept in the stand-in on purpose: the same frame is what makes the photon and neutrino tests possible, and the only known way out would remove the photon test (and, in one form, the neutrino test). So it stands at tree level: the simplest level, before those quantum corrections.
 
-**How it could be tested.** Four ways, each in [`ONE_PAGE.md`](ONE_PAGE.md) and [`TESTS_FOR_EXPERIMENTERS/`](TESTS_FOR_EXPERIMENTERS/):
+**How it could be tested.** Four ways, each in [`ONE_PAGE.md`](../ONE_PAGE.md) and [`TESTS_FOR_EXPERIMENTERS/`](../TESTS_FOR_EXPERIMENTERS/):
 - Gravity should never entangle two masses.
 - The number N should be the same in every system.
 - Very high-energy photons should split into electron pairs above a ceiling (a test of the grid, not of CO's core: it needs the web to have a rest frame of its own, as the grid has): roughly 9–16 PeV (peta-electronvolts) at the present candidate bound, higher if the hop is smaller, and the same for every source in a given direction. The highest seen so far is 3.7 PeV.

@@ -1,6 +1,6 @@
 # A proposed check: can gravity alone entangle two masses?
 
-*For groups building matter-wave and levitated-mass experiments toward gravitationally mediated entanglement. One page; detail in [`OPEN_DIRECTIONS_notes/prediction_map.md`](../OPEN_DIRECTIONS_notes/prediction_map.md) and [`SPACE_AND_GRAVITY.md`](../SPACE_AND_GRAVITY.md) (Classical source).*
+*For groups building matter-wave and levitated-mass experiments toward gravitationally mediated entanglement. One page; detail in [`OPEN_DIRECTIONS_notes/prediction_map.md`](../OPEN_DIRECTIONS_notes/prediction_map.md) and [`SPACE_AND_GRAVITY.md`](../PHYSICS/SPACE_AND_GRAVITY.md) (Classical source).*
 
 **The question.** Two masses are each put in a superposition of two places and left to interact through gravity only. Do they come out entangled?
 

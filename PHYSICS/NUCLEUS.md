@@ -1,6 +1,6 @@
 # Nucleus
 
-What the two primitives do not reach, and why. Results only; every route tried is in [`RECORD_OF_METHOD/`](RECORD_OF_METHOD/).
+What the two primitives do not reach, and why. Results only; every route tried is in [`RECORD_OF_METHOD/`](../RECORD_OF_METHOD/).
 
 ## What is added
 
@@ -10,7 +10,7 @@ The quark and lepton masses and the strength of the electromagnetic coupling (1/
 
 *Colour is not space.* Colour is a three-component internal arrow whose orientation is a convention at each point. The only three-valued structure the primitives supply is spatial, the three lines through a place, and an SU(3) acting on that triad rotates with space: SO(3) is a subgroup of SU(3), not a factor. **The three lines of space are not colour.**
 
-*The four carries only charge.* The matter sector's internal state is four-dimensional, an irreducible representation of the Clifford algebra. By Schur's lemma the only operators commuting with the walk's dynamics are scalars, so the only internal symmetry it supports is U(1), charge. Under rotations it splits as two spin-½ doublets, with no triplet. Colour would need a new factor, an internal three added to the inventory ([`clifford_commutant.py`](RECORD_OF_METHOD/NUCLEUS_notes/clifford_commutant.py)).
+*The four carries only charge.* The matter sector's internal state is four-dimensional, an irreducible representation of the Clifford algebra. By Schur's lemma the only operators commuting with the walk's dynamics are scalars, so the only internal symmetry it supports is U(1), charge. Under rotations it splits as two spin-½ doublets, with no triplet. Colour would need a new factor, an internal three added to the inventory ([`clifford_commutant.py`](../RECORD_OF_METHOD/NUCLEUS_notes/clifford_commutant.py)).
 
 *What is missing (the wall).* On the network, CO carries real quantities (held share, stretch, one-way part, shear, ratio) and one non-commuting matching, space's frame. On patterns it carries one complex phase (charge) and the four. Every three-valued thing in it is a spatial vector. The nucleus needs, on each quark, a three-component *complex* scalar that leaves space alone, and on each relation a unitary 3 × 3 matching between them. Two primitives supply neither. Six routes to that three were tried and closed, each finding the three had been put in by hand: possibility in sorts; the Clifford four; the three lines of space; tiles with a tile mass; one particle three times on a shared cycle (gives flavour, not colour); parallel relations (removed at formation).
 
@@ -38,13 +38,13 @@ What C9 takes: the count, three (chosen; the measured count); unit determinant (
 
 *Binding and the spectrum.* A linear binding cost needs the relations between quarks to hold one quantum per grain a: E = (ħc/a²)L, the strong-coupling flux string (Kogut–Susskind 1975), with a = ħc/√σ ≈ 0.45 fm, the QCD scale renamed. By identification (candidate; conditional on C9, the speed tuning (chosen), the colour field quantised with its posited cost and coupling, and the quark masses as inputs): CO's colour sector has lattice QCD's continuum limit (ℓ ≪ ħc/Λ_QCD, so it is effectively at it; real time against Euclidean does not matter, the spectrum belongs to the theory), so confinement and the hadron spectrum follow as lattice QCD computes them, the nucleon's mass included (about 940 MeV; the quark masses supply about 10%, and in the trace decomposition the rest is the gluon trace anomaly). Electromagnetic and isospin splittings (the neutron–proton difference) need the quarks' charges, which wait on the kind label. Confinement there is established numerically, not proved (compare the open Yang–Mills mass gap). CO adds nothing of its own to these numbers.
 
-*On the step, in one dimension.* With the which-way field (one charge, not three colours) in place of colour, chains of 8 and 10 places show the same pattern: charges with no bare mass leave a neutral bound state of mass 0.68g, 21% above the exact 0.564g; with heavy charges a held whole charge's string holds for four links, then breaks into two neutral things; a held half charge keeps its string (runs C16; reading; [`OPEN_DIRECTIONS_notes/how_patterns_combine.md`](OPEN_DIRECTIONS_notes/how_patterns_combine.md)).
+*On the step, in one dimension.* With the which-way field (one charge, not three colours) in place of colour, chains of 8 and 10 places show the same pattern: charges with no bare mass leave a neutral bound state of mass 0.68g, 21% above the exact 0.564g; with heavy charges a held whole charge's string holds for four links, then breaks into two neutral things; a held half charge keeps its string (runs C16; reading; [`OPEN_DIRECTIONS_notes/how_patterns_combine.md`](../OPEN_DIRECTIONS_notes/how_patterns_combine.md)).
 
 ## Three kinds of wall
 
 - **Silences.** Nothing selects three colours. Passable only by a new rule; C9 is that rule, and three is chosen.
 - **Representation theorems.** The four carries only U(1) (Schur). No lattice premise; not passable from inside.
-- **Continuum no-gos.** Nielsen–Ninomiya and Coleman–Mandula assume premises that fail at the hop, so they have loopholes; using the Coleman–Mandula loophole lands on Schur. Hold-and-release is chirality-blind (checked to 10⁻¹⁴, [`hold_chirality_check.py`](RECORD_OF_METHOD/NUCLEUS_notes/hold_chirality_check.py)).
+- **Continuum no-gos.** Nielsen–Ninomiya and Coleman–Mandula assume premises that fail at the hop, so they have loopholes; using the Coleman–Mandula loophole lands on Schur. Hold-and-release is chirality-blind (checked to 10⁻¹⁴, [`hold_chirality_check.py`](../RECORD_OF_METHOD/NUCLEUS_notes/hold_chirality_check.py)).
 
 ## Entanglement (candidate)
 
