@@ -9,3 +9,4 @@ Work in progress, to be sorted into the results docs, open notes and record.
 - `D4_weak_doublet/`: Gioia–Thorngren's doublet charges on the step, against the weak SU(2).
 - `weak_mirrors.md`, `D5_mirror_count/`: gapping the mirror wall by interactions (symmetric mass generation); the anomaly count for one generation.
 - `capacity_admissibility.md`: capacity (P2) against the admissibility bound of lattice chiral constructions.
+- `walls_apart.md`, `D6_ring_parity/`: the two walls as mirror images (P and C swap them, CP keeps each); what could tell them apart.

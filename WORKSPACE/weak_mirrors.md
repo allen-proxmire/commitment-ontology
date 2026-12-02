@@ -2,6 +2,8 @@
 
 **Point.** The shape in `weak_interaction.md` puts one generation, left-handed, on one wall of the inner ring and leaves a mirror copy on the far wall. Symmetric mass generation is the proposal that interactions can give such mirrors a mass with no symmetry broken, provided the symmetry kept has no anomaly. With B − L kept, one generation passes that count only with a right-handed neutrino, which fits CO's working assumptions (neutrinos taken two-handed with Dirac masses; C7's B − L, a shape). What it asks of CO is a strong interaction among patterns on one wall only, which CO does not have. Shape; nothing derived.
 
+Earlier reading on record: `OPEN_DIRECTIONS_notes/how_patterns_combine.md` (12 Nov, Can the corners carry gauge charges?) already names this route and sixteen per generation. This note adds the exact count, B − L and the ring.
+
 **The count (run D5, exact arithmetic).** One generation as left-handed fields: Q, u^c, d^c, L, e^c, with or without ν^c.
 
 | | with ν^c | without |
@@ -27,6 +29,6 @@ The gauge group's anomalies cancel either way. With continuous B − L kept, Σ(
 
 **On Nielsen–Ninomiya and a relational grid.** The theorem assumes a regular, translation-invariant lattice, so it does not apply to a relational web as a theorem (NUCLEUS.md, Continuum no-gos). That does not give one light species: CO's own run on a random relational lattice found no clean species at all, a broad pile of near-zero modes (run R8). In the literature, free fermions on random lattices were proposed as doubler-free (Christ, Friedberg and Lee 1982), and doubling returns once gauge invariance is kept (Griffin and Kieu 1992, two dimensions, abelian). The underlying reason is the anomaly, not the grid: an exactly kept, on-site handedness with one light species would have no anomaly, and the continuum theory has one (Karsten and Smit 1981). Any web that reproduces the continuum at long distance meets it. The ways through are the known ones: give up exact on-site handedness (the Wilson turn, the step's choice), or remove mirrors by interactions (this note).
 
-**Question to carry (no ruling).** Is there anything in CO's qualities that tells the two walls apart, so that an interaction on one wall is a consequence and not a posit? Candidates to look at: the direction field's resting value (weak_interaction.md, What the direction belongs to), which already singles out what is neutral.
+**What tells the walls apart.** Taken up in `walls_apart.md` (run D6).
 
 References: Wen, arXiv:1305.1045 (2013); Wang and Wen, arXiv:1809.11171 (2018); García-Etxebarria and Montero, arXiv:1808.00009 (2018); Razamat and Tong, arXiv:2009.05037 (2021); Zeng, Zhu, Wang and You, arXiv:2202.12355 (2022); Griffin and Kieu, arXiv:hep-lat/9211022 (1992); Tong, JHEP 07 (2022) 001; Wang and You, Symmetry 14, 1475 (2022); Zakharov, Ueda, Verstraete and Beenakker, arXiv:2606.24713 (2026); Golterman and Shamir, arXiv:2603.15985 (2026); Karsten and Smit (1981).

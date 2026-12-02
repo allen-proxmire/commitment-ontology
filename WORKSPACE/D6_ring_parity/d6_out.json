@@ -1,0 +1,114 @@
+{
+ "(a) max |Pi H(k) Pi^+ - H(-k)|": 0.0,
+ "(c) ring reflection alone, best 4x4 matrix: max |(R x 1) H(k) (R x 1)^+ - H(k)|": 1.0,
+ "(c) space parity alone: max |(1 x beta) H(k) (1 x beta) - H(-k)|": 1.0,
+ "(c) 4x4 matrices making ring reflection alone a symmetry": 0,
+ "(b) state: g5, weight at wall (L-1|L), at wall (2L-1|0)": [
+  -0.999606654035736,
+  0.9807907014939465,
+  0.0006015121714336047
+ ],
+ "(b) its image: g5, weight at wall (L-1|L), at wall (2L-1|0)": [
+  0.9996066540357356,
+  0.0006015121714336047,
+  0.9807907014939465
+ ],
+ "(b) image is an eigenstate of H(-k) with the same energy": 1.5252057395099606e-15,
+ "(d) site-local C: solutions": 0,
+ "(d) C with the ring reflection: solutions": 1,
+ "(d) max |(R x C) H(k) (R x C)^+ + H(-k)^*|": 1.7763568394002505e-15,
+ "(e) C.Pi is site-local (no reflection left)": true,
+ "(e) max |(C.Pi) H(k) (C.Pi)^+ + H(k)^*|": 1.7763568394002505e-15,
+ "(f) directed hop around the ring": {
+  "0.0": {
+   "max |Pi H Pi^+ - H(-k)|": 0.0,
+   "wall states": {
+    "k=0.05, g5=-1.000": {
+     "|E|": 0.050009,
+     "wall": "L-1|L",
+     "width (rms places)": 1.336
+    },
+    "k=0.05, g5=+1.000": {
+     "|E|": 0.050009,
+     "wall": "2L-1|0",
+     "width (rms places)": 1.336
+    },
+    "k=0.3, g5=-1.000": {
+     "|E|": 0.295523,
+     "wall": "L-1|L",
+     "width (rms places)": 1.3273
+    },
+    "k=0.3, g5=+1.000": {
+     "|E|": 0.295523,
+     "wall": "2L-1|0",
+     "width (rms places)": 1.3273
+    }
+   },
+   "leftover mass at k=0, L=6,8,10": {
+    "6": 0.016074020357065563,
+    "8": 0.00808219629764832,
+    "10": 0.0038345121053383504
+   }
+  },
+  "0.1": {
+   "max |Pi H Pi^+ - H(-k)|": 0.1,
+   "wall states": {
+    "k=0.05, g5=-0.995": {
+     "|E|": 0.049758,
+     "wall": "L-1|L",
+     "width (rms places)": 1.3287
+    },
+    "k=0.05, g5=+0.995": {
+     "|E|": 0.049758,
+     "wall": "2L-1|0",
+     "width (rms places)": 1.3287
+    },
+    "k=0.3, g5=-0.995": {
+     "|E|": 0.294042,
+     "wall": "L-1|L",
+     "width (rms places)": 1.3194
+    },
+    "k=0.3, g5=+0.995": {
+     "|E|": 0.294042,
+     "wall": "2L-1|0",
+     "width (rms places)": 1.3194
+    }
+   },
+   "leftover mass at k=0, L=6,8,10": {
+    "6": 0.015981364158539613,
+    "8": 0.007997185944941181,
+    "10": 0.003776843580052162
+   }
+  },
+  "0.3": {
+   "max |Pi H Pi^+ - H(-k)|": 0.3,
+   "wall states": {
+    "k=0.05, g5=-0.954": {
+     "|E|": 0.0477,
+     "wall": "L-1|L",
+     "width (rms places)": 1.2689
+    },
+    "k=0.05, g5=+0.954": {
+     "|E|": 0.0477,
+     "wall": "2L-1|0",
+     "width (rms places)": 1.2689
+    },
+    "k=0.3, g5=-0.954": {
+     "|E|": 0.281914,
+     "wall": "L-1|L",
+     "width (rms places)": 1.256
+    },
+    "k=0.3, g5=+0.954": {
+     "|E|": 0.281914,
+     "wall": "2L-1|0",
+     "width (rms places)": 1.256
+    }
+   },
+   "leftover mass at k=0, L=6,8,10": {
+    "6": 0.015170912874640608,
+    "8": 0.007289275275295778,
+    "10": 0.0033111406077223344
+   }
+  }
+ }
+}
