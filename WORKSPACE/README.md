@@ -15,3 +15,4 @@ Work in progress, to be sorted into the results docs, open notes and record.
 **Sorted (2 Dec 2026).** Entered elsewhere: D2 in PHYSICS/MATTER.md (tuning 2); D3 in OPEN_DIRECTIONS_notes/OPEN_DIRECTIONS.md (Doublers); D4–D7 and the mirror-image result in OPEN_DIRECTIONS_notes/weak_interaction.md (The two walls) and OPEN_DIRECTIONS_notes/OPEN_DIRECTIONS.md (The weak interaction); all runs in RECORD_OF_METHOD/MATTER_record.md. Not entered elsewhere: D1 (method calibration) and capacity_admissibility.md. The folders and notes stay here; the entries link to them.
 - `D8_weak_inner/`: an inner direction weaker than space; the second conductance closed.
 - `mirror_contact.md`, `D9_count_anomaly/`: the contact that would gap the mirrors; capacity keeps the count, which is anomalous.
+- `the_trading.md`: the trading read as spectral flow between the walls; its rate; too weak to gap the mirrors.
