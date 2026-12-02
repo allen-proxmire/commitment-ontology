@@ -19,6 +19,14 @@
 - The finer grids are a device for defining the phase, not places. In CO, ℓ is the hop scale (ℓ ≲ 2.4 × 10⁻³¹ m) and nothing lies beneath it; the measure the device produces lives on the original grid, so the device does not conflict with that.
 - The weak interaction is a shape in CO (a two-way kind label and a field for its left-handed turn). The measure applies only once that shape has a rule.
 
-**Question to carry (no ruling).** Craig's bound on field strength at the grid scale, the admissibility condition, keeps each plaquette's field small. CO has its own cap at the grid scale, P_max, a place's capacity. Whether the admissibility bound can be read as a consequence of capacity is open; a yes would make the bound a result rather than an assumption on CO's side.
+**The step's own chirality (run D3).** With no walls, the massless step carries an exact chiral symmetry analogous to Gioia and Thorngren's, for a vector-like Dirac species: γ₅ projected onto the step's two energy bands (the obvious construction, which commutes with the step automatically),
+
+S(k) = γ₅ (s² + M (s·α)β) / E², S² = s²/E²,
+
+with s_j = sin k_j, M = rW(k), E² = s² + M². It is the ordinary handedness at the light species and exactly zero on all seven copies. It is not on-site and not quantized, quasi-local with a power-law tail d^{−6}. Gauge fields untested. It cannot be gauged as an ordinary U(1): it generates the real line, it is not on-site, and the axial charge of a Dirac species carries the ABJ anomaly. The wall above stands. Reading, candidate.
+
+**Question to carry: the weak doublet (no ruling).** Gioia and Thorngren's second construction, a Weyl doublet, has two quantized charges. They do not commute: they generate an Onsager algebra on the lattice and an su(2) flavour symmetry at low energy, and a global SU(2) anomaly protects the pair. The weak interaction is an SU(2) acting on left-handed doublets. Their construction needs a Weyl doublet; the step's light species is a Dirac fermion. Whether the step's two kinds (CO's shape for the weak interaction), taken one-handed, can be given such a pair of quantized charges is open.
+
+**Question to carry: admissibility and capacity (no ruling).** Craig's bound on field strength at the grid scale, the admissibility condition, keeps each plaquette's field small. CO has its own cap at the grid scale, P_max, a place's capacity. Whether the admissibility bound can be read as a consequence of capacity is open; a yes would make the bound a result rather than an assumption on CO's side.
 
 References: Creutz, Horváth and Neuberger (2001, hep-lat/0110009); Clancy (2023, arXiv:2312.08647); Gioia and Thorngren (2025, arXiv:2503.07708); Kaplan (1992); Golterman, Jansen, Petcher and Vink (1993); Narayanan and Neuberger (1993, 1995); Neuberger (1998); Kikukawa and Noguchi (1999); Lüscher (1999); Craig, arXiv:2610.09093 (2026).
