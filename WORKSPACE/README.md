@@ -16,3 +16,4 @@ Work in progress, to be sorted into the results docs, open notes and record.
 - `D8_weak_inner/`: an inner direction weaker than space; the second conductance closed.
 - `mirror_contact.md`, `D9_count_anomaly/`: the contact that would gap the mirrors; capacity keeps the count, which is anomalous.
 - `the_trading.md`: the trading read as spectral flow between the walls; its rate; too weak to gap the mirrors.
+- `kastner_inspiration.md`: leads for CO from two Kastner interviews (the Born weight as a race between engagements; only light makes events; gravity from events).
