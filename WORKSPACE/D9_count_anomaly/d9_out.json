@@ -1,0 +1,60 @@
+{
+ "N = 3B + L (count)": {
+  "sum q (gravity^2)": "0",
+  "sum q^3": "0",
+  "SU(2)^2 q": "4",
+  "SU(3)^2 q": "0",
+  "Y^2 q": "-2"
+ },
+ "B + L": {
+  "sum q (gravity^2)": "0",
+  "sum q^3": "0",
+  "SU(2)^2 q": "2",
+  "SU(3)^2 q": "0",
+  "Y^2 q": "-1"
+ },
+ "B - L": {
+  "sum q (gravity^2)": "0",
+  "sum q^3": "0",
+  "SU(2)^2 q": "0",
+  "SU(3)^2 q": "0",
+  "Y^2 q": "0"
+ },
+ "overall phase of all 16": {
+  "sum q (gravity^2)": "16",
+  "sum q^3": "16",
+  "SU(2)^2 q": "4",
+  "SU(3)^2 q": "4",
+  "Y^2 q": "10/3"
+ },
+ "contacts": {
+  "Q Q Q L": {
+   "Y": "0",
+   "delta B": "1",
+   "delta L": "1",
+   "delta (B-L)": "0",
+   "delta (B+L)": "2"
+  },
+  "u^c u^c d^c e^c": {
+   "Y": "0",
+   "delta B": "-1",
+   "delta L": "-1",
+   "delta (B-L)": "0",
+   "delta (B+L)": "-2"
+  },
+  "Q Q u^c* e^c*": {
+   "Y": "0",
+   "delta B": "1",
+   "delta L": "1",
+   "delta (B-L)": "0",
+   "delta (B+L)": "2"
+  },
+  "nu^c nu^c (pair)": {
+   "Y": "0",
+   "delta B": "0",
+   "delta L": "-2",
+   "delta (B-L)": "2",
+   "delta (B+L)": "-2"
+  }
+ }
+}
