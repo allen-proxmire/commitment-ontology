@@ -66,7 +66,7 @@ Number change (identification with lattice QED, candidate; costs: the filled sta
 
 ## Negative results
 
-No classical current gives g = 2 (loops give g = 1); spin from orbital circulation is not ħ/2; the lattice loop is not the electron's orbit. The one-way hop is excluded: it gives the electron a lifetime of about 10⁻¹⁵ s. A relational lattice alone does not remove the doublers: on a random web the step gives no single light species (run R8). Free fermions on random lattices (Christ, Friedberg and Lee 1982) are doubler-free, but the doublers return once gauge invariance is kept (Griffin and Kieu 1992).
+No classical current gives g = 2 (loops give g = 1); spin from orbital circulation is not ħ/2; the lattice loop is not the electron's orbit. The one-way hop is excluded: it gives the electron a lifetime of about 10⁻¹⁵ s. A relational lattice alone does not remove the doublers: on a random web the step gives no single light species (run R8). Free fermions on random lattices (Christ, Friedberg and Lee 1982) are doubler-free, but the doublers return once gauge invariance is kept (a two-dimensional abelian test; Griffin and Kieu 1992).
 
 ## Open
 
