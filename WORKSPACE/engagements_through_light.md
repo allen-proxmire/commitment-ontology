@@ -2,18 +2,18 @@
 
 Lead 2 of kastner_inspiration.md. In Kastner's account only the massless electromagnetic field makes events; the weak and strong interactions act on possibility. Question: does every engagement in CO go through light?
 
-**Point.** Yes in every known setting, as a consequence of C8 rather than a new rule. An engagement needs a quantum in transit reaching a broad final state, and a chain reaching N quanta. Of the carriers, only light travels freely between bodies. Gluons are confined. W and Z decay within about 10⁻¹⁸ m. Gravity adds no engagements of its own (SPACE_AND_GRAVITY, Classical source). Neutrinos interact too rarely to build a chain. So a weak or strong contact can start a passage, but the chain that makes it an engagement is carried by light. Reading; no ruling.
+**Point.** Partly. Read *light* as CO's which-way coupling (C6's and C8's light): free photons and the coupling between charges, so ionization and phonons count. Of the exchanged fields only light is long-ranged; particles in transit (neutrinos, neutrons) also carry quanta between bodies and land through weak or strong contacts, whose products light usually completes. Gluons are confined. The weak force reaches about 10⁻¹⁸ m, and real W and Z decay within about 10⁻¹⁶ m. Gravity adds no engagements of its own. So weak contacts start passages that light completes. Massive particles (electrons, ions, neutrons, neutrinos) also bring quanta in transit. Inside a nucleus or a hadron shower, the strong force hands quanta on among many nucleons, and C8 does not limit a chain's hand-ons to light. So "every engagement completes through light" holds only if a chain's quanta are ruled to be electromagnetic. That is open. Reading.
 
 **Checked against the repo.**
 
 | item | where | fits? |
 |---|---|---|
 | gravity adds no engagements of its own | SPACE_AND_GRAVITY, Classical source (chosen, candidate) | yes: a case of the reading |
-| C8's channel clause (frequency and direction) follows from the walk and the which-way phase | appendix C8, MATTER Channels | yes: the clause is derived for light |
+| C8's channel clause (frequency and direction) follows from the walk and the which-way phase, for a classical drive and a translation-invariant engager, within a width (candidate) | appendix C8, MATTER Channels | yes: the clause is derived for light |
 | the trading needs no commitment | WORKSPACE/the_trading.md | yes: the weak interaction acts on patterns |
 | N platforms (adamantane spins, Rydberg arrays, the stopping-number echo) | N signature note, TESTS_FOR_EXPERIMENTERS | yes: all couple through electromagnetism |
-| silicon crossed coherently by thermal neutrons despite an open absorption channel | MATTER_record, C8's cold reading | yes: a capture would be a strong contact whose chain (the γ cascade, the recoil) is carried by light |
-| "colour is a channel for gluons" | dark_matter.md, The shape | to reword: colour contacts are passages inside a colour-neutral whole; what engages a hadron from outside reaches it through light |
+| silicon crossed coherently by thermal neutrons despite an open absorption channel | MATTER_record, C8's cold reading | partly: the capture is a strong contact; the γ cascade and recoil are light, but the compound nucleus shares the energy among about A nucleons by the strong force first |
+| "colour is a channel for gluons" | dark_matter.md, The shape | stands: colour is a channel for residual nuclear contact (a neutron's capture) |
 | renewals (C1), a whole's shared commitment, the first commitments (C7) | appendix | outside the reading: these are commitments, not engagements, and need no channel |
 
 **Detection, case by case.**
@@ -23,12 +23,8 @@ Lead 2 of kastner_inspiration.md. In Kastner's account only the massless electro
 - A gravitational wave or a mass's pull: no engagement; the detector's record runs through light (the interferometer's photons).
 
 **What it sharpens.**
-- *N's unit.* The quanta a chain counts are handed on through the which-way coupling: photons, and the electromagnetic excitations of the body's own interactions.
-- *Dark matter.* The shape stays a particle that renews and has no channel. Read through light, "no channel" means no coupling to light, directly or through a conversion. A weakly interacting dark particle would be engaged only after converting into something charged; CO's present dark shape is not weakly interacting either.
-- *Why light.* Kastner's reason is that events need a massless field. CO's is narrower: light is the one carrier that can be a quantum in transit between separate bodies. It is massless, unconfined and reaches anything charged. That matches P9's reading of light as a pattern between engagements.
+- *N's unit (candidate).* If a chain's quanta are those handed on through the which-way coupling, every known engagement completes through light. If strong hand-ons count too, a compound nucleus or a hadron shower can reach N by itself. Which is open.
+- *Dark matter.* Unchanged: "no channel" means no contact with ordinary matter by any force but gravity, matching the shape (collisionless, never detected directly).
+- *Why light.* Kastner's reason is that events need a massless field. CO's would be narrower: of the force carriers, light is the one that can carry a quantum between separate bodies.
 
-**Limit.** "Carried by light" is a fact about every setting known, not a rule: in principle a chain of neutrino hand-ons could reach N in matter dense enough to trap neutrinos (a supernova core), though such matter is also full of charge. So no change to C8 is needed. A sentence where C8 is explained would record it.
-
-**Candidate sentences (no ruling).**
-- MATTER.md, Channels: "In every known setting the chain that reaches N is carried by light: gluons are confined, W and Z decay within about 10⁻¹⁸ m, and gravity adds no engagements; weak and strong contacts start passages that light completes."
-- dark_matter.md, The shape: "Charge is a channel for light; colour contacts are passages inside a colour-neutral whole, and a hadron is engaged from outside through light."
+**Entered (2 Dec).** In MATTER.md, Channels, as a reading, with the open question about strong hand-ons. dark_matter.md unchanged: its line stands.

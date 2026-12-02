@@ -28,7 +28,7 @@ Question: in CO, does every engagement go through light (the which-way coupling)
 - The spitball of 1 Dec: light "commits without record", the go-between of commitments.
 If yes: a sentence in C8 ("engagements are mediated by light"), which also says why the weak and strong interactions leave no record of their own.
 
-**Checked (engagements_through_light.md).** Yes in every known setting, as a consequence of C8: only light travels freely between bodies (gluons confined, W and Z decay within about 10⁻¹⁸ m, gravity adds no engagements), so weak and strong contacts start passages that light completes. Not a rule; candidate sentences for MATTER.md and dark_matter.md.
+**Checked (engagements_through_light.md).** Partly: of the force carriers only light carries quanta between bodies, so weak contacts start passages light completes; strong hand-ons inside a nucleus or shower may count toward N, which is open. Entered in MATTER.md (Channels) as a reading.
 
 ## 3. Gravity from events: a close cousin of B2
 
