@@ -18,3 +18,4 @@ Work in progress, to be sorted into the results docs, open notes and record.
 - `the_trading.md`: the trading read as spectral flow between the walls; its rate; too weak to gap the mirrors.
 - `kastner_inspiration.md`: leads for CO from two Kastner interviews (the Born weight as a race between engagements; only light makes events; gravity from events).
 - `D10_engagement_race/`: which engager takes a pattern, as a race at C8's own contact rates; C8's draw clause read alone fails for unlike engagers.
+- `engagements_through_light.md`: every known engagement completes through light (a consequence of C8, not a rule).

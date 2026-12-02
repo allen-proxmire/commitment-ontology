@@ -97,7 +97,7 @@ Two things move on the network, and they differ:
 - **Mass is a rate (C4).** Every commitment engages ħ. Mass is the repeat rate, ω₀ = mc²/ħ. Grade: posited.
 - **Record (C3).** Each repeat keeps δħ as record. Record only grows, dR/dt ≥ 0, and it is not possibility. Grade: posited (retention); candidate (the fixed share δħ).
 - **Phase (C5).** A particle carries a phase that advances one cycle per repeat: where it stands within its current cycle. This is the matter sector's one addition. Grade: posited.
-- **Engagement (C8).** A commitment may engage a quantum in transit through a channel: a final state with its width Γ. Which engager takes it is drawn from |a|² at the engagers' places. A contact is an engagement when two things hold:
+- **Engagement (C8).** A commitment may engage a quantum in transit through a channel: a final state with its width Γ. Each possible engager makes contact at the rate its line allows, R_i κ_i(Δ)|a(e_i)|² with R_i = 4|V_i|²/(ħ²Γ_i) at weak coupling and κ_i the line-shape weight; the first contact whose chain reaches N is the engagement. A contact is an engagement when two things hold:
   - its final state is broad against the coupling, |V| < ħΓ/4;
   - the chain it opens reaches N quanta, counted as quanta handed on by the system's own interactions.
 

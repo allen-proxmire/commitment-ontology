@@ -34,6 +34,6 @@ Standard quantum mechanics with absorbing detectors gives the race, through the 
 3. *What this gains, and what it does not.* The import is unchanged: the race needs the same Born identification C8 already uses ("the |a|² draw identified"), applied to the flow of norm into each engager instead of to amplitudes. What changes is the weighting. The draw goes from |a|² to R_i|a|² with R_i = 4V_i²/(ħ²Γ_i), the two factors of the coupling Kastner points to, and it is stated as a race in time. The Born rule is not earned here, in CO or, by the same measure, in her account.
 4. *Not new physics.* This is how continuous detection works in standard quantum mechanics. The gain is a corrected C8 wording.
 
-**Candidate wording for C8 (no ruling).** "Each possible engager takes up the pattern at the rate its contact allows, J_i = R_i |a(e_i)|² with R_i = 4V_i²/(ħ²Γ_i); the first engagement of this race is the one that happens (the Born identification, applied to rates)," in place of "which engager takes it is drawn from |a|² at the engagers' places." Same import; corrected weighting.
+**Entered in C8 (chosen, 2 Dec).** Each possible engager makes contact at J_i = R_i κ_i(Δ)|a(e_i)|², R_i = 4|V_i|²/(ħ²Γ_i) at weak coupling; the first contact whose chain reaches N is the engagement. Same import; corrected weighting.
 
 Files: `d10_run.py`, `d10_out.json`.

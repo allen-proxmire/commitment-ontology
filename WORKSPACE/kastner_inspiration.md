@@ -28,6 +28,8 @@ Question: in CO, does every engagement go through light (the which-way coupling)
 - The spitball of 1 Dec: light "commits without record", the go-between of commitments.
 If yes: a sentence in C8 ("engagements are mediated by light"), which also says why the weak and strong interactions leave no record of their own.
 
+**Checked (engagements_through_light.md).** Yes in every known setting, as a consequence of C8: only light travels freely between bodies (gluons confined, W and Z decay within about 10⁻¹⁸ m, gravity adds no engagements), so weak and strong contacts start passages that light completes. Not a rule; candidate sentences for MATTER.md and dark_matter.md.
+
 ## 3. Gravity from events: a close cousin of B2
 
 Schlatter and Kastner derive the Einstein equations from transactions: gravity is not quantized, and its source is the actualized events (J. Phys. Commun. 7, 065009 (2023)). That is CO's ruling that engagements source gravity (B2), reached from another side. They also claim a MOND-like correction from counting transactions with photon "clocks", and Λ from the density of transactions (Kastner and Schlatter, arXiv:2604.14239).
