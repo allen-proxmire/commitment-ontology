@@ -1,8 +1,7 @@
-# The Commitment Ontology: 
-# time as a count of events, and the physics recovered from it
+# The Commitment Ontology: Time as a Count of Events, and the Physics the Follows from it
 
-*Allen Proxmire 
-December 2026.*
+*Allen Proxmire*
+*December 2026*
 
 ## Abstract
 
