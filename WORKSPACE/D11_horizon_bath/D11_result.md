@@ -54,4 +54,25 @@ Against the first run (path B: the fit at its ceiling, ≥ 6.3; misfit 0.12 to 0
 
 **What would settle it (not registered).** More seeds, with a criterion on the error of the mean registered first: the per-seed spread (24% in QA, 63% in QB) does not shrink with more seeds, so the registered spread line cannot be met by one history. Sixteen seeds of QA's kind bring the error of the mean temperature to about 6% and the share's noise to about 0.007, enough to tell a leftover of 0.02 at 3σ (QB's kind would need about 75). Per-seed shares to be saved. Then the leftover against T_j.
 
-Files: `D11_registration.md`, `d11_run.py`, `d11_check.py`, `d11_mass.py`, `d11_mass_out.txt`, `d11_screen.py`, `d11_screen_out.txt`, `d11_A.json` … `d11_QC.json`, `logA.txt`, `logB.txt`, `logQA.txt`, `logQB.txt`.
+## Third run: path Q, sixteen seeds
+
+**Outcome by the registered criteria: the bath is seen.** Pooled over sixteen new seeds (H = 1/400, T_j = 64, H_eff = 0.00193):
+
+| reading | value | line |
+|---|---|---|
+| T/(H_eff/2π) | 1.04 ± 0.08 (jackknife) | within 10%, error at most 10% |
+| rms misfit to the fitted Fermi form | 0.010 | below 0.02 |
+| excess over the bath, 1.5 ≤ ε/H ≤ 2 | 0.009 ± 0.011 | within three errors of zero |
+| excess, 0.5 ≤ ε/H ≤ 1 (reported, not ruled on) | 0.012 ± 0.012 | |
+| total weight, \|ε\| ≤ 2H | 1.91 to 2.07 | flat (no mass) |
+
+| ε/H | 0.25 | 0.5 | 0.75 | 1.0 | 1.5 | 2.0 |
+|---|---|---|---|---|---|---|
+| bath at H_eff/2π | 0.192 | 0.050 | 0.011 | 0.002 | 0.000 | 0.000 |
+| pooled share | 0.192 | 0.063 | 0.021 | 0.015 | 0.014 | 0.009 |
+
+**Reading.** A place on a line that grows by births, with a join that keeps the step massless, sees the sea filled as a bath at k_BT = ħH/2π to about 8% (one error). The 2π is found, not put in: T is fitted freely and then compared with the measured birth rate, H_eff = 0.77 H, as registered (against the nominal H the ratio is 0.80). The fit discriminates: with T fixed at 0, at half and at twice the bath's, the rms misfit is 0.076, 0.047 and 0.065, against 0.010 at the bath's. A leftover is not seen above the noise; the excess is positive in both bands at about one error each, so a flat leftover up to about 0.04 (three errors) is not excluded; the pooled share is flat at 0.009 to 0.015 from ε = H outward, where the bath gives under 0.002 (0.9 errors; a fit of bath plus a flat floor, not registered, gives a floor of 0.012 and T = 0.98); against the 10⁻³ the first bar asks for the bath to be seen at ε ~ H and the far smaller bars beyond it.
+
+**Limits.** Single histories scatter widely (the four groups of four give 0.96, 1.08, 0.82, 1.56); the result is the pooled one, and the 10% line depends on the seed set: dropping one group gives 0.95, 1.03, 1.08 or 1.15 (the last outside 10%), and the error line passed at 0.08 against 0.10. The window's width is comparable to the temperature (0.68 of it). By symmetry f(0) = ½ and f(ε) + f(−ε) = 1, so only the forty points above zero are independent. The outer-band test passes as much by its noise as by the excess being small. One dimension, one joining time and one birth rate at this precision (the second run's QB, at H = 1/200 and T_j = 32, gave 0.96 with four seeds), the massless step, no interactions, a constant birth rate. The join is a chosen path with links at part strength, which CO's rules do not hold. Whether the bath renews relations, which the a₀ route needs, is not touched.
+
+Files: `D11_registration.md`, `d11_run.py`, `d11_check.py`, `d11_mass.py`, `d11_mass_out.txt`, `d11_screen.py`, `d11_screen_out.txt`, `d11_A.json` … `d11_QC.json`, `logA.txt`, `logB.txt`, `logQA.txt`, `logQB.txt`, `d11_R1.json` … `d11_R4.json`, `d11_pool.py`, `d11_pool_out.txt`, `d11_pool_out.json`, `logR13.txt`, `logR24.txt`, `d11_screen_long.py`, `d11_screen_long_out.txt`.
