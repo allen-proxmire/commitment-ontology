@@ -262,7 +262,7 @@ This is CO's sharpest difference from quantum accounts of gravity (Section 9).
 
 **Expansion.** New places are born in the voids at a constant chance λ_b per place per tick, which gives the cosmological constant. Expansion is births at the rate 3Hτ per place per tick. Births are what happens, and the river of the Painlevé–Gullstrand form is the bookkeeping (chosen, candidate). Friedmann's eras follow by identification.
 
-What a birth requires is that the filled states be left in their lowest state, to about 10⁻¹²³ ħc/ℓ per birth (needed). No rule tried within a short reach meets it (one dimension). For the filled states, the river reads as what happens and the birth as the bookkeeping, in tension with the reading above. Open.
+What a birth requires is that the filled states be left in their lowest state, to about 10⁻¹²³ ħc/ℓ per birth (needed). No birth acting at once within a short reach meets it (one dimension). A new place's relations grow in gradually, the longest waves kept at zero energy throughout (chosen, candidate): in one dimension the energy one such join leaves falls as about T⁻³ in its length T, and births joined this way give a detector at a fixed place a filling that fits a bath of temperature ħH/2π (1.04 ± 0.08 of it, sixteen histories pooled; one dimension, one birth rate, one joining time). A place joined gradually is still a place added. What sets the join's length, whether the join meets the bound, and the join in three dimensions are open.
 
 **The glow at a horizon (reading).** With the field entering as a drift, matter's step gives a horizon's thermal occupation,
 
