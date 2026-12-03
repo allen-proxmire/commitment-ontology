@@ -45,9 +45,9 @@ def read(v):
                 kclean=kc,
                 kabs=float((tot*abs(k)).sum()/tot.sum()))
 
-def run(N0, a, H, Tj, k0, sx_, seed, dt=0.125):
+def run(N0, a, H, Tj, k0, sx_, seed, dt=0.125, x0frac=0.25):
     rng = np.random.default_rng(seed)
-    v = packet(N0, k0, sx_, N0/4)[:, :, None]; tb = np.full(N0, -1e9); target = int(a*N0)
+    v = packet(N0, k0, sx_, N0*x0frac)[:, :, None]; tb = np.full(N0, -1e9); target = int(a*N0)
     r0 = read(v[:, :, 0]); t = 0.0; kstep = 0; births = 0; size_sum = 0.0; t_grow = None
     while True:
         t = kstep*dt
@@ -66,13 +66,13 @@ def run(N0, a, H, Tj, k0, sx_, seed, dt=0.125):
         v = d.step(v, s1, s2, dt, sign=-1); kstep += 1
     out = read(v[:, :, 0]); p = abs(v[:, :, 0])**2
     out.update(t_end=t, t_grow=t_grow, H_eff=births/max(size_sum, 1e-300), edge=float(p[:50].sum() + p[-50:].sum()),
-               k0_read=r0['kclean'], kspread0=r0['kspread'], hw0=0.5*(r0['q84'] - r0['q16']), clean0=r0['clean'], n=int(tb.size))
+               k0_read=r0['kclean'], kspread0=r0['kspread'], hw0=0.5/sx_, clean0=r0['clean'], n=int(tb.size))
     return out
 
 if __name__ == '__main__':
     cfg = json.load(open(sys.argv[1])); res = {}
     for Tj in cfg['Tj']:
-        rows = [run(cfg['N0'], cfg['a'], cfg['H'], Tj, cfg['k0'], cfg['sx'], s, cfg.get('dt', 0.125)) for s in cfg['seeds']]
+        rows = [run(cfg['N0'], cfg['a'], cfg['H'], Tj, cfg['k0'], cfg['sx'], s, cfg.get('dt', 0.125), cfg.get('x0frac', 0.25)) for s in cfg['seeds']]
         res[str(Tj)] = rows
         print('   median k/(k0/a) %.3f   half-width (16-84%%)/(start/a) %.2f   half-width/median %.3f   tail outside half to 1.5 of median %.5f'
               % (np.mean([x['q50'] for x in rows])/(cfg['k0']/cfg['a']), np.mean([0.5*(x['q84']-x['q16'])/(x['hw0']/cfg['a']) for x in rows]),

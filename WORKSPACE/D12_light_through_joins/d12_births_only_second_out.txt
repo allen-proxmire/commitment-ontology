@@ -1,0 +1,4 @@
+k0 0.05 Tj  64  hw/med mean 0.051 sd 0.010 | share beyond mean 0.0160 sd 0.0064 | rms ratio 14.97 | not-forward 0.00509 | med 0.999 mean k 1.023
+k0 0.05 Tj 128  hw/med mean 0.049 sd 0.005 | share beyond mean 0.0122 sd 0.0047 | rms ratio 14.35 | not-forward 0.00460 | med 1.001 mean k 1.021
+k0 0.05 Tj 256  hw/med mean 0.050 sd 0.008 | share beyond mean 0.0124 sd 0.0044 | rms ratio 13.44 | not-forward 0.00384 | med 1.002 mean k 1.020
+k0 0.05 Tj 512  hw/med mean 0.044 sd 0.003 | share beyond mean 0.0073 sd 0.0027 | rms ratio 11.74 | not-forward 0.00256 | med 1.005 mean k 1.016
