@@ -20,10 +20,11 @@ def smooth(u):
     u = np.clip(u, 0.0, 1.0)
     return u**4 * (35 - 84*u + 70*u**2 - 20*u**3)
 
+PATH = 'B'   # 'B': bridge 1 - lam (F15's path B); 'Q': bridge 1 - lam^2, which keeps the k = 0 states at zero energy
 def strengths(tb, t, Tj):
     lam = smooth((t - tb) / Tj) if Tj > 0 else np.ones_like(tb)
     s1 = np.minimum(lam[:-1], lam[1:])            # link i, i+1
-    s2 = 1.0 - lam[1:-1]                          # bridge i, i+2 over a joining place i+1
+    s2 = 1.0 - (lam[1:-1] if PATH == 'B' else lam[1:-1]**2)   # bridge i, i+2 over a joining place i+1
     return s1, s2
 
 def Hmul(v, s1, s2):
@@ -156,7 +157,7 @@ def fit_T(es, f, sig_e, Tmax):
     i = int(np.argmin(err)); return Ts[i], np.sqrt(err[i] / es.size)
 
 if __name__ == '__main__':
-    cfg = json.loads(sys.argv[1]); name = cfg['name']
+    cfg = json.loads(sys.argv[1]); name = cfg['name']; PATH = cfg.get('path', 'B')
     H, Tj, seeds = cfg['H'], cfg['Tj'], cfg['seeds']; dt = cfg.get('dt', 0.5)
     Href = cfg.get('Href', H if H > 0 else 1/400)
     W = int(round(cfg.get('Wh', 1.5) / Href)); t0 = cfg.get('t0h', 5.0) / Href; sig_s = cfg.get('sigh', 12.0) / Href; S = 3.5 * sig_s

@@ -32,3 +32,13 @@ Continuum expectation if births leave the sea calm: the massless field is confor
 - *Otherwise:* inconclusive.
 
 **Not tested here.** Three dimensions; an uneven web; interactions; a decelerating expansion; whether the bath renews relations.
+
+## Second registration: path Q (written before its run, after the first result)
+
+**The path.** The first run's path B left the sea with a mass (the half-joined place's lift term is not cancelled by its hops). The k = 0 states stay at zero energy through a join if, with links through the new place at strength α and every lift term kept at r, the bridge is at 1 − α² (not 1 − α): the new place then carries α times its neighbours' amplitude and each neighbour's hops still cancel its lift term. Path Q: α = λ(t), bridge 1 − λ². Nothing else changes.
+
+**Screens** (`d11_screen.py`, static and one join; no detector run). The k = 0 gap times L: 0.058 mean on path B, below 10⁻¹² on path Q. One join on a ring of 240: energy left on Q 2.6 × 10⁻⁵ at T_j = 32 and 2.2 × 10⁻⁶ at 64 (B: 8.1 × 10⁻⁴, 4.1 × 10⁻⁴); pairs left at long wavelength (|E| < 0.2) on Q 8.8 × 10⁻⁵ and 2.1 × 10⁻⁵ (B: 3.5 × 10⁻³, 4.2 × 10⁻³, not falling).
+
+**Runs.** QA: H = 1/400, T_j = 64, W = 2.6/H, t₀ = 11/H, four seeds (primary). QB: H = 1/200, T_j = 32, W = 2.6/H, t₀ = 11/H, four seeds. QC: H = 1/400, T_j = 32, W = 2.6/H, t₀ = 11/H, two seeds.
+
+**Criteria.** As in the first registration, for QA and QB in place of A and B (no wide-window runs this time; the first run's reading on single seeds stands: averages of four seeds only). The tail excess is read apart as the leftover; expectation from the screens: smaller at T_j = 64 than at 32.

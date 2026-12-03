@@ -1,0 +1,14 @@
+path B: gap at k = 0 times L, mean over the join 5.80e-02, largest 1.64e-01
+path Q: gap at k = 0 times L, mean over the join 7.20e-14, largest 4.15e-13
+path B, one join on a ring of 240:
+  joining time   4: energy left 4.264e-01, pairs left 2.623e-01, of which at |E| < 0.2 (16 states) 2.757e-02
+  joining time   8: energy left 8.214e-02, pairs left 6.480e-02, of which at |E| < 0.2 (16 states) 1.627e-02
+  joining time  16: energy left 8.252e-03, pairs left 9.524e-03, of which at |E| < 0.2 (16 states) 4.601e-03
+  joining time  32: energy left 8.123e-04, pairs left 3.932e-03, of which at |E| < 0.2 (16 states) 3.525e-03
+  joining time  64: energy left 4.053e-04, pairs left 4.173e-03, of which at |E| < 0.2 (16 states) 4.165e-03
+path Q, one join on a ring of 240:
+  joining time   4: energy left 3.535e-01, pairs left 2.197e-01, of which at |E| < 0.2 (16 states) 2.494e-02
+  joining time   8: energy left 4.315e-02, pairs left 3.669e-02, of which at |E| < 0.2 (16 states) 1.134e-02
+  joining time  16: energy left 2.159e-03, pairs left 2.481e-03, of which at |E| < 0.2 (16 states) 1.252e-03
+  joining time  32: energy left 2.574e-05, pairs left 1.054e-04, of which at |E| < 0.2 (16 states) 8.838e-05
+  joining time  64: energy left 2.224e-06, pairs left 2.075e-05, of which at |E| < 0.2 (16 states) 2.069e-05
