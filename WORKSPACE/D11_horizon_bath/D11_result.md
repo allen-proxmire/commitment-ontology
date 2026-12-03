@@ -25,4 +25,33 @@
 
 **What would test it next (not registered).** A join whose uncancelled lift term is tuned away along the path, with T_j long; then the same reading. Two cheap screens for any path before a run: the gap at k = 0 stays closed through the join (`d11_mass.py`), and the long-wave leftover of one join is small. To read better: g(s) kept per seed, the weight read to ±6 H_eff, one run at T_j = 12.
 
-Files: `D11_registration.md`, `d11_run.py`, `d11_check.py`, `d11_mass.py`, `d11_mass_out.txt`, `d11_A.json` … `d11_DB.json`, `logA.txt`, `logB.txt`.
+## Second run: path Q (the step kept massless through a join)
+
+**Outcome by the registered criteria: inconclusive.** Neither line is crossed: QB meets the lines for the temperature and the misfit; QA misses each narrowly; the per-seed spread is far above 15% in both.
+
+| run | H | T_j | H_eff | fitted T/(H_eff/2π) | rms misfit | per-seed T/(H_eff/2π) | tail excess |
+|---|---|---|---|---|---|---|---|
+| QA | 1/400 | 64 | 0.00193 | 1.24 | 0.022 | 1.62, 0.97, 1.05, 1.35 | 0.019 |
+| QB | 1/200 | 32 | 0.00385 | 0.96 | 0.019 | 1.85, 0.91, 1.46, 0.24 | 0.027 |
+| QC (two seeds) | 1/400 | 32 | 0.00217 | 1.18 | 0.037 | 0.94, 1.43 | −0.020 |
+
+Against the first run (path B: the fit at its ceiling, ≥ 6.3; misfit 0.12 to 0.14; tail 0.27 to 0.29), on the same reading.
+
+**What is seen (reading, after the run).**
+
+- *The weight is flat.* F< + F> stays at 1.8 to 2.2 (QA) and 1.9 to 2.1 (QB) over |ε| ≤ 2H_eff, as for the free massless step: no dip, so no mass, as the screen said.
+- *The filled share has the bath's width.* f(0) = ½ and f(ε) + f(−ε) = 1 hold by symmetry, so the content is the width. At ε = 0.25 H_eff the share is 0.208 (QA) and 0.173 (QB) against the bath's 0.192; a sea at zero temperature gives 0.010. Read as a width, that is the bath's to about ±15% (QA) and ±35% (QB). Averaged over four seeds, against the bath at H_eff/2π smoothed by the window:
+
+  | ε/H_eff | 0.25 | 0.5 | 0.75 | 1.0 | 1.5 | 2.0 |
+  |---|---|---|---|---|---|---|
+  | bath | 0.192 | 0.050 | 0.011 | 0.002 | 0.000 | 0.000 |
+  | QA | 0.208 | 0.089 | 0.048 | 0.038 | 0.016 | 0.029 |
+  | QB | 0.173 | 0.065 | 0.006 | −0.011 | 0.027 | 0.025 |
+
+- *A possible excess in QA; the tails at the level of the seed noise.* QA's share is above the bath's at every energy read above zero; over 0.5 to 1 H_eff the mean excess is 0.037 against a four-seed error of about 0.014 (taken from the tail; per-seed shares were not saved), about 2.7σ. Beyond 0.75 H_eff it sits at 0.013 to 0.044 in QA and within ±0.03 of zero in QB, where single seeds range over ±0.06 (one history of births is not steady, so a single seed's share is not confined to 0 to 1). The tail excesses alone (0.019, 0.027) are within the noise. The registration expected less left over at T_j = 64 than at 32; that is not seen (QA 0.019, QB 0.027, QC −0.020, all inside the noise).
+
+**So.** With the mass removed from the join, the place's reading moves from nothing like a bath to a Fermi-like share whose width is the bath's to within about 15% to 35%, with an excess of a few hundredths that may be leftover or noise. By the registered lines that is inconclusive. It is not shown that the excess is noise, and not shown that the temperature is H/2π to better than that.
+
+**What would settle it (not registered).** More seeds, with a criterion on the error of the mean registered first: the per-seed spread (24% in QA, 63% in QB) does not shrink with more seeds, so the registered spread line cannot be met by one history. Sixteen seeds of QA's kind bring the error of the mean temperature to about 6% and the share's noise to about 0.007, enough to tell a leftover of 0.02 at 3σ (QB's kind would need about 75). Per-seed shares to be saved. Then the leftover against T_j.
+
+Files: `D11_registration.md`, `d11_run.py`, `d11_check.py`, `d11_mass.py`, `d11_mass_out.txt`, `d11_screen.py`, `d11_screen_out.txt`, `d11_A.json` … `d11_QC.json`, `logA.txt`, `logB.txt`, `logQA.txt`, `logQB.txt`.
