@@ -75,4 +75,31 @@ Against the first run (path B: the fit at its ceiling, ≥ 6.3; misfit 0.12 to 0
 
 **Limits.** Single histories scatter widely (the four groups of four give 0.96, 1.08, 0.82, 1.56); the result is the pooled one, and the 10% line depends on the seed set: dropping one group gives 0.95, 1.03, 1.08 or 1.15 (the last outside 10%), and the error line passed at 0.08 against 0.10. The window's width is comparable to the temperature (0.68 of it). By symmetry f(0) = ½ and f(ε) + f(−ε) = 1, so only the forty points above zero are independent. The outer-band test passes as much by its noise as by the excess being small. One dimension, one joining time and one birth rate at this precision (the second run's QB, at H = 1/200 and T_j = 32, gave 0.96 with four seeds), the massless step, no interactions, a constant birth rate. The join is a chosen path with links at part strength (not in the rules at the time of the run; since taken as chosen, candidate). Whether the bath renews relations, which the a₀ route needs, is not touched.
 
-Files: `D11_registration.md`, `d11_run.py`, `d11_check.py`, `d11_mass.py`, `d11_mass_out.txt`, `d11_screen.py`, `d11_screen_out.txt`, `d11_A.json` … `d11_QC.json`, `logA.txt`, `logB.txt`, `logQA.txt`, `logQB.txt`, `d11_R1.json` … `d11_R4.json`, `d11_pool.py`, `d11_pool_out.txt`, `d11_pool_out.json`, `logR13.txt`, `logR24.txt`, `d11_screen_long.py`, `d11_screen_long_out.txt`.
+## Fourth run: joins that overlap (path Q, T_j = 200, sixteen seeds)
+
+Registration: the fourth part of `D11_registration.md`, fixed before the run. Path Q, nominal H = 0.0053, T_j = 200 (H T_j = 1.06): a join lasts 0.39 of the expansion time 1/H_eff and about a third of the places are in mid-join at any moment. Window, start and read as the third run; seeds 401–416; pooled by `d11_pool.py S` (`d11_pool_S_out.txt`).
+
+**Outcome by the registered criteria: the bath is seen.**
+
+| reading | result | line |
+|---|---|---|
+| T ÷ (H_eff/2π), H_eff = 0.00193 | 1.037 ± 0.037 (jackknife) | within 10%, error at most 10% |
+| rms misfit to the fitted Fermi form | 0.0014 | below 0.02 |
+| outer-band excess (1.5 to 2) | 0.0004 ± 0.0034 | within three errors of zero |
+| inner-band excess (0.5 to 1; reported) | 0.0038 ± 0.0067 | |
+| total weight | 1.987 to 2.014 | flat (no mass) |
+
+| ε/H | 0.25 | 0.5 | 0.75 | 1.0 | 1.5 | 2.0 |
+|---|---|---|---|---|---|---|
+| bath at H_eff/2π | 0.192 | 0.050 | 0.011 | 0.002 | 0.000 | 0.000 |
+| pooled share | 0.199 | 0.054 | 0.015 | 0.005 | 0.001 | 0.000 |
+
+Single histories give 0.80 to 1.38 of the bath's temperature.
+
+**Reading.** To about 10%, the bath does not need joins short against the expansion time: with a join of 0.39/H_eff and a third of the places in mid-join the temperature is the bath's, as it was with joins of 0.12/H_eff (third run, 1.04 ± 0.08). This run reads cleaner: the misfit is 0.0014 against 0.0098, the outer-band excess 0.0004 against 0.0094, the error half as large; the join is three times longer in ticks and the births more evenly spaced, and the run does not tell these apart. Both runs sit 4% above H_eff/2π, within one error in each: not distinguishable from zero. A joining time tied to 1/H, up to 0.39 of it at constant H, is not excluded by the bath.
+
+**How slow a join can be (desk, `d11_growth_cap.py`).** With births on settled links only, a new place blocks its two links for T_j and the line cannot more than double in a joining time: the e-fold rate times T_j is 0.12, 0.27, 0.39, 0.48, 0.58, 0.66, 0.67 at H T_j = 0.16, 0.5, 1.06, 2, 5, 20, 100, tending to ln 2 with half the places in mid-join. Under that clause a join lasts at most 0.69 of the expansion time, and a fixed joining time caps the expansion's rate at ln 2/T_j.
+
+**Limits.** One dimension; one birth rate and one joining time; a dependence on the join's length below some 15% would pass; the window is 1.6 horizon lengths against the third run's 1.85, with no wide-window check on this path; births on settled links only, so joins on the links of a place in mid-join, and joins longer than 0.39/H_eff, are not tested; no interactions; whether the bath renews relations is untouched.
+
+Files: `D11_registration.md`, `d11_run.py`, `d11_check.py`, `d11_mass.py`, `d11_mass_out.txt`, `d11_screen.py`, `d11_screen_out.txt`, `d11_A.json` … `d11_QC.json`, `logA.txt`, `logB.txt`, `logQA.txt`, `logQB.txt`, `d11_R1.json` … `d11_R4.json`, `d11_pool.py`, `d11_pool_out.txt`, `d11_pool_out.json`, `logR13.txt`, `logR24.txt`, `d11_screen_long.py`, `d11_screen_long_out.txt`, `d11_join_rule.py`, `d11_growth_cap.py`, `d11_growth_cap_out.txt`, `runs16.sh`, `d11_S_401.json` … `d11_S_416.json`, `logS_401.txt` … `logS_416.txt`, `d11_pool_S_out.txt`, `d11_pool_S_out.json`.

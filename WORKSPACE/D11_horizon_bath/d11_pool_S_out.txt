@@ -1,0 +1,10 @@
+seeds 16, H_eff 0.00193
+T / (H_eff/2pi) = 1.037 +- 0.037 (jackknife), rms misfit 0.0014
+outer band (1.5-2) excess 0.0004 +- 0.0034; inner band (0.5-1) excess 0.0038 +- 0.0067
+total weight between 1.987 and 2.014
+  e = 0.25: share 0.1989, bath 0.1918
+  e = 0.50: share 0.0542, bath 0.0502
+  e = 0.75: share 0.0153, bath 0.0111
+  e = 1.00: share 0.0051, bath 0.0023
+  e = 1.50: share 0.0012, bath 0.0001
+  e = 2.00: share -0.0001, bath 0.0000
