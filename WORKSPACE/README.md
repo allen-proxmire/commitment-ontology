@@ -23,3 +23,4 @@ Work in progress, to be sorted into the results docs, open notes and record.
 - `edge_global.md`: no global quantity of CO sets a galaxy's outer clock; MOND's scale restated as field step per hop = birth share per tick.
 - `a0_relations.md`: MOND's law from one posit (relations loosened by a race between the time a field takes to bring a body to c and the renewal time at the birth rate); the slope-4 law follows, the factor in a₀ is not forced (radius gives cH, circumference cH/2π); shape.
 - `a0_factor.md`: no source in CO's rules forces the 2π in a₀ = cH/2π; exactly 2π needs relations renewed on the horizon's thermal time with plain settling, and CO has no horizon temperature; open.
+- `a0_horizon_temperature.md`: a horizon temperature ħH/2π from stretching alone, no entropy, if births leave the sea calm (open); renewal by that bath gives a₀ = cH/2π, the 2π moved into the renewal posit with a physical source; shape.
