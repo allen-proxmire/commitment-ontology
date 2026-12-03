@@ -59,3 +59,17 @@ Continuum expectation if births leave the sea calm: the massless field is confor
 - *Near the bath, off by a stated amount:* T/(H_eff/2π) between 1.10 and 1.25, or between 0.75 and 0.90, with an error of at most 5%.
 - *Not the bath:* T/(H_eff/2π) outside 0.75–1.25 by more than two of its errors, or rms misfit above 0.05.
 - *Otherwise:* inconclusive.
+
+## Fourth registration: joins that overlap (written before its run, after the third result)
+
+**Why.** A new place's relations grow in gradually (chosen, candidate), and what sets the join's length is open. The one slow time in the rules is the expansion's, 1/H. The third run had joins short against it (H_eff T_j = 0.12, about one place in eight in mid-join). Does the bath survive when a join lasts a good part of the expansion time and a third of the places are in mid-join at once? If it does, a joining time tied to 1/H is not excluded by the bath; if not, joins must be short against 1/H.
+
+**How slow a join can be (desk, `d11_growth_cap.py`).** In these runs only settled links split, since the path does not say how a link of a place in mid-join would split. A new place then blocks its two links for T_j, and however large the nominal rate the line cannot more than double in one joining time: the e-fold rate times T_j is 0.12, 0.27, 0.39, 0.48, 0.58, 0.66, 0.67 at H T_j = 0.16, 0.5, 1.06, 2, 5, 20, 100, tending to ln 2, with half the places in mid-join. So under this clause a join cannot last longer than 0.69 of the expansion time, and a join of 1/H itself is out of reach.
+
+**Run.** Path Q, T_j = 200, nominal H = 0.0053 (H T_j = 1.06), chosen so that the measured rate is the third run's (H_eff ≈ 0.00193 by the birth schedule alone; H_eff T_j ≈ 0.39, about a third of the places in mid-join). Window, start and read as the third run in ticks (W = 1040, t₀ = 4400, window width 4800: Href = 1/400), the energy grid in units of 0.00193, sixteen new seeds (401–416), one file a seed. Nothing else changes. By the static spectrum signals cross places in mid-join a little faster (1.25 places a tick against 1.08 at T_j = 64), so the window is 1.6 horizon lengths against the third run's 1.85; the total weight at the detector is reported.
+
+**Readings and criteria.** Those of the third registration, unchanged (`d11_pool.py S`): the bath is seen; the bath with a leftover; near the bath, off by a stated amount; not the bath; otherwise inconclusive.
+
+**What each outcome would say.** Seen: to about 10%, the bath does not need joins short against 1/H, at least up to 0.39 of it (a dependence on the join's length below some 15% would pass). The third run passed its error line at 0.08 against 0.10, so with sixteen seeds inconclusive is a likely outcome even if the bath holds, and "off by a stated amount" (error at most 5%) is probably out of reach. Not the bath, or off by a stated amount: the temperature depends on the join's length, and the third run's result holds only for joins short against 1/H. Inconclusive: reported as such.
+
+**Not tested here.** As before; also joins on the links of a place in mid-join; a join longer than 0.39/H_eff.

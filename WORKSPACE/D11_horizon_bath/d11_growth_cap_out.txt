@@ -1,0 +1,7 @@
+H*Tj   0.16 : growth rate * Tj = 0.122   places in mid-join 0.12   growth rate / H = 0.77
+H*Tj   0.50 : growth rate * Tj = 0.266   places in mid-join 0.23   growth rate / H = 0.53
+H*Tj   1.06 : growth rate * Tj = 0.385   places in mid-join 0.32   growth rate / H = 0.36
+H*Tj   2.00 : growth rate * Tj = 0.479   places in mid-join 0.38   growth rate / H = 0.24
+H*Tj   5.00 : growth rate * Tj = 0.584   places in mid-join 0.44   growth rate / H = 0.12
+H*Tj  20.00 : growth rate * Tj = 0.659   places in mid-join 0.50   growth rate / H = 0.03
+H*Tj 100.00 : growth rate * Tj = 0.668   places in mid-join 0.50   growth rate / H = 0.01
