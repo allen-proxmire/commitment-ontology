@@ -165,11 +165,14 @@ if __name__ == '__main__':
     for sd in seeds:
         gl, gt, he = run(H, Tj, W, t0, S, dt, sd, sig_s); GL.append(gl); GT.append(gt); HE.append(he)
     Hm = float(np.mean(HE)) if H > 0 else 0.0; Hu = Hm if H > 0 else Href
+    Hu = cfg.get('Hgrid', Hu)                                      # a fixed energy grid, so that groups of seeds can be pooled
     es = np.linspace(-2.0, 2.0, 81) * Hu; sig_e = 1.0 / sig_s
     res = {'name': name, 'cfg': cfg, 'W': W, 't0': t0, 'sig_s': sig_s, 'S': S, 'H_eff': Hm, 'H_eff_seeds': HE, 'seconds': time.time() - t1}
     per = []
+    fper = []
     for gl, gt in zip(GL, GT):
-        Fl, Ft = spectrum(gl, gt, dt, sig_s, es); T, rms = fit_T(es, Fl / Ft, sig_e, 1.0 * Hu); per.append(T)
+        Fl, Ft = spectrum(gl, gt, dt, sig_s, es); T, rms = fit_T(es, Fl / Ft, sig_e, 1.0 * Hu); per.append(T); fper.append((Fl / Ft).tolist())
+    res['f_per_seed'] = fper; res['Fl_per_seed'] = [spectrum(a_, b_, dt, sig_s, es)[0].tolist() for a_, b_ in zip(GL, GT)]; res['Ft_per_seed'] = [spectrum(a_, b_, dt, sig_s, es)[1].tolist() for a_, b_ in zip(GL, GT)]
     gl = np.mean(GL, axis=0); gt = np.mean(GT, axis=0); Fl, Ft = spectrum(gl, gt, dt, sig_s, es); f = Fl / Ft
     T, rms = fit_T(es, f, sig_e, 1.0 * Hu)
     res.update({'T_fit': T, 'T_fit_over_H': T / Hu, 'expected_T_over_H': 1 / (2*np.pi), 'ratio_to_H_over_2pi': T / (Hu / (2*np.pi)),

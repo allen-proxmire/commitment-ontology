@@ -1,0 +1,5 @@
+ring 240, joining time  64: energy left 2.225e-06, pairs left 2.076e-05
+ring 240, joining time 128: energy left 2.031e-07, pairs left 3.127e-06  (power 3.45)
+ring 240, joining time 256: energy left 5.030e-09, pairs left 9.646e-08  (power 5.34)
+ring 480, joining time  64: energy left 2.402e-06, pairs left 2.422e-05
+ring 480, joining time 128: energy left 2.763e-07, pairs left 5.136e-06  (power 3.12)

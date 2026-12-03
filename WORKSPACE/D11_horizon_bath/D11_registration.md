@@ -42,3 +42,20 @@ Continuum expectation if births leave the sea calm: the massless field is confor
 **Runs.** QA: H = 1/400, T_j = 64, W = 2.6/H, t₀ = 11/H, four seeds (primary). QB: H = 1/200, T_j = 32, W = 2.6/H, t₀ = 11/H, four seeds. QC: H = 1/400, T_j = 32, W = 2.6/H, t₀ = 11/H, two seeds.
 
 **Criteria.** As in the first registration, for QA and QB in place of A and B (no wide-window runs this time; the first run's reading on single seeds stands: averages of four seeds only). The tail excess is read apart as the leftover; expectation from the screens: smaller at T_j = 64 than at 32.
+
+## Third registration: path Q, sixteen seeds (written before its run, after the second result)
+
+**Why.** The second run was inconclusive: the width of the filled share is the bath's to 15–35%, with an excess of a few hundredths that may be leftover or noise. The per-seed spread line of the first registration cannot be met by single histories (one history of births is not steady), so the criteria here are on the mean and its error.
+
+**Runs.** QA's kind (path Q, H = 1/400, T_j = 64, W = 2.6/H, t₀ = 11/H), sixteen new seeds (101–116), in four groups of four (R1–R4). Per-seed shares saved, on one fixed energy grid (in units of 0.00193, QA's H_eff) so that the groups can be pooled; the bath is taken at the measured H_eff of the sixteen seeds. Nothing else changes.
+
+**Readings** (`d11_pool.py`, written before the run).
+- *Temperature.* T fitted to the pooled share (F< and F> summed over the sixteen seeds; the same as the share from g averaged over them), against H_eff/2π at the measured H_eff; its error from a leave-one-out jackknife over the sixteen seeds.
+- *Leftover.* The excess of the pooled share over the bath's (smoothed) averaged over the outer band, 1.5 ≤ ε ≤ 2 in grid units; its error from the sixteen values e_i = band mean of [F<_i − f_pool F_tot,i]/F_tot,pool × 16 (standard deviation over √16). The inner band, 0.5 to 1, is reported but not ruled on: a temperature a little high fills it too.
+
+**Criteria.**
+- *The bath is seen:* T within 10% of H_eff/2π with an error of at most 10%, rms misfit of the pooled share to the fitted Fermi form below 0.02, and the outer-band excess within three of its errors of zero.
+- *The bath with a leftover:* the same for the temperature and the misfit, and an outer-band excess above three of its errors; its size is the leftover.
+- *Near the bath, off by a stated amount:* T/(H_eff/2π) between 1.10 and 1.25, or between 0.75 and 0.90, with an error of at most 5%.
+- *Not the bath:* T/(H_eff/2π) outside 0.75–1.25 by more than two of its errors, or rms misfit above 0.05.
+- *Otherwise:* inconclusive.
