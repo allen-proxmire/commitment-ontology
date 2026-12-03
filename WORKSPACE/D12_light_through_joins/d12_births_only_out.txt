@@ -1,0 +1,8 @@
+k0 0.20 Tj   0  hw/med mean 0.112 sd 0.047 [min 0.044 max 0.221] | tail mean 0.0649 sd 0.0248 | rms ratio 16.04 | not-forward 0.02114 | med 1.004 mean k 1.065
+k0 0.20 Tj  32  hw/med mean 0.100 sd 0.045 [min 0.044 max 0.203] | tail mean 0.0574 sd 0.0184 | rms ratio 14.70 | not-forward 0.01734 | med 1.014 mean k 1.062
+k0 0.20 Tj  64  hw/med mean 0.082 sd 0.038 [min 0.043 max 0.182] | tail mean 0.0422 sd 0.0137 | rms ratio 13.63 | not-forward 0.01445 | med 1.009 mean k 1.052
+k0 0.20 Tj 128  hw/med mean 0.067 sd 0.022 [min 0.031 max 0.132] | tail mean 0.0304 sd 0.0102 | rms ratio 11.93 | not-forward 0.01049 | med 1.008 mean k 1.042
+k0 0.10 Tj   0  hw/med mean 0.068 sd 0.018 [min 0.043 max 0.109] | tail mean 0.0345 sd 0.0113 | rms ratio 15.85 | not-forward 0.01159 | med 0.997 mean k 1.038
+k0 0.10 Tj  64  hw/med mean 0.054 sd 0.020 [min 0.031 max 0.161] | tail mean 0.0190 sd 0.0067 | rms ratio 13.27 | not-forward 0.00690 | med 0.999 mean k 1.024
+k0 0.05 Tj   0  hw/med mean 0.053 sd 0.011 [min 0.043 max 0.088] | tail mean 0.0170 sd 0.0065 | rms ratio 15.53 | not-forward 0.00582 | med 1.004 mean k 1.026
+k0 0.05 Tj  64  hw/med mean 0.047 sd 0.007 [min 0.030 max 0.063] | tail mean 0.0094 sd 0.0034 | rms ratio 13.16 | not-forward 0.00362 | med 0.996 mean k 1.012

@@ -1,0 +1,10 @@
+   median k/(k0/a) 1.381   half-width (16-84%)/(start/a) 184.00   half-width/median 6.190   tail outside half to 1.5 of median 0.20264
+Tj     0  clean 0.4509  stray 0.54909 +- 0.00306 (neg 0.33592 back 0.09315 high 0.36833)  k_clean/(k0/a) 6.888  spread/(spread0/a) 209.93  mean|k|/pi 0.3762  norm 1.000000  edge 5.5e-05  H_eff/H 0.99
+   median k/(k0/a) 1.557   half-width (16-84%)/(start/a) 168.75   half-width/median 5.013   tail outside half to 1.5 of median 0.19982
+Tj     1  clean 0.4672  stray 0.53280 +- 0.00732 (neg 0.31963 back 0.09528 high 0.36342)  k_clean/(k0/a) 6.620  spread/(spread0/a) 202.52  mean|k|/pi 0.3698  norm 1.000000  edge 8.4e-05  H_eff/H 0.99
+   median k/(k0/a) 1.189   half-width (16-84%)/(start/a) 158.17   half-width/median 6.200   tail outside half to 1.5 of median 0.20075
+Tj     4  clean 0.5016  stray 0.49844 +- 0.00229 (neg 0.28296 back 0.10676 high 0.32120)  k_clean/(k0/a) 6.061  spread/(spread0/a) 200.24  mean|k|/pi 0.3355  norm 1.000000  edge 3.2e-04  H_eff/H 0.97
+   median k/(k0/a) 1.043   half-width (16-84%)/(start/a) 4.17   half-width/median 0.183   tail outside half to 1.5 of median 0.11812
+Tj    16  clean 0.9012  stray 0.09881 +- 0.00171 (neg 0.01862 back 0.05209 high 0.06164)  k_clean/(k0/a) 1.752  spread/(spread0/a) 79.57  mean|k|/pi 0.0797  norm 1.000000  edge 3.3e-04  H_eff/H 0.92
+   median k/(k0/a) 0.989   half-width (16-84%)/(start/a) 3.08   half-width/median 0.143   tail outside half to 1.5 of median 0.05392
+Tj    64  clean 0.9994  stray 0.00062 +- 0.00006 (neg 0.00034 back 0.00024 high 0.00003)  k_clean/(k0/a) 1.036  spread/(spread0/a) 6.25  mean|k|/pi 0.0165  norm 1.000000  edge 1.5e-05  H_eff/H 0.77

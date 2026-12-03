@@ -36,7 +36,11 @@ def read(v):
     clean = pos[clean_m].sum()
     kc = float((pos[clean_m]*k[clean_m]).sum()/clean) if clean > 0 else 0.0
     ks = float(np.sqrt((pos[clean_m]*(k[clean_m] - kc)**2).sum()/clean)) if clean > 0 else 0.0
-    return dict(norm=float(tot.sum()), clean=float(clean), neg=float(neg.sum()), kspread=ks,
+    # added after the registered run: measures that a small tail does not dominate
+    kk = k[clean_m]; o = np.argsort(kk); c = np.cumsum(pos[clean_m][o])/clean
+    q16, q50, q84 = (float(kk[o][np.searchsorted(c, q)]) for q in (0.16, 0.5, 0.84))
+    tail = float(pos[clean_m][(kk < 0.5*q50) | (kk > 1.5*q50)].sum())
+    return dict(norm=float(tot.sum()), clean=float(clean), neg=float(neg.sum()), kspread=ks, q16=q16, q50=q50, q84=q84, tail=tail,
                 back=float(pos[k < 0].sum()), high=float(tot[abs(k) >= np.pi/2].sum()),
                 kclean=kc,
                 kabs=float((tot*abs(k)).sum()/tot.sum()))
@@ -62,7 +66,7 @@ def run(N0, a, H, Tj, k0, sx_, seed, dt=0.125):
         v = d.step(v, s1, s2, dt, sign=-1); kstep += 1
     out = read(v[:, :, 0]); p = abs(v[:, :, 0])**2
     out.update(t_end=t, t_grow=t_grow, H_eff=births/max(size_sum, 1e-300), edge=float(p[:50].sum() + p[-50:].sum()),
-               k0_read=r0['kclean'], kspread0=r0['kspread'], clean0=r0['clean'], n=int(tb.size))
+               k0_read=r0['kclean'], kspread0=r0['kspread'], hw0=0.5*(r0['q84'] - r0['q16']), clean0=r0['clean'], n=int(tb.size))
     return out
 
 if __name__ == '__main__':
@@ -70,9 +74,12 @@ if __name__ == '__main__':
     for Tj in cfg['Tj']:
         rows = [run(cfg['N0'], cfg['a'], cfg['H'], Tj, cfg['k0'], cfg['sx'], s, cfg.get('dt', 0.125)) for s in cfg['seeds']]
         res[str(Tj)] = rows
+        print('   median k/(k0/a) %.3f   half-width (16-84%%)/(start/a) %.2f   half-width/median %.3f   tail outside half to 1.5 of median %.5f'
+              % (np.mean([x['q50'] for x in rows])/(cfg['k0']/cfg['a']), np.mean([0.5*(x['q84']-x['q16'])/(x['hw0']/cfg['a']) for x in rows]),
+                 np.mean([0.5*(x['q84']-x['q16'])/x['q50'] for x in rows]), np.mean([x['tail'] for x in rows])), flush=True)
         m = lambda q: np.mean([x[q] for x in rows])
         st = np.array([x['norm'] - x['clean'] for x in rows])
         print("Tj %5s  clean %.4f  stray %.5f +- %.5f (neg %.5f back %.5f high %.5f)  k_clean/(k0/a) %.3f  spread/(spread0/a) %.2f  mean|k|/pi %.4f  norm %.6f  edge %.1e  H_eff/H %.2f"
               % (Tj, m('clean'), st.mean(), st.std(ddof=1)/np.sqrt(st.size), m('neg'), m('back'), m('high'),
                  m('kclean')/(cfg['k0']/cfg['a']), m('kspread')/(m('kspread0')/cfg['a']), m('kabs')/np.pi, m('norm'), m('edge'), m('H_eff')/cfg['H']), flush=True)
-    json.dump(dict(cfg=cfg, res=res), open(cfg['name'] + '.json', 'w'), indent=1)
+    json.dump(dict(cfg=cfg, res=res), open(cfg['name'] + '_res.json', 'w'), indent=1)
