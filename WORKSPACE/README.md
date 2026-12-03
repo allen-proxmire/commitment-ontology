@@ -22,3 +22,4 @@ Work in progress, to be sorted into the results docs, open notes and record.
 - `mond_transactions.md`: Schlatter and Kastner's MOND against CO's exclusion (their a₀ needs the horizon acting nonlocally and horizon entropy; the exclusion stands).
 - `edge_global.md`: no global quantity of CO sets a galaxy's outer clock; MOND's scale restated as field step per hop = birth share per tick.
 - `a0_relations.md`: MOND's law from one posit (relations loosened by a race between the time a field takes to bring a body to c and the renewal time at the birth rate); the slope-4 law follows, the factor in a₀ is not forced (radius gives cH, circumference cH/2π); shape.
+- `a0_factor.md`: no source in CO's rules forces the 2π in a₀ = cH/2π; exactly 2π needs relations renewed on the horizon's thermal time with plain settling, and CO has no horizon temperature; open.
