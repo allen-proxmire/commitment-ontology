@@ -1,0 +1,2 @@
+   median k/(k0/a) 1.005   half-width (16-84%)/(start/a) 1.20   half-width/median 0.050   tail outside half to 1.5 of median 0.01650
+Tj   128  clean 0.9998  stray 0.00025 +- 0.00004 (neg 0.00024 back 0.00001 high 0.00000)  k_clean/(k0/a) 1.018  spread/(spread0/a) 4.77  mean|k|/pi 0.0041  norm 1.000000  edge 3.1e-20  H_eff/H 0.87
