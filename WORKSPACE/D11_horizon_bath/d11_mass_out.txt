@@ -1,0 +1,6 @@
+L = 100: mean over the join of (gap x places per joining place) = 0.0582; largest 0.1644 at lam = 0.48
+L = 200: mean over the join of (gap x places per joining place) = 0.0580; largest 0.1641 at lam = 0.48
+L = 400: mean over the join of (gap x places per joining place) = 0.0580; largest 0.1639 at lam = 0.48
+H = 0.0025, Tj = 32: mean mass m = H_eff Tj <mL> = 0.0040 = 1.86 H_eff
+H = 0.0050, Tj = 32: mean mass m = H_eff Tj <mL> = 0.0072 = 1.86 H_eff
+H = 0.0025, Tj = 4: mean mass m = H_eff Tj <mL> = 0.0006 = 0.23 H_eff

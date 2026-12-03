@@ -1,0 +1,3 @@
+B H_eff 0.0038562 T_fit/H 1.0000 (1/2pi = 0.1592), ratio 6.283, rms 1.41e-01, per seed [1. 1. 1. 1.] tail excess 2.73e-01 [ 0.42217 -0.22555  0.26924  0.24161] g<(0) 1.0000 gtot(0) 2.0000 454 s
+C H_eff 0.0024593 T_fit/H 1.0000 (1/2pi = 0.1592), ratio 6.283, rms 2.44e-01, per seed [1. 1.] tail excess 4.96e-01 [0.49067 0.50157] g<(0) 1.0000 gtot(0) 2.0000 708 s
+DA H_eff 0.0021672 T_fit/H 1.0000 (1/2pi = 0.1592), ratio 6.283, rms 1.51e+01, per seed [1.] tail excess -1.22e+00 [-1.22366] g<(0) 1.0000 gtot(0) 2.0000 685 s
