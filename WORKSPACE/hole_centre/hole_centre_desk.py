@@ -35,3 +35,10 @@ for l in (5.73e-35,1.0e-32,2.4e-31): print(f"  l = {l:.2e} m: {hbar/(mN*c*l):.1e
 b=(0.66/(2.25*(6*np.pi**2/12)**(1/3)))**0.75
 print(f"crowding energy reaches eps_max = 0.66 hbar c/l at b = {b:.2f} of baryon number a place, at r = {(12/b)**(1/3):.2f} r_N (g = 12); a full place (b = 12): {2.25*12*(6*np.pi**2)**(1/3):.0f} hbar c/l by the same estimate")
 print(f"mass at which the horizon has shrunk to r_N (Sun's count, l = 5.73e-35 to 2.4e-31 m): {7.2e-17*c*c/(2*G):.0e} to {6.9e-13*c*c/(2*G):.0e} kg")
+# added: the energy. In the static field's falling description one particle keeps H = c sqrt(p_r^2 + L^2/r^2 + m^2 c^2) - v(r) p_r,
+# v = c sqrt(r_s/r), p_r relative to the river (outward positive), and its angular momentum L. From rest far away H = m c^2. Deep inside (v >> c): p_r = (L/r)(c/v), local energy = c L/r = v p_r.
+# Matter that starts at exclusion holds L up to hbar (9 pi N/(2 g))^(1/3); kept, the sideways momenta L/r reach the shortest wave pi hbar/l at
+print(f"\nsideways waves reach the shortest wave at r = {(9*np.pi/2)**(1/3)/np.pi/(3/(4*np.pi))**(1/3):.2f} r_N; Fermi wavenumber at r_N: {(6*np.pi**2)**(1/3):.2f}/l")
+for l in (5.73e-35,1.0e-32,2.4e-31):
+    rs=2*G*Msun/c**2; rN=(3*1.2e57/(4*np.pi*12))**(1/3)*l; v=np.sqrt(rs/rN)
+    print(f"  l = {l:.2e} m, Sun's mass: river at r_N = {v:.1e} c; lag behind the river p_r/p_side = c/v = {1/v:.1e}; local energy a particle at r_N of order hbar c/l = {hbar*c/l/1.602e-10:.1e} GeV, H unchanged")

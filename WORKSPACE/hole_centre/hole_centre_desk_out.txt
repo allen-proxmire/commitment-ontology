@@ -30,3 +30,8 @@ filling energy N hbar c/l over M c^2 = hbar/(m_N c l) (baryons):
   l = 2.40e-31 m: 8.8e+14
 crowding energy reaches eps_max = 0.66 hbar c/l at b = 0.27 of baryon number a place, at r = 3.55 r_N (g = 12); a full place (b = 12): 105 hbar c/l by the same estimate
 mass at which the horizon has shrunk to r_N (Sun's count, l = 5.73e-35 to 2.4e-31 m): 5e+10 to 5e+14 kg
+
+sideways waves reach the shortest wave at r = 1.24 r_N; Fermi wavenumber at r_N: 3.90/l
+  l = 5.73e-35 m, Sun's mass: river at r_N = 4.2e+09 c; lag behind the river p_r/p_side = c/v = 2.4e-10; local energy a particle at r_N of order hbar c/l = 3.4e+18 GeV, H unchanged
+  l = 1.00e-32 m, Sun's mass: river at r_N = 3.2e+08 c; lag behind the river p_r/p_side = c/v = 3.1e-09; local energy a particle at r_N of order hbar c/l = 2.0e+16 GeV, H unchanged
+  l = 2.40e-31 m, Sun's mass: river at r_N = 6.5e+07 c; lag behind the river p_r/p_side = c/v = 1.5e-08; local energy a particle at r_N of order hbar c/l = 8.2e+14 GeV, H unchanged
