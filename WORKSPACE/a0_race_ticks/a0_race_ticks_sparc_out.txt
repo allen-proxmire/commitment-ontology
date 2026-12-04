@@ -1,0 +1,24 @@
+points 2803
+a0 = c H0/2pi (H0 = 68.25) = 1.055e-10:   mean offset, scatter, rms, median (dex)
+  simple +0.006 0.144 0.144 +0.006
+  tick   +0.059 0.146 0.157 +0.060
+best a0 and rms as the mass-to-light ratio moves; divisor c H0/a0 at H0 = 68.25:
+  Yd 0.40  simple a0 = 1.441e-10  rms 0.149  divisor 4.60
+  Yd 0.40  tick   a0 = 1.895e-10  rms 0.155  divisor 3.50
+  Yd 0.50  simple a0 = 1.101e-10  rms 0.144  divisor 6.02
+  Yd 0.50  tick   a0 = 1.497e-10  rms 0.146  divisor 4.43
+  Yd 0.60  simple a0 = 8.746e-11  rms 0.146  divisor 7.58
+  Yd 0.60  tick   a0 = 1.226e-10  rms 0.145  divisor 5.41
+what Yd would a0 = c H0/2pi need (Yb = 1.4 Yd)?
+  simple Yd = 0.518  rms 0.144
+  tick   Yd = 0.622  rms 0.146
+median residual by acceleration at a0 = c H0/2pi, Yd = 0.5 (simple | tick), points:
+  log g_bar -12.5 to -11.5: +0.021 | +0.054  (162)
+  log g_bar -11.5 to -11.0: -0.005 | +0.044  (746)
+  log g_bar -11.0 to -10.5: +0.021 | +0.086  (632)
+  log g_bar -10.5 to -10.0: +0.011 | +0.080  (560)
+  log g_bar -10.0 to -9.5: +0.022 | +0.074  (388)
+  log g_bar -9.5 to -8.0: -0.018 | +0.009  (315)
+the laws themselves, g/g_bar at g_bar/a0 = 0.01, 0.1, 1, 10, 100:
+  simple 10.5125 3.7016 1.6180 1.0916 1.0099
+  tick   10.0002 3.2368 1.3995 1.0484 1.0050
