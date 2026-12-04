@@ -35,3 +35,14 @@ sideways waves reach the shortest wave at r = 1.24 r_N; Fermi wavenumber at r_N:
   l = 5.73e-35 m, Sun's mass: river at r_N = 4.2e+09 c; lag behind the river p_r/p_side = c/v = 2.4e-10; local energy a particle at r_N of order hbar c/l = 3.4e+18 GeV, H unchanged
   l = 1.00e-32 m, Sun's mass: river at r_N = 3.2e+08 c; lag behind the river p_r/p_side = c/v = 3.1e-09; local energy a particle at r_N of order hbar c/l = 2.0e+16 GeV, H unchanged
   l = 2.40e-31 m, Sun's mass: river at r_N = 6.5e+07 c; lag behind the river p_r/p_side = c/v = 1.5e-08; local energy a particle at r_N of order hbar c/l = 8.2e+14 GeV, H unchanged
+
+least horizon holding a crowded count with the energy kept: r_s = 2.48 r_N (the ball at R = r_s/2)
+  l = 5.73e-35 m, N = 2.0e+56, g = 24: M_min = 1.2e+11 kg = 5.5e+18 M_P, r_s = 1.8e-16 m, kT = 2.5e-20 hbar c/l, standard time left 4.7e+09 yr
+  l = 5.73e-35 m, N = 1.2e+57, g = 12: M_min = 2.8e+11 kg = 1.3e+19 M_P, r_s = 4.1e-16 m, kT = 1.1e-20 hbar c/l, standard time left 5.6e+10 yr
+  l = 1.05e-34 m, N = 2.0e+56, g = 24: M_min = 2.2e+11 kg = 1.0e+19 M_P, r_s = 3.3e-16 m, kT = 2.5e-20 hbar c/l, standard time left 2.8e+10 yr
+  l = 1.05e-34 m, N = 1.2e+57, g = 12: M_min = 5.0e+11 kg = 2.3e+19 M_P, r_s = 7.5e-16 m, kT = 1.1e-20 hbar c/l, standard time left 3.4e+11 yr
+  l = 1.00e-32 m, N = 2.0e+56, g = 24: M_min = 2.1e+13 kg = 9.7e+20 M_P, r_s = 3.1e-14 m, kT = 2.5e-20 hbar c/l, standard time left 2.5e+16 yr
+  l = 1.00e-32 m, N = 1.2e+57, g = 12: M_min = 4.8e+13 kg = 2.2e+21 M_P, r_s = 7.1e-14 m, kT = 1.1e-20 hbar c/l, standard time left 3.0e+17 yr
+  l = 2.40e-31 m, N = 2.0e+56, g = 24: M_min = 5.0e+14 kg = 2.3e+22 M_P, r_s = 7.5e-13 m, kT = 2.5e-20 hbar c/l, standard time left 3.4e+20 yr
+  l = 2.40e-31 m, N = 1.2e+57, g = 12: M_min = 1.2e+15 kg = 5.3e+22 M_P, r_s = 1.7e-12 m, kT = 1.1e-20 hbar c/l, standard time left 4.1e+21 yr
+  in Planck units: M_min = 0.336 N^(1/3) (l/l_P) M_P at g = 12

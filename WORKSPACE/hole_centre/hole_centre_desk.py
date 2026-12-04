@@ -42,3 +42,13 @@ print(f"\nsideways waves reach the shortest wave at r = {(9*np.pi/2)**(1/3)/np.p
 for l in (5.73e-35,1.0e-32,2.4e-31):
     rs=2*G*Msun/c**2; rN=(3*1.2e57/(4*np.pi*12))**(1/3)*l; v=np.sqrt(rs/rN)
     print(f"  l = {l:.2e} m, Sun's mass: river at r_N = {v:.1e} c; lag behind the river p_r/p_side = c/v = {1/v:.1e}; local energy a particle at r_N of order hbar c/l = {hbar*c/l/1.602e-10:.1e} GeV, H unchanged")
+# added: what is left when a hole radiates down. With H kept near zero a particle has p_side = p_r sqrt(v^2/c^2 - 1), p_r no shorter than the
+# shortest wave (pi hbar/l); a count N within R needs p_side up to hbar (9 pi N/(2g))^(1/3)/R, so sqrt(R (r_s - R)) >= 1.24 r_N, greatest at R = r_s/2:
+# r_s >= 2.48 r_N. Below that the kept energy cannot stay at M c^2 with the count crowded inside.
+k=2*(9*np.pi/2)**(1/3)/np.pi/(3/(4*np.pi))**(1/3)
+print(f"\nleast horizon holding a crowded count with the energy kept: r_s = {k:.2f} r_N (the ball at R = r_s/2)")
+for l in (5.73e-35, lP*np.sqrt(4*np.pi/0.3), 1.0e-32, 2.4e-31):
+    for N,g in ((2e56,24),(1.2e57,12)):
+        rN=(3*N/(4*np.pi*g))**(1/3)*l; M=k*rN*c*c/(2*G); kT=hbar*c/(4*np.pi*k*rN)/(hbar*c/l)
+        print(f"  l = {l:.2e} m, N = {N:.1e}, g = {g}: M_min = {M:.1e} kg = {M/2.176e-8:.1e} M_P, r_s = {k*rN:.1e} m, kT = {kT:.1e} hbar c/l, standard time left {8.41e-17*M**3/3.156e7:.1e} yr")
+print(f"  in Planck units: M_min = {k/2*(3/(4*np.pi*12))**(1/3):.3f} N^(1/3) (l/l_P) M_P at g = 12")
