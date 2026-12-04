@@ -1,0 +1,19 @@
+epoch's end  | growth A | H tau at start | c/H at end, at start (ticks; c = 0.39) | epoch lasts (ticks) | growth within the first tick
+H tau 0.004 |  350 |       26 |   97.50  1.5e-02 |  166.7 | x 12 of 350 (2.4 of 5.9 e-folds)
+H tau 0.004 |  760 |       84 |   97.50  4.7e-03 |  166.7 | x 25 of 760 (3.2 of 6.6 e-folds)
+H tau 0.660 |  350 |     4322 |    0.59  9.0e-05 |    1.0 | x 348 of 350 (5.9 of 5.9 e-folds)
+H tau 0.660 |  760 |    13828 |    0.59  2.8e-05 |    1.0 | x 755 of 760 (6.6 of 6.6 e-folds)
+
+where a join of at least one tick fits at the epoch's end: H tau <= c, with (H tau)^2 = (2/3) delta eps, eps = 0.66
+  c = 0.390 : delta <= 0.346 , l >= 6.0 Planck lengths = 9.74e-35 m
+  c = 0.231 : delta <= 0.121 , l >= 10.2 Planck lengths = 1.64e-34 m
+  c = 0.333 : delta <= 0.253 , l >= 7.1 Planck lengths = 1.14e-34 m
+
+after the epoch (radiation: H tau falls as 1/a^2): leftover of births against the radiation, per place
+  radiation per place eps_rad = 1.5 (H tau)^2 / delta ; steady leftover (3/4) eps_b per kind (births_and_the_sea.md); one dimension's eps_b carried over
+  T_j  10 ticks (H tau 0.0390): (3/4) eps_b / eps_rad = 6.02 x delta per kind
+  T_j  20 ticks (H tau 0.0195): (3/4) eps_b / eps_rad = 0.771 x delta per kind
+  T_j  40 ticks (H tau 0.0097): (3/4) eps_b / eps_rad = 0.0353 x delta per kind
+  T_j  80 ticks (H tau 0.0049): (3/4) eps_b / eps_rad = 0.0157 x delta per kind
+  T_j 160 ticks (H tau 0.0024): (3/4) eps_b / eps_rad = 0.00951 x delta per kind
+  T_j 320 ticks (H tau 0.0012): (3/4) eps_b / eps_rad = 0.00401 x delta per kind

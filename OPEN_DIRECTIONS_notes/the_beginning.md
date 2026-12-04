@@ -70,3 +70,30 @@ Four growth rules, one measure: how uneven the count of places in a region is, a
 
 Grade: the first three rules excluded as the ripples' source; the uneven division a shape, for the seed start only. The tree is idealised: regions are taken as one ancestor's descendants, so the equal unevenness holds in tree distance, not yet in space (where a tree is neither the same from every place nor the same in every direction), and the match to A_s carries a factor of order one.
 
+## The first epoch and the gradual join (desk)
+
+After the epoch a new place's relations grow in gradually, over a joining time that follows the expansion, T_j = c/H (chosen, candidate; [`births_and_the_sea.md`](births_and_the_sea.md)). Read back into the epoch, that rule does not fit as written. Numbers: `WORKSPACE/D11_horizon_bath/d11_beginning_desk.py`.
+
+*The first places are not joins.* Each is made by a first commitment, from possibility in no place: there is no web to join and no sea to keep calm. The rule has nothing to say of them.
+
+*The epoch, read by the constraint, is not a tick-by-tick process.* With (Hτ)² = ⅔δε and H falling as a^−1.5 through a growth of 350 to 760 in length:
+
+| | largest ℓ (0.4% a tick at the epoch's end) | smallest ℓ (66% a tick) |
+|---|---|---|
+| Hτ at the epoch's start (the rate, in e-folds of length a tick) | 26 to 84 | 4,300 to 14,000 |
+| the whole epoch lasts | 167 ticks | 1 tick |
+| growth inside the first tick | 12 to 25 of the 350 to 760 (2.4 to 3.2 of 6 e-folds) | all of it |
+| c/H at the epoch's end, at its start (c = 0.39) | 98 ticks, 0.005 to 0.015 of a tick | 0.6 of a tick, 3 to 9 × 10⁻⁵ |
+
+The cap of one birth per place per tick (3Hτ ≤ 1, Flatness above) was checked only at the epoch's end; at its start the constraint's rate is over it by 10² to 10⁴·⁶, for any ℓ. And a join shorter than a tick is the birth at once. At the start the Hubble length is 1/26 to 1/14,000 of a hop and a place holds 10⁷·⁶ to 10⁸·⁶ ħc/ℓ, outside where the constraint was derived or run (F7): the arithmetic is the constraint's, and whether it describes anything there is the question.
+
+*Two ways a place comes to be (candidate, not chosen).* Where possibility is over capacity a place is made at once, by a commitment: the first places by their own first commitments, the epoch's later places by the release of a forced commitment at an over-capacity place, the record left at that place. Where places are under capacity a place is born of the expansion, with no record and no tick, joining over c/H: every birth since. The handover is the epoch's end. The two differ in the conservation row's terms as well: the epoch's places take their share from the total already there (ε falling as a⁻³), and the expansion's births bring the birth share. This would set "a place is born by its first commitment" (candidate) and "in the voids a new place appears with its share, leaving no record and no tick" side by side. If chosen it changes "(at the river's rate)" in The beginning (SPACE_AND_GRAVITY) and item 1 of Flatness above for the epoch.
+
+*The handover.* A join of at least a tick at the epoch's end needs Hτ ≤ c there: δ ≤ 0.35 and ℓ ≥ 6.0 ℓ_P for c = 0.39, δ ≤ 0.12 and ℓ ≥ 10 ℓ_P for c = ln 2/3 (the three-dimensional cap carried over from a line). Conditional, like the cap above; not a bound. Where it fails, births run faster than the rule allows for the first quarter to half an e-fold after the epoch (Hτ falls as 1/a²; δ = 1).
+
+*Heat from the first short joins.* A short join leaves much: 1.8 × 10⁻², 5.9 × 10⁻⁴, 6.7 × 10⁻⁶ ħc/ℓ a birth at T_j = 10, 20, 40 (run D11, one dimension), against a radiation of 1.5(Hτ)²/δ a place. Set beside it as ¾ of the leftover per kind, that is 6δ, 0.8δ, 0.04δ of the radiation at T_j = 10, 20, 40 ticks and falls as Hτ after: nothing at the largest ℓ (δ = 3 × 10⁻⁵), and at δ near one more than the radiation at T_j = 10 ticks and of its order at 20. One dimension's leftover carried into a three-dimensional count; rough.
+
+*What births at once leave (a poke).* On a line growing fourfold with joins of 1, 2 and 4 ticks the sea is left with 0.58, 0.44, 0.23 ħc/ℓ a place and 0.66, 0.52, 0.29 quanta a place (one kind, one dimension, from a cold start; `d11_sea_short*.json`). That is the order of what the epoch's end holds (ε ≈ 0.66 ħc/ℓ and one to ten photons a place). The orders agree, as they must for births at the hop's rate, and ε ≈ 0.66 is set by construction from the standard history: no evidence yet. What is left comes as pairs, with no net count, and is not thermal as left. Whether some of the hot start's heat is what births at once leave is open; it would add to an ε already fixed. Not shown: three dimensions, the kinds, and where that energy comes from in a conserved total (the appendix's conservation row). One history, a line of 100 places, growth rate times T_j about 0.39.
+
+Open: which of two readings the epoch takes. Either the constraint does not hold inside it (births at the forced commitments' rate, at most a doubling a tick, so 25 to 29 ticks or more, against "births obey the constraint" above; at the largest ℓ that rate, Hτ = 0.23, must then drop 58-fold at the handover), or the part of the epoch inside the first tick belongs to the first event (every place of it made at once, which is what "at once covers the stretch" asks; but that needs first-event places made without a first commitment, 12³ to 25³ times the 3.4 × 10⁸⁰ at the largest ℓ and all 10⁸⁸ at the smallest, or it breaks one first place per first commitment, C7). Grade: reading; the two ways a place comes to be candidate, not chosen; the rest open.
+
