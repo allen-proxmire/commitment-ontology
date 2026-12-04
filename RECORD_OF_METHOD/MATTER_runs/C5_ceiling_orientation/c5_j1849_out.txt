@@ -1,0 +1,11 @@
+angle Cyg X-3 to J1849-0002: 47.2 deg
+smallest C(J1849)/C(Cyg) over orientations: 0.578
+Cyg 3.32 (1 sigma low of 3.73): second photon adds only above 1.92 PeV from this direction
+   J1849 at 1.66 (1 sigma low): worst-case bound 2.378e-31 m (from 2.378e-31); median 1.278e-31 (from 1.278e-31); orientations tightened 0.00%
+   J1849 at 2.02 (central): worst-case bound 2.378e-31 m (from 2.378e-31); median 1.278e-31 (from 1.278e-31); orientations tightened 0.70%
+   J1849 at 2.38 (1 sigma high): worst-case bound 2.378e-31 m (from 2.378e-31); median 1.278e-31 (from 1.278e-31); orientations tightened 7.85%
+Cyg 3.73 (central): second photon adds only above 2.16 PeV from this direction
+   J1849 at 1.66 (1 sigma low): worst-case bound 1.884e-31 m (from 1.884e-31); median 1.012e-31 (from 1.012e-31); orientations tightened 0.00%
+   J1849 at 2.02 (central): worst-case bound 1.884e-31 m (from 1.884e-31); median 1.012e-31 (from 1.012e-31); orientations tightened 0.00%
+   J1849 at 2.38 (1 sigma high): worst-case bound 1.884e-31 m (from 1.884e-31); median 1.012e-31 (from 1.012e-31); orientations tightened 1.98%
+one ceiling for the whole sky: bound from Cyg 3.32 PeV 7.78e-32 m; from J1849 1.66 PeV 3.11e-31 m (adds nothing)
