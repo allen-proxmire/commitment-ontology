@@ -1,0 +1,2 @@
+dt20_601 paused
+dt20_601 N0 300 a 4 H 0.053 Tj 20 seed 601 n 1200 births 900 H_eff 0.01978 t_end 86.25 norm_err 6.821e-13 excess 0.5257 per_place 0.0004381 per_birth 0.0005841 quanta_per_place 0.001453 per_place_low 1.412e-05 per_place_high 0.0004239 thermal_per_place 5.286e-06 seconds 374.6
