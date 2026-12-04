@@ -73,7 +73,7 @@ Notes for the experiments: [`TESTS_FOR_EXPERIMENTERS/`](TESTS_FOR_EXPERIMENTERS/
 ## Bounds and exclusions the data already set
 
 - If the web has the lattice's rest frame: hop length ℓ ≲ 2.4 × 10⁻³¹ m, δ ≳ 6 × 10⁻⁸ (LHAASO's 3.7 PeV photon from Cygnus X-3 has not split; needed); candidate ℓ ≲ 1.0 × 10⁻³² m, δ ≳ 3 × 10⁻⁵ (IceCube's atmospheric neutrinos show no extra flavour change growing with energy; given a massive particle's speed excess kept, chosen, and neutrinos as particles on the step with Dirac masses, the weak interaction being absent, the lightest near zero).
-- Excluded: a sequential hop order (on the earlier walk), a scalar gravitational wave, a one-way hop, a newborn place left empty, ticks that come by chance (atomic-clock coherence, if h counts every mass), the sea as a stock of actual particles (newborn places would make antimatter at 3H per place, or break C7; the field reading kept).
+- Excluded: a sequential hop order (on the earlier walk), a scalar gravitational wave, a one-way hop, a newborn place linked whole at once and left empty, ticks that come by chance (atomic-clock coherence, if h counts every mass), the sea as a stock of actual particles (newborn places would make antimatter at 3H per place, or break C7; the field reading kept).
 
 ## What it does not do
 
