@@ -17,7 +17,7 @@ flowchart TD
     E --> F["Test the edge<br/>where the summary is too coarse"]
 ```
 
-**What it says of the known theories.** They are not wrong; they are summaries. What is smooth and reversible in physics is the step by which patterns and particles move between commitments; what is one-way is commitment. General relativity and quantum mechanics describe the first and compress the second into a smooth time parameter. The count, the order and the record are what that parameter leaves out (reading: no run yet without a common tick). What a finer account owes is a place where the summary is too coarse (How it could fail, below).
+**What it says of the known theories.** They are not wrong; they are summaries. Passing is reversible; making is one-way. Possibility passes between places by a step that runs as well backwards as forwards; record is made and stays, and places are made and stay. General relativity and quantum mechanics describe the passing and keep, of the making, a smooth time parameter. The count, the order and the record are what that parameter leaves out (reading: no run yet without a common tick). What a finer account owes is a place where the summary is too coarse (How it could fail, below).
 
 The network is computed on as a cubic lattice. The lattice is a stand-in for the web of relations, the simplest web to compute on; what needs the lattice itself is listed in [`ONE_PAGE.md`](ONE_PAGE.md).
 
