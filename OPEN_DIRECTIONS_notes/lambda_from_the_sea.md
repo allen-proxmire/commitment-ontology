@@ -46,6 +46,16 @@ Per place, the density above is an energy of (c_H/3)(ℓ/L)³ ħc/ℓ for each b
 - "Λ's constant birth chance" would become constant only in empty space at late times. Dark energy would evolve, as DESI's distances hint (not settled). CO as it stands gives a density that never changes; if the hint firms up, the constant chance needs a part that changes with time whether or not this shape is the reason.
 - It would tie the quark work to the expansion: one scale for the nucleus and for Λ.
 
+## Set against the data (run D13)
+
+The three forms were fitted to DESI's DR2 distances, the compressed CMB prior and Pantheon+ (`WORKSPACE/D13_expansion_fit/`, registered).
+
+- The constant chance, b² = b_m² + λ_b²: χ² = 1420.8 for 1,605 points (15.1 for the 16 distance and CMB points). A good fit; it is the standard flat fit.
+- The chance following the birth rate at all times, b² = b_m² + λ̄b: worse by 264. Excluded.
+- With the paper's switch, b² = b_m² + λ̄βb: better than the constant chance by 9.4 for two parameters, on the registered line (ΔAIC = −5.4 against −4); the usual two-parameter model is better by 7.5. The fit gives H̄ = 57.1 ± 4.5 km/s/Mpc and a switch at z = 0.82 ± 0.22, the paper's own within its errors.
+
+The chance in empty space agrees within the fit's error, 5.54 × 10⁻¹⁸ per place per second against (5.5 ± 0.4) × 10⁻¹⁸, the second an extrapolation of the switch's form. So the data do not ask CO to change its final birth chance; they lean weakly toward a chance that was different on the way, and the simplest form of that is excluded: if the chance follows the birth rate at all, it cannot at all times. The paper's switch is one form that fits, CO has no reason for it, and item 4 above is then the heart of it.
+
 ## Cautions
 
 - The paper's linear term is computed in simpler settings and carried to the expanding universe by conjecture, and its switch is put in by hand; the fit's support is modest and depends on the data set.

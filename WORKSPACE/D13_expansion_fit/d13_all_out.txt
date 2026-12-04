@@ -1,0 +1,15 @@
+supernovae kept: 1590
+M0 bao+cmb      chi2   15.010  H0 68.36  Om 0.3006  h*rd 101.00  rd 147.75  parts {'bao': 11.42, 'cmb': 3.59}  +- H0 0.30 Om 0.0038
+M1 bao+cmb      chi2  224.673  H0 60.34  Om 0.3568  h*rd 90.52  rd 150.01  parts {'bao': 110.34, 'cmb': 114.33}  +- H0 0.24 Om 0.0045
+M2 bao+cmb      chi2    8.824  H0 67.17  Om 0.3159  h*rd 98.97  rd 147.34  parts {'bao': 8.79, 'cmb': 0.04}  own [0.962 0.648]  +- H0 1.21 Om 0.0124  own +- [0.32 0.25]
+M3 bao+cmb      chi2    7.110  H0 63.75  Om 0.3506  h*rd 93.93  rd 147.35  parts {'bao': 7.06, 'cmb': 0.05}  own [-0.449 -1.633]  +- H0 2.25 Om 0.0261  own +- [0.27 0.78]
+   M1 - M0 on D1: dchi2 = +209.66   dAIC = +209.66
+   M2 - M0 on D1: dchi2 = -6.19   dAIC = -2.19
+   M3 - M0 on D1: dchi2 = -7.90   dAIC = -3.90
+M0 bao+cmb+sn   chi2 1420.801  H0 68.25  Om 0.3019  h*rd 100.82  rd 147.71  parts {'bao': 12.19, 'cmb': 2.95, 'sn': 1405.66}  +- H0 0.29 Om 0.0037
+M1 bao+cmb+sn   chi2 1684.689  H0 60.71  Om 0.3496  h*rd 91.21  rd 150.23  parts {'bao': 93.54, 'cmb': 133.69, 'sn': 1457.46}  +- H0 0.23 Om 0.0044
+M2 bao+cmb+sn   chi2 1411.433  H0 67.65  Om 0.3111  h*rd 99.69  rd 147.37  parts {'bao': 8.9, 'cmb': 0.09, 'sn': 1402.45}  own [0.817 0.73 ]  +- H0 0.59 Om 0.0057  own +- [0.22 0.18]
+M3 bao+cmb+sn   chi2 1413.303  H0 67.50  Om 0.3109  h*rd 99.57  rd 147.51  parts {'bao': 9.53, 'cmb': 0.81, 'sn': 1402.96}  own [-0.854 -0.519]  +- H0 0.59 Om 0.0057  own +- [0.06 0.22]
+   M1 - M0 on D2: dchi2 = +263.89   dAIC = +263.89
+   M2 - M0 on D2: dchi2 = -9.37   dAIC = -5.37
+   M3 - M0 on D2: dchi2 = -7.50   dAIC = -3.50
