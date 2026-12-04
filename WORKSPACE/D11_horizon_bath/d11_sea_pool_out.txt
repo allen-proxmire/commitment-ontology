@@ -9,14 +9,38 @@ Tj seed | 1/H_eff | e per place | per birth | low (|E|<3H_eff), high | thermal y
  80 602 |  197.2 | 6.0858e-07 | 8.1144e-07 | 6.428e-08 5.443e-07 | 4.139e-07 |    1.47 | 2.452e-05 | 1200 900
 160 601 |  387.1 | 7.5866e-08 | 1.0115e-07 | 8.332e-09 6.753e-08 | 8.748e-08 |    0.87 | 6.601e-06 | 1200 900
 160 602 |  392.3 | 9.3306e-08 | 1.2441e-07 | 1.025e-08 8.306e-08 | 8.394e-08 |    1.11 | 7.974e-06 | 1200 900
+320 601 |  808.9 | 7.8766e-09 | 1.0502e-08 | 4.835e-10 7.393e-09 | 2.831e-09 |    2.78 | 9.862e-07 | 1200 900
+320 602 |  788.7 | 9.9720e-09 | 1.3296e-08 | 6.166e-10 9.355e-09 | 3.342e-09 |    2.98 | 1.265e-06 | 1200 900
 slopes d ln e / d ln H_eff, each history:
   Tj  10 to  20: 4.75 5.03
   Tj  20 to  40: 6.50 6.40
   Tj  40 to  80: 3.31 3.12
   Tj  80 to 160: 2.95 2.73
+  Tj 160 to 320: 3.07 3.20
 comparisons:
   sp20_601    1/H_eff  160.6  e per place 4.2203e-04 (ref 4.4223e-04, ratio 0.954)  per birth 5.6271e-04 (ref 5.8965e-04, ratio 0.954)
   sp40_601    1/H_eff  321.3  e per place 5.0946e-06 (ref 4.8932e-06, ratio 1.041)  per birth 6.7928e-06 (ref 6.5243e-06, ratio 1.041)
   dt20_601    1/H_eff   50.6  e per place 4.3807e-04 (ref 4.4223e-04, ratio 0.991)  per birth 5.8410e-04 (ref 5.8965e-04, ratio 0.991)
   size40_601  1/H_eff  101.4  e per place 5.1595e-06 (ref 4.8932e-06, ratio 1.054)  per birth 6.8793e-06 (ref 6.5243e-06, ratio 1.054)
   size80_601  1/H_eff  200.7  e per place 5.2980e-07 (ref 5.1354e-07, ratio 1.032)  per birth 7.0640e-07 (ref 6.8472e-07, ratio 1.032)
+  size160_601 1/H_eff  405.7  e per place 9.5048e-08 (ref 7.5866e-08, ratio 1.253)  per birth 1.2673e-07 (ref 1.0115e-07, ratio 1.253)
+energy per birth against T_j, d ln / d ln T_j:
+  Tj  40 to  80: 3.25 3.09 
+  Tj  80 to 160: 2.76 2.71 
+  Tj 160 to 320: 3.27 3.23 
+  Tj  80 to 320: 3.01 2.97 (paired histories)
+overlapping (mean of 601, 602) over sparse, per birth:
+  Tj  20: sparse 5.6271e-04  overlapping 5.8600e-04 (5.8965e-04, 5.8236e-04)  ratio 1.041  [601 alone 1.048, 602 alone 1.035]
+  Tj  40: sparse 6.7928e-06  overlapping 6.7161e-06 (6.5243e-06, 6.9079e-06)  ratio 0.989  [601 alone 0.960, 602 alone 1.017]
+  Tj  80: sparse 6.1025e-07  overlapping 7.4808e-07 (6.8472e-07, 8.1144e-07)  ratio 1.226  [601 alone 1.122, 602 alone 1.330]
+  Tj 160: sparse 8.5828e-08  overlapping 1.1278e-07 (1.0115e-07, 1.2441e-07)  ratio 1.314  [601 alone 1.179, 602 alone 1.450]
+  sparse slope against T_j, 20 to 80: 4.92 (one history stretched)
+  sparse slope against T_j, 80 to 160: 2.83 (one history stretched)
+  sparse slope against T_j, 20 to 160: 4.23 (one history stretched)
+share of one join alone (line of 480):
+  Tj  10: 1.02 1.02 
+  Tj  20: 0.96 0.95  sparse 0.92
+  Tj  40: 0.63 0.67  sparse 0.66
+  Tj  80: 0.55 0.65  sparse 0.49
+  Tj 160: 0.66 0.82  sparse 0.56
+  Tj 320: 0.60 0.76 
