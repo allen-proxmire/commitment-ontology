@@ -1,0 +1,27 @@
+points 2803 of 3391, galaxies 164
+
+fixed laws, Yd = 0.5, Yb = 0.7:   mean offset (dex), scatter (dex), rms (dex), median offset
+  simple, a0 = c H0/2pi, H0 = 67.40 (a0 = 1.042e-10):  +0.007  0.144  0.144  +0.008
+  simple, a0 = c H0/2pi, H0 = 68.25 (a0 = 1.055e-10):  +0.006  0.144  0.144  +0.006
+  simple, a0 = c H0/2pi, H0 = 73.00 (a0 = 1.129e-10):  -0.004  0.144  0.144  -0.004
+  simple, a0 = 1.2e-10:                           -0.014  0.144  0.144  -0.011
+  McGaugh et al. 2016 form, g+ = 1.2e-10:         -0.008  0.144  0.144  -0.005
+
+best a0 (least rms of log residuals) as the stellar mass-to-light ratio moves:
+  Yd 0.40 Yb 0.56  simple  a0 = 1.441e-10   rms 0.149   divisor c H0/a0 (H0 = 68.25): 4.60
+  Yd 0.40 Yb 0.56  McGaugh a0 = 1.472e-10   rms 0.151   divisor c H0/a0 (H0 = 68.25): 4.51
+  Yd 0.50 Yb 0.70  simple  a0 = 1.101e-10   rms 0.144   divisor c H0/a0 (H0 = 68.25): 6.02
+  Yd 0.50 Yb 0.70  McGaugh a0 = 1.128e-10   rms 0.144   divisor c H0/a0 (H0 = 68.25): 5.88
+  Yd 0.60 Yb 0.84  simple  a0 = 8.746e-11   rms 0.146   divisor c H0/a0 (H0 = 68.25): 7.58
+  Yd 0.60 Yb 0.84  McGaugh a0 = 8.995e-11   rms 0.144   divisor c H0/a0 (H0 = 68.25): 7.37
+
+what Yd would c H0/2pi (H0 = 68.25) need (simple law, Yb = 1.4 Yd)?
+  Yd = 0.518, rms 0.144, mean offset -0.003
+
+residuals of the simple law at a0 = c H0/2pi (H0 = 68.25) by acceleration (median offset in dex, points):
+  log g_bar -12.5 to -11.5: +0.021  (162)
+  log g_bar -11.5 to -11.0: -0.005  (746)
+  log g_bar -11.0 to -10.5: +0.021  (632)
+  log g_bar -10.5 to -10.0: +0.011  (560)
+  log g_bar -10.0 to -9.5: +0.022  (388)
+  log g_bar -9.5 to -8.0: -0.018  (315)

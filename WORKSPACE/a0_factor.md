@@ -21,3 +21,6 @@ From a0_relations.md, where one posit (relations loosened by a race between a se
 **Where this leaves the posit.** The posit gives the law, but the posit is not in CO's rules; and even with it, the factor is not forced. That matches a0_relations.md's grade: shape. The posit also still fails Solar System tests in its simplest form and relaxes three premises of CO's exclusion of MOND. The a₀ ≈ cH₀/2π coincidence stays open.
 
 **Grade.** Reading. No source in CO's rules forces the factor; the one route that gives 2π exactly needs a horizon temperature and a mismatch, neither in the rules. Open.
+
+**Since.** Run D11 gives the bath ħH/2π on CO's step with births (one dimension; one join path, chosen, candidate; [`a0_horizon_temperature.md`](a0_horizon_temperature.md)), so "CO's rules have no horizon temperature" above no longer holds as written. What stays posited is that relations are renewed on its thermal time while settling stays kinematic; no rule gives that, and it is untested. The number set against the galaxies: [`a0_relations.md`](a0_relations.md).
+
