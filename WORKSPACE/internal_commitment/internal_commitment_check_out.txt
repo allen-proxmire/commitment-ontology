@@ -1,0 +1,4 @@
+ inside differs by  no update  A: separation  B: one part place
+               0.0     1.0000         1.0000             0.0000   (overlap 1.0000)
+               0.6     0.7788         0.7788             0.0000   (overlap 0.7788)
+               1.2     0.3679         0.3679             0.0000   (overlap 0.3679)
