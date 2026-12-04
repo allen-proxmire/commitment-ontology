@@ -102,4 +102,28 @@ Single histories give 0.80 to 1.38 of the bath's temperature.
 
 **Limits.** One dimension; one birth rate and one joining time; a dependence on the join's length below some 15% would pass; the window is 1.6 horizon lengths against the third run's 1.85, with no wide-window check on this path; births on settled links only, so joins on the links of a place in mid-join, and joins longer than 0.39/H_eff, are not tested; no interactions; whether the bath renews relations is untouched.
 
-Files: `D11_registration.md`, `d11_run.py`, `d11_check.py`, `d11_mass.py`, `d11_mass_out.txt`, `d11_screen.py`, `d11_screen_out.txt`, `d11_A.json` … `d11_QC.json`, `logA.txt`, `logB.txt`, `logQA.txt`, `logQB.txt`, `d11_R1.json` … `d11_R4.json`, `d11_pool.py`, `d11_pool_out.txt`, `d11_pool_out.json`, `logR13.txt`, `logR24.txt`, `d11_screen_long.py`, `d11_screen_long_out.txt`, `d11_join_rule.py`, `d11_growth_cap.py`, `d11_growth_cap_out.txt`, `runs16.sh`, `d11_S_401.json` … `d11_S_416.json`, `logS_401.txt` … `logS_416.txt`, `d11_pool_S_out.txt`, `d11_pool_S_out.json`.
+## Fifth run: the sea's energy when the joining time follows the expansion
+
+Registration: the fifth part of `D11_registration.md`, fixed before the run. `d11_sea_energy.py`; an open line of 300 places growing fourfold, H T_j = 1.06 (the growth rate times T_j is 0.39 to 0.41, a third of the places in mid-join), T_j = 10 to 160, two histories each (seeds 601, 602); table by `d11_sea_pool.py` (`d11_sea_pool_out.txt`). The script was given a pause and resume after registration (the cloud machine restarted during the run); a small case run straight through and paused fifteen times gives the same energy to the last digit.
+
+**Outcome by the registered criteria: no stall.** The last two slopes are 3.31 and 3.12 (T_j = 40 to 80) and 2.95 and 2.73 (80 to 160) in the two histories, against lines of 1.8 and 1.5.
+
+| T_j | 1/H_eff | energy per place above the lowest state (two histories) | per birth (mean) | ÷ thermal yardstick | slope d ln e / d ln H_eff |
+|---|---|---|---|---|---|
+| 10 | 25 | 1.370 × 10⁻², 1.377 × 10⁻² | 1.83 × 10⁻² | 630, 650 | |
+| 20 | 50 | 4.42 × 10⁻⁴, 4.37 × 10⁻⁴ | 5.86 × 10⁻⁴ | 86, 80 | 4.75, 5.03 |
+| 40 | 100 | 4.89 × 10⁻⁶, 5.18 × 10⁻⁶ | 6.72 × 10⁻⁶ | 3.6, 3.6 | 6.50, 6.40 |
+| 80 | 200 | 5.14 × 10⁻⁷, 6.09 × 10⁻⁷ | 7.48 × 10⁻⁷ | 1.3, 1.5 | 3.31, 3.12 |
+| 160 | 390 | 7.59 × 10⁻⁸, 9.33 × 10⁻⁸ | 1.13 × 10⁻⁷ | 0.9, 1.1 | 2.95, 2.73 |
+
+- *Checks.* The step in time: T_j = 20 at dt = ⅛ gives 0.991 of the value at ¼. The line's size: on 150 places, 1.054 at T_j = 40 and 1.032 at T_j = 80. All within 10% and within the spread of the histories. Floor with no births: 2 × 10⁻¹⁶ a place.
+- *Overlap.* Per birth, joins that overlap leave 1.05 (T_j = 20) and 0.96 (T_j = 40) of what sparse joins leave (H T_j = 0.16, the birth rate a third as great): no reinforcement.
+- *Where the energy sits.* About a tenth of it lies in states below 3H_eff from T_j = 40 on, the rest above.
+
+**One join alone, beside it (not registered; `d11_sea_one_join.py`).** A single place joining a still line of 480 leaves 1.80 × 10⁻², 6.13 × 10⁻⁴, 1.04 × 10⁻⁵, 1.25 × 10⁻⁶, 1.52 × 10⁻⁷, 1.74 × 10⁻⁸, 1.81 × 10⁻⁹ at T = 10 to 640: from 40 on it falls as T⁻³·⁰⁵, T⁻³·⁰⁴, T⁻³·¹³, T⁻³·²⁶ (the last join is longer than the line). On the growing line a birth leaves 1.02, 0.96, 0.65, 0.60, 0.74 of that at T_j = 10 to 160.
+
+**Reading.** What a birth leaves is set by its joining time, not by the birth rate: it is the same at a third the rate (compared at T_j = 20 and 40 only), and no more than a single join alone leaves. With the joining time following the expansion, T_j = c/H, the energy left then falls as about H³ over the last factor of four in H (H²·⁷ to H³·³; against T_j the last step is 2.76 and 2.71), and no stall of the earlier path's kind (1/T_j) is seen over a factor of sixteen. Carried to today's rate (T_j = 0.39/H ≈ 3 × 10⁵⁹ ticks) the bound of 10⁻¹²³ a birth asks that the fall stay steeper than T_j⁻²·⁰³ from T_j = 160 on, over 57 orders.
+
+**Limits.** One dimension; a factor of sixteen in H, carried over some sixty orders; two histories; the growing line's last slope (2.95, 2.73) is lower than the one before (3.31, 3.12), and in both histories the share of a single join's leftover rises from T_j = 80 to 160 (0.55 to 0.66, 0.65 to 0.82): a piece falling more slowly than T_j⁻³ is not excluded, a single join alone does not test it, and the reading ends where the energy reaches the thermal yardstick, which falls as H²; a fourfold stretch from a cold start, not a steady state; the test can show a stall and cannot show that nothing is left; the bound is three dimensions' number set beside one dimension's scaling.
+
+Files: `D11_registration.md`, `d11_run.py`, `d11_check.py`, `d11_mass.py`, `d11_mass_out.txt`, `d11_screen.py`, `d11_screen_out.txt`, `d11_A.json` … `d11_QC.json`, `logA.txt`, `logB.txt`, `logQA.txt`, `logQB.txt`, `d11_R1.json` … `d11_R4.json`, `d11_pool.py`, `d11_pool_out.txt`, `d11_pool_out.json`, `logR13.txt`, `logR24.txt`, `d11_screen_long.py`, `d11_screen_long_out.txt`, `d11_join_rule.py`, `d11_growth_cap.py`, `d11_growth_cap_out.txt`, `runs16.sh`, `d11_S_401.json` … `d11_S_416.json`, `logS_401.txt` … `logS_416.txt`, `d11_pool_S_out.txt`, `d11_pool_S_out.json`, `d11_sea_energy.py`, `d11_sea_pool.py`, `d11_sea_pool_out.txt`, `d11_sea_one_join.py`, `d11_sea_one_join_out.txt`, `runsea.sh`, `runsea_queue.sh`, `d11_sea_*.json`, `logsea_*.txt`.

@@ -1,0 +1,7 @@
+line 480  T   10  energy left 1.7981e-02
+line 480  T   20  energy left 6.1277e-04   slope 4.88
+line 480  T   40  energy left 1.0362e-05   slope 5.89
+line 480  T   80  energy left 1.2519e-06   slope 3.05
+line 480  T  160  energy left 1.5218e-07   slope 3.04
+line 480  T  320  energy left 1.7393e-08   slope 3.13
+line 480  T  640  energy left 1.8097e-09   slope 3.26
