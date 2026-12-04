@@ -8,6 +8,15 @@ Time is the count of commitments, matter is what keeps re-committing, and gravit
 
 **Where it starts.** Two plain observations: things happen, and time goes forward. CO asks for the least that must exist for both to hold.
 
+```mermaid
+flowchart TD
+    A["Observe<br/>things happen; time goes forward"] --> B["Ask<br/>what is the least needed?"]
+    B --> C["Two primitives<br/>possibility and commitment"]
+    C --> D["Build<br/>places, patterns, particles, clocks"]
+    D --> E["Average<br/>known physics is the summary"]
+    E --> F["Test the edge<br/>where the summary is too coarse"]
+```
+
 **What it says of the known theories.** They are not wrong; they are summaries. What is smooth and reversible in physics is the step by which patterns and particles move between commitments; what is one-way is commitment. General relativity and quantum mechanics describe the first and compress the second into a smooth time parameter. The count, the order and the record are what that parameter leaves out (reading: no run yet without a common tick). What a finer account owes is a place where the summary is too coarse (How it could fail, below).
 
 The network is computed on as a cubic lattice. The lattice is a stand-in for the web of relations, the simplest web to compute on; what needs the lattice itself is listed in [`ONE_PAGE.md`](ONE_PAGE.md).
