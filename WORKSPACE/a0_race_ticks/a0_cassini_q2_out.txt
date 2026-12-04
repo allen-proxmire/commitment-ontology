@@ -1,0 +1,19 @@
+check against Blanchet & Novak (eta = 1.9/1.2 = 1.583; their q2: 0.33, 0.19, 0.26, 0.36):
+  mu_1 (simple, x/(1+x))           q2 = 0.336  Q2 = 3.83e-26 s^-2  (iterations 21; flux check 1.0000 0.9999 1.0011)
+  mu_2                             q2 = 0.196  Q2 = 2.23e-26 s^-2  (iterations 158; flux check 1.0000 1.0000 1.0009)
+  mu_exp                           q2 = 0.260  Q2 = 2.97e-26 s^-2  (iterations 21; flux check 1.0000 0.9999 1.0010)
+  mu_TeVeS                         q2 = 0.366  Q2 = 4.18e-26 s^-2  (iterations 40; flux check 1.0000 0.9999 1.0011)
+
+the race's laws at the scales the galaxies give them; Cassini: Q2 = (3 +- 3)e-27 s^-2; sigma counted from the measured value
+  mu_1 (simple, x/(1+x))           a0 = 1.055e-10  g_e = 1.9e-10  q2 = 0.378  Q2 = 3.56e-26 s^-2  +10.9 sigma  (flux 1.0000 0.9999 1.0010)
+  mu_1 (simple, x/(1+x))           a0 = 1.055e-10  g_e = 2.4e-10  q2 = 0.464  Q2 = 4.37e-26 s^-2  +13.6 sigma  (flux 1.0000 1.0000 1.0009)
+  mu_1 (simple, x/(1+x))           a0 = 1.100e-10  g_e = 1.9e-10  q2 = 0.364  Q2 = 3.64e-26 s^-2  +11.1 sigma  (flux 1.0000 1.0000 1.0011)
+  mu_1 (simple, x/(1+x))           a0 = 1.100e-10  g_e = 2.4e-10  q2 = 0.448  Q2 = 4.49e-26 s^-2  +14.0 sigma  (flux 1.0000 1.0000 1.0009)
+  mu_1 (simple, x/(1+x))           a0 = 1.200e-10  g_e = 1.9e-10  q2 = 0.336  Q2 = 3.83e-26 s^-2  +11.8 sigma  (flux 1.0000 0.9999 1.0011)
+  mu_1 (simple, x/(1+x))           a0 = 1.200e-10  g_e = 2.4e-10  q2 = 0.415  Q2 = 4.74e-26 s^-2  +14.8 sigma  (flux 1.0000 1.0000 1.0010)
+  regular ticks, x(1-exp(-1/x))    a0 = 1.055e-10  g_e = 1.9e-10  q2 = 0.264  Q2 = 2.48e-26 s^-2  +7.3 sigma  (flux 1.0000 1.0000 1.0008)
+  regular ticks, x(1-exp(-1/x))    a0 = 1.055e-10  g_e = 2.4e-10  q2 = 0.309  Q2 = 2.91e-26 s^-2  +8.7 sigma  (flux 1.0000 1.0000 1.0007)
+  regular ticks, x(1-exp(-1/x))    a0 = 1.200e-10  g_e = 1.9e-10  q2 = 0.240  Q2 = 2.74e-26 s^-2  +8.1 sigma  (flux 1.0000 1.0000 1.0008)
+  regular ticks, x(1-exp(-1/x))    a0 = 1.200e-10  g_e = 2.4e-10  q2 = 0.283  Q2 = 3.23e-26 s^-2  +9.8 sigma  (flux 1.0000 1.0000 1.0007)
+  regular ticks, x(1-exp(-1/x))    a0 = 1.500e-10  g_e = 1.9e-10  q2 = 0.204  Q2 = 3.25e-26 s^-2  +9.8 sigma  (flux 1.0000 0.9999 1.0010)
+  regular ticks, x(1-exp(-1/x))    a0 = 1.500e-10  g_e = 2.4e-10  q2 = 0.242  Q2 = 3.86e-26 s^-2  +11.9 sigma  (flux 1.0000 1.0000 1.0008)
