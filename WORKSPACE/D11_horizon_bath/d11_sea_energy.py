@@ -6,17 +6,23 @@ filled state) and joins over Tj.  When the last join has settled, the sea's ener
 line is read:  E - E0 = sum over upper states of E_k n_k + sum over lower states of |E_k| (1 - n_k).
 Reported per place and per birth, split at |E| = 3 H_eff, beside a thermal sea at T = H_eff / 2 pi on the same line.
 """
-import numpy as np, sys, json, time
+import numpy as np, sys, json, time, os, pickle
 import d11_run as d
 d.PATH = 'Q'
 
-def run(N0, a, H, Tj, seed, dt=0.25, order=14):
+def run(N0, a, H, Tj, seed, dt=0.25, order=14, ckpt=None, budget=None):
+    """ckpt, budget: the state is saved to ckpt and the run stops (returns None) after budget seconds; a later call resumes it."""
+    t_start = time.time()
     rng = np.random.default_rng(seed); n = N0
     eye = np.eye(2*n, dtype=complex).reshape(n, 2, 2*n)
     Hm = d.Hmul(eye, np.ones(n - 1), np.zeros(n - 2)).reshape(2*n, 2*n)
     w, vec = np.linalg.eigh(Hm); V = vec[:, :n].reshape(n, 2, n).copy()
     tb = np.full(n, -1e9); target = int(a*N0); k = 0; births = 0; size_sum = 0.0; t = 0.0
+    if ckpt and os.path.exists(ckpt):
+        V, tb, k, births, size_sum, st = pickle.load(open(ckpt, 'rb')); rng.bit_generator.state = st
     while True:
+        if ckpt and budget and time.time() - t_start > budget:
+            pickle.dump((V, tb, k, births, size_sum, rng.bit_generator.state), open(ckpt, 'wb'), protocol=4); return None
         t = k*dt
         if tb.size < target and H > 0:
             s = (t - tb) >= Tj
@@ -49,6 +55,9 @@ def run(N0, a, H, Tj, seed, dt=0.25, order=14):
 
 if __name__ == '__main__':
     cfg = json.loads(sys.argv[1]); t0 = time.time()
-    r = run(cfg['N0'], cfg.get('a', 4), cfg['H'], cfg['Tj'], cfg['seed'], cfg.get('dt', 0.25), cfg.get('order', 14))
+    ck = 'ckpt_sea_%s.pkl' % cfg['name'] if cfg.get('budget') else None
+    r = run(cfg['N0'], cfg.get('a', 4), cfg['H'], cfg['Tj'], cfg['seed'], cfg.get('dt', 0.25), cfg.get('order', 14), ck, cfg.get('budget'))
+    if r is None: print(cfg['name'], 'paused', flush=True); sys.exit(3)
+    if ck and os.path.exists(ck): os.remove(ck)
     r['seconds'] = time.time() - t0; json.dump(r, open('d11_sea_%s.json' % cfg['name'], 'w'))
     print(cfg['name'], ' '.join('%s %.4g' % (k, v) for k, v in r.items()), flush=True)

@@ -1,0 +1,1 @@
+c20_601 N0 300 a 4 H 0.053 Tj 20 seed 601 n 1200 births 900 H_eff 0.01955 t_end 86.25 norm_err 1.364e-12 excess 0.5307 per_place 0.0004422 per_birth 0.0005896 quanta_per_place 0.001443 per_place_low 1.327e-05 per_place_high 0.000429 thermal_per_place 5.164e-06 seconds 450.3

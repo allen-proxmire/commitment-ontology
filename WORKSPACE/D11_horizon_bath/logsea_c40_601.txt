@@ -1,0 +1,3 @@
+/home/claude/commitment-ontology/WORKSPACE/D11_horizon_bath/d11_sea_energy.py:47: RuntimeWarning: overflow encountered in exp
+  thermal_per_place=float((abs(w)/(np.exp(abs(w)/T) + 1)).sum()/n))
+c40_601 N0 300 a 4 H 0.0265 Tj 40 seed 601 n 1200 births 900 H_eff 0.009773 t_end 172.5 norm_err 1.319e-11 excess 0.005872 per_place 4.893e-06 per_birth 6.524e-06 quanta_per_place 0.000105 per_place_low 5.031e-07 per_place_high 4.39e-06 thermal_per_place 1.359e-06 seconds 418
