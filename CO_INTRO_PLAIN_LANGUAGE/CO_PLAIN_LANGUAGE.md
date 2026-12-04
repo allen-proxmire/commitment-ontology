@@ -8,6 +8,8 @@ CO starts from two things. Picture a network of places, like the points of a gri
 
 Two things move on the network, and they are different. A **pattern** is possibility organised in a shape that moves and has not committed: it takes in nothing for itself, renews nothing and has no clock. A **particle** has committed and keeps recommitting: each commitment happens at a place, the particle moves between its commitments, and each recommitment takes in a little possibility and leaves a little record. Travelling is part of committing, so a moving particle's clock runs slow. Light is a pattern; an electron is a particle; a quark is a pattern whose whole (a proton, a neutron, a meson) commits, and that whole is the particle.
 
+On this view the known theories are not wrong. They are summaries. The step that moves patterns and particles between commitments runs as well backwards as forwards, and that is the smooth, reversible side of physics. Commitments are the one-way side. Relativity and quantum mechanics describe the first and squeeze the second into a smooth time. A count turned into a smooth time keeps how many and forgets which came first and what each left behind. That is why nothing in those theories' time says which way it runs, and why relativity's world can be drawn as a finished block. Newton's absolute time gave way to Einstein's; Einstein's, CO says, is a summary of the count.
+
 Relativity has no single "now" for the whole universe, and quantum mechanics has no event, only chances. CO takes events as basic and adds no universal now: an event's now is everything that could have reached it.
 
 ## The rules, in brief

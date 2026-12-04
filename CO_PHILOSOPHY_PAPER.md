@@ -8,7 +8,7 @@ December 2026
 
 Most physical theories begin with things that need other things: particles need a space to sit in, fields need a manifold, quantum states need a Hilbert space, and none of these is given a reason. The usual alternative, relations before things, still needs the relata. This paper proposes a third way. Possibility is taken as a *pre-thing*: real and conserved, but not a thing. A commitment is an irreversible event in which possibility is engaged and something becomes actual. 
 
-Nothing cannot become something, but a pre-thing can, and commitment is how. Time is the count of commitments; a particle is a chain of commitments that keeps renewing; a pattern is a pre-thing with a shape, moving but not yet committed. The Commitment Ontology (CO), is not offered as metaphysics alone. It is worked out as a physical framework whose rules, with stated inputs, recover Newtonian gravity and the weak-field clock, Einstein's equations (linearised as forced, in full by identification), the Dirac electron and atomic structure by identification with lattice constructions, and a location for the quantum update at events. Where it fails or stays silent is recorded. 
+Nothing cannot become something, but a pre-thing can, and commitment is how. Time is the count of commitments; a particle is a chain of commitments that keeps renewing; a pattern is a pre-thing with a shape, moving but not yet committed. The Commitment Ontology (CO), is not offered as metaphysics alone. It is worked out as a physical framework whose rules, with stated inputs, recover Newtonian gravity and the weak-field clock, Einstein's equations (linearised as forced, in full by identification), the Dirac electron and atomic structure by identification with lattice constructions, and a location for the quantum update at events. Where it fails or stays silent is recorded. On this view general relativity and quantum mechanics are not wrong but are summaries: they describe the reversible step between commitments and compress commitments into a smooth time parameter. 
 
 This paper sets out the ontology, compares it with Aristotle's potentiality, the One and the Indefinite Dyad, Leibniz's monads, Whitehead's actual occasions, powers and propensities, Heisenberg's potentia and Kastner's res potentia, causal-set becoming and the growing block, relational and structural views, and flash ontologies, takes up the main objections, and names what it must still answer.
 
@@ -112,6 +112,22 @@ An event ontology with real becoming must face relativity, which has no global p
 
 There is a cost CO does not hide. The lattice on which its rules are computed picks a rest frame. Whether the underlying web has one is open. If it does, it would show in tests at the highest energies, and the data already bound how fine the web can be. This is an empirical exposure of the ontology, not only a technical detail: if the web has a rest frame, becoming in CO may be global after all, in a neo-Lorentzian way, with Stein's point-relative becoming as what can be seen rather than what there is.
 
+### 5.1 The known theories as summaries
+
+CO begins from two observations: things happen, and time goes forward. On the block reading, general relativity has no becoming, and its equations mark no direction of time: all events are equally real. CO does not say the theory's numbers are wrong. It says the block is a summary.
+
+The claim is this. What is smooth and reversible in physics is the step by which patterns and particles move between commitments; what is one-way is commitment. General relativity and quantum mechanics describe the first and compress the second into a smooth time parameter. The count, the order and the record are what that parameter leaves out. The step runs as well backwards as forwards. Each commitment is an event: counted, later than those in its past, and leaving record. A count read as a smooth time keeps how many and forgets which came first and what each left. Nothing in that time marks which way the count ran, and a world drawn in it can be drawn finished. The block's symmetry is what is left over, not what is there.
+
+Unitary quantum mechanics is a summary of the same kind. It treats the wave as something that evolves in time. In CO a pattern has no count or clock of its own. The t in the equation is not the pattern's; it must be read from some chain's count, the observer's among them. In the present rules it is the lattice's common tick.
+
+The record is not averaged away: it only grows (posited, Section 2). What is summarised is only its count. The smooth laws belong to the step, and commitments enter them only as a time.
+
+The pattern is an old one. Newton's physics survives inside Einstein's as its slow, weak limit; what did not survive was the *Principia*'s absolute time, flowing of itself. On CO's reading the same holds one step on: Einstein's numbers stand, and the block does not. Each step keeps the numbers of the one before and replaces its picture of time: absolute time, then the block, then the count.
+
+The closest precedent is heat. In the 1890s Mach and Ostwald could hold that thermodynamics accounted for the measured heat phenomena and that atoms were a dispensable picture. Atomism never said thermodynamics was wrong; it said thermodynamics was the average. What made atoms physics was finding where the average is too coarse: grains small enough to be jostled, whose motion Einstein (1905) computed and Perrin (1909) measured. So a finer account does not owe a claim that the coarser one is wrong. It owes a place where the summary fails. CO names its own: two masses that gravity alone would have to entangle, where the averaged theory has no answer and CO says they do not; a stopping number for measurement that is the same in every system; and, if the web has a rest frame, a ceiling on a photon's energy (Section 3).
+
+What is shown and what is not. From possibility's passing, with the count as time, CO's rules give Newton's law, the slowing of clocks and the linearised Einstein equations (Section 3). But every computation so far uses a tick common to every place, which is the very time this reading calls a summary; nothing has been run without one. And two rules cut across the split: possibility's own levelling flow between places, which runs one way, and a pattern's draw, which leaves record with no commitment. The reading is a reading.
+
 ## 5a. Objections
 
 **The regress returns.** Possibility "sits at places", and a place is where possibility sits and commitments happen; does the web of places become a backdrop of the kind Section 1 criticises? Largely not, because the web of places is made. Before the first commitments there was no place and no time, only possibility. The first commitments set the places and space emerges. Every later place is born, and expansion is those births. A relation is possibility passing between places and lasts only while fed (candidate). The web has no distances or clocks of its own: distances are set by possibility's distribution and times by commitments. What CO still posits is small but real: that possibility in no place cannot stay uncommitted, which is the trigger for the first commitments, and three dimensions (three is the only count in which every rule holds, a consistency check, not a reason). Two things are open: how the first commitments divide the first total among the places they make, and which first places possibility first passes between; nor is a clean three-dimensional web shown to come out of the flow.
@@ -119,6 +135,8 @@ There is a cost CO does not hide. The lattice on which its rules are computed pi
 **Births add possibility.** CO's expansion is the birth of new places, each with a share of possibility. Between births, possibility and record together are conserved; at a birth, possibility is added. So CO is *ex potentia* for events but not for places: the stock of the pre-thing grows as space grows. Whether a birth's share comes from somewhere is not stated by the rules. This is the place where CO is closest to causal-set theory's birth from nothing, and an honest critic will press it.
 
 **A global now.** "Time is a count" might seem to need a count of all commitments everywhere. It does not: counts belong to chains, and becoming is point-relative (Section 5). But the lattice's common tick is a global time in CO's computations, and if the web has a rest frame, CO's becoming may be global in fact (Section 5).
+
+**Averaging makes the arrow; it does not erase it.** The standard account runs the other way from Section 5.1: the small-scale laws are reversible, and the direction of time appears only in the average, as entropy's increase. CO claims one-way events beneath and a reversible step between them. Two replies. First, the standard account does not get its arrow from averaging alone. Loschmidt (1876) pointed out that every entropy-raising motion has a reversed twin that lowers it; put in modern terms, reversible laws make entropy rise toward the past as readily as toward the future. The arrow comes only with a special starting state, which Penrose (1989) estimated at one part in 10^(10^123) of what was available, and which is now added as a hypothesis about the past (Albert 2000). CO puts the direction in the events and not in an improbable beginning. Second, CO then owes the converse, why the laws look reversible, and Section 5.1 is its answer: they are the step's, and commitments enter them only as a time. Two costs remain. CO has a special start of its own, every first commitment at once and alike everywhere, which is posited; that sameness is the very smoothness Penrose's number measures, so CO does not escape the special start, though it does not use it to get the arrow. And that entropy's increase follows from record's growth is not shown.
 
 **Is the *ex nihilo* reply circular?** It would be if "pre-thing" were defined only as what can become something. It is not: possibility is defined by its amount, its conservation in passing and its rule of flow, and commitment by irreversibility and record. That something comes from a pre-thing is then a claim about events, not a definition.
 
@@ -135,6 +153,7 @@ The proposal is simple to state. Possibility is a pre-thing: real, conserved and
 
 ## References
 
+- Albert, D. Z. (2000). *Time and Chance*. Harvard University Press.
 - Allori, V., Goldstein, S., Tumulka, R., Zanghì, N. (2008). On the common structure of Bohmian mechanics and the Ghirardi–Rimini–Weber theory. *British Journal for the Philosophy of Science* 59, 353–389.
 - Aristotle. *Metaphysics*, books A and Θ.
 - Aziz, J., Howl, R. (2025). Classical theories of gravity produce entanglement. *Nature*.
@@ -145,6 +164,7 @@ The proposal is simple to state. Possibility is a pre-thing: real, conserved and
 - Correia, F., Rosenkranz, S. (2018). *Nothing to Come: A Defence of the Growing Block Theory of Time*. Springer.
 - Dorato, M., Esfeld, M. (2010). GRW as an ontology of dispositions. *Studies in History and Philosophy of Modern Physics* 41, 41–49.
 - Dowker, F. (2014). The birth of spacetime atoms as the passage of time. *Annals of the New York Academy of Sciences* 1326, 18–25; arXiv:1405.3492.
+- Einstein, A. (1905). Über die von der molekularkinetischen Theorie der Wärme geforderte Bewegung von in ruhenden Flüssigkeiten suspendierten Teilchen. *Annalen der Physik* 17, 549–560.
 - Epperson, M. (2004). *Quantum Mechanics and the Philosophy of Alfred North Whitehead*. Fordham University Press.
 - Goyal, P., Knuth, K. H., Skilling, J. (2010). Origin of complex quantum amplitudes and Feynman's rules. *Physical Review A* 81, 022109.
 - Heisenberg, W. (1958). *Physics and Philosophy*. Harper.
@@ -153,11 +173,14 @@ The proposal is simple to state. Possibility is a pre-thing: real, conserved and
 - Kastner, R. E., Kauffman, S., Epperson, M. (2018). Taking Heisenberg's potentia seriously. *International Journal of Quantum Foundations* 4, 158–172.
 - Ladyman, J., Ross, D. (2007). *Every Thing Must Go*. Oxford University Press.
 - Leibniz, G. W. (1714). *Monadology*.
+- Loschmidt, J. (1876). Über den Zustand des Wärmegleichgewichtes eines Systems von Körpern mit Rücksicht auf die Schwerkraft. *Sitzungsberichte der Akademie der Wissenschaften, Wien* 73, 128–142.
 - Markosian, N. (2004). Simples, stuff, and simple people. *The Monist* 87, 405–428.
 - Maudlin, T. (2007). *The Metaphysics Within Physics*. Oxford University Press.
 - Molnar, G. (2003). *Powers: A Study in Metaphysics*. Oxford University Press.
 - Mumford, S. (2004). *Laws in Nature*. Routledge.
 - Pedalino, S., et al. (2026). Probing quantum mechanics with nanoparticle matter-wave interferometry. *Nature* 649, 866–870.
+- Penrose, R. (1989). *The Emperor's New Mind*. Oxford University Press.
+- Perrin, J. (1909). Mouvement brownien et réalité moléculaire. *Annales de Chimie et de Physique* 18, 5–114.
 - Popper, K. R. (1959). The propensity interpretation of probability. *British Journal for the Philosophy of Science* 10, 25–42.
 - Popper, K. R. (1990). *A World of Propensities*. Thoemmes.
 - Rescher, N. (1996). *Process Metaphysics*. State University of New York Press.

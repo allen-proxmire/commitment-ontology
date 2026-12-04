@@ -6,6 +6,10 @@ CO is an ontology with two primitives, possibility and commitment.
 Two things are built from them. A *pattern* is possibility organised in a shape that moves and has not committed; it engages nothing and renews nothing. A *particle* is a chain of commitments, each at a place, moving between them and renewing while fed.
 Time is the count of commitments, matter is what keeps re-committing, and gravity is the pull toward where commitments run slow. From these it reaches gravity and, largely by identification with known constructions, quantum mechanics up to 1930 for a fixed number of particles (pair creation by identification, candidate).
 
+**Where it starts.** Two plain observations: things happen, and time goes forward. CO asks for the least that must exist for both to hold.
+
+**What it says of the known theories.** They are not wrong; they are summaries. What is smooth and reversible in physics is the step by which patterns and particles move between commitments; what is one-way is commitment. General relativity and quantum mechanics describe the first and compress the second into a smooth time parameter. The count, the order and the record are what that parameter leaves out (reading: no run yet without a common tick). What a finer account owes is a place where the summary is too coarse (How it could fail, below).
+
 The network is computed on as a cubic lattice. The lattice is a stand-in for the web of relations, the simplest web to compute on; what needs the lattice itself is listed in [`ONE_PAGE.md`](ONE_PAGE.md).
 
 GR has no global now; QM has no event. CO takes both as primitives, which places it among event theories (Haag's programme, Blanchard–Jadczyk) rather than collapse models.
