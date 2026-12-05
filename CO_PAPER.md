@@ -82,7 +82,7 @@ Possibility is conserved in passing: no hop makes or loses it. Its rules:
   J_ij = κ_h ln(P_free,i / P_free,j),
   with κ_h the hop's conductance. Grade: posited (ratio); candidate (q = ħ).
 - **Capacity (P2).** A place holds at most P_max of free possibility. Above it, the place commits on its own. Grade: posited.
-- **Hold and release (P3).** P_free,i = P_i(1 − h_i). Here h_i is the share of the place's possibility that is not free: engaged by a commitment, or held as Section 4 describes. What a commitment engaged returns to the free stock on completion, less what is kept as record. Grade: posited.
+- **Hold and release (P3).** P_free,i = P_i(1 − h_i). Here h_i is the share a commitment at i finds not free: engaged by a commitment, or held as Section 4 describes. It is fixed by the field and the commitment's motion together, not by the place alone (free for a commitment), and shows as its rate against a clock at rest far away. What a commitment engaged returns to the free stock on completion, less what is kept as record. Grade: posited; free for a commitment, chosen, candidate.
 - **Inertia (P5).** Possibility in transit keeps its mean direction until its own commitment redirects it. Grade: posited.
 - **Draws (P6).** A body draws record from its surroundings: a closed whole draws δ × (turning + 2 × travel), and light draws δ × 2E. Every draw becomes record and sets the held share and stretch of the places around it, against a stiffness of one quantum per relation. Light, a pattern, draws with no engagement and no renewal; that it draws is needed (the route to Einstein's equations needs every energy to source, and the cosmic background's early integrated Sachs–Wolfe effect needs free light to pull). Grade: draws candidate; light's draw needed; setting the held share and stretch, chosen, candidate.
 - **Meeting (P8).** Two routes meeting at a place combine as
@@ -148,7 +148,7 @@ So ℓ = ℓ_P √(4π/δ). Nothing is fitted: G is measured, and the relation f
 
 This is a static form. Read in time, the inflow is diffusion, far too slow to set up or carry a field. The field's dynamics is the relations' cost of Section 4.2, carried by the places, relations and squares. Ratio hopping fixes the static profile and G's form.
 
-**The clock as the lapse.** Take P = P∞ at the place, an identification. Then a clock's rate is 1 − h = P_free/P∞ = e^{−U}, and the lapse 𝒩 is
+**The clock as the lapse.** Take P = P∞ at the place, an identification. Then a clock at rest in the field runs at 1 − h = P_free/P∞ = e^{−U}, and the lapse 𝒩 is
 
   𝒩 = e^{−U} = 1 − U + U²/2 − …,  g₀₀ = −𝒩² = −(1 − 2U + 2U² − …).
 
