@@ -57,7 +57,7 @@ References: Lange et al., Phys. Rev. Lett. 126, 011102 (2021); Nielsen and Ninom
 
 ## The two walls (2 Dec 2026, desk; no ruling)
 
-Work in [`WORKSPACE/`](../WORKSPACE/README.md), runs D2–D7.
+Work in [`WORKSPACE/`](../WORKSPACE/README.md), runs D2–D9.
 
 - *The walls are mirror images* (run D6). Reflection of space taken with the ring swaps the two walls and flips handedness; the conjugation C maps a particle on one wall to an antiparticle on the other; the two together keep each wall. So anything acting on one wall only breaks P and C each fully, with CP permitted, not guaranteed: the weak interaction's pattern is what "one wall" means on the ring. What tells the walls apart must break every wall-swapping symmetry at once (Π, C, Π with time reversal, Π with γ₅). Nothing at the free level does; the direction field's resting value does not (the same on both walls). Grade: shape; reading ([`walls_apart.md`](../WORKSPACE/walls_apart.md)).
 - *Gapping the mirrors* (run D5). Symmetric mass generation gaps a chiral set by interactions only if every kept symmetry is anomaly-free. One generation passes with B − L kept only with a right-handed neutrino (16 Weyl fermions), which fits CO's working assumptions (C7's B − L; neutrinos taken two-handed). Permitted, not predicted. It needs a strong interaction among patterns on one wall only, which CO does not have. Grade: shape ([`weak_mirrors.md`](../WORKSPACE/weak_mirrors.md); the route was first named in how_patterns_combine.md, 12 Nov).

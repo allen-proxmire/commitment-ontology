@@ -85,4 +85,4 @@ Like kinds bond, with no reason given. Exclusion. Two ways of turning. That a jo
 
 Posited: a picture, not a derivation. Rules 1 and 2 were chosen to match the proton and the deuteron; exclusion and the weak join were added to reach three and four. With those four choices it gives the nucleon's spin, the one bound pair and its spin, the spins of the threes, helium-4's spin and, if the row bends shut, its closure, and nothing beyond four, which matches the gaps at five and eight (the flank trial gives up the gap at eight) and misses the rest. It matches known answers and says nothing new. A nucleus of four or fewer whose binding or spin the rules get wrong would count against it.
 
-In CO's terms a bound whole is a now that keeps being shared (reading; [`how_patterns_combine.md`](how_patterns_combine.md)). The picture is one way to draw that.
+In CO's terms a bound whole is a now that keeps being shared (reading; [`the_web.md`](the_web.md)). The picture is one way to draw that.

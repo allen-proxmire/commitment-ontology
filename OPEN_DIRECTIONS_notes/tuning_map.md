@@ -1,6 +1,6 @@
 # The tuning, mapped (14 Nov 2026; reading)
 
-**What is tuned.** On a lattice that picks a frame, loops shift each species' limiting speed at dimension four by about its coupling over π (α/π ≈ 2 × 10⁻³ for charged leptons in QED; Collins et al. 2004, by analogy). CO holds the species' speeds equal by counter-terms set by hand (chosen: the frame kept, since it carries the photon and neutrino tests). One counter-term per species' speed relative to light; the precision each needs is set by that species' best bound:
+**What is tuned.** On a lattice that picks a frame, loops shift each species' limiting speed at dimension four by about its coupling over π (α/π ≈ 2 × 10⁻³ for charged leptons in QED; Collins et al. 2004, by analogy). CO holds the species' speeds equal by counter-terms set by hand (chosen: the frame kept, since it carries the photon and neutrino tests). One counter-term per species and handedness for its speed relative to light; the precision each needs is set by that species' best bound:
 
 | speed held equal to light's | loop shift (order) | bound | precision of the counter-term |
 |---|---|---|---|
@@ -19,7 +19,7 @@
 
 **Also tuned, and missing from the first count.** Wilson-type walks break chiral symmetry, so each fermion mass gets an additive shift of order (α/π)ħ/(ℓc) needing its own counter-term (as the critical hopping parameter in lattice QCD): a second tuning per fermion.
 
-**Reading.** The tuning is one number per species' speed (plus one per fermion mass), at precisions from 10¹² (gravity) to 10¹⁷–10²⁰ (electrons, protons). No CO mechanism found fixes them. The closed loop's self-consistency cannot fix them under P7f.
+**Reading.** The tuning is one number per species and handedness for its speed (plus one per fermion mass), at precisions from 10¹² (gravity) to 10¹⁷–10²⁰ (electrons, protons). No CO mechanism found fixes them. The closed loop's self-consistency cannot fix them under P7f.
 
 **Tuning 2, candidate removal (14 Nov 2026).** A domain-wall walk (MATTER_runs/B2_domain_wall; MATTER_record): the mass's additive shift falls as e^(−αL) in the inner length, α ≈ 0.39 per place, under static single-particle disturbances uniform and periodic along x. Leftover mass below mₑ (at ℓ = ℓ_P) for L ≳ 130. Not removed, and enlarged: the speed counter-terms are needed per handedness (the walls' speeds are held equal only by a CP-type antiunitary reflection that potential-type corrections break). Open: interactions and gauge fields (lattice QCD: the leftover mass falls more slowly in rough backgrounds), the 3+1D form with interactions (free fermions one-handed at each wall, run B4), chiral gauge couplings on domain walls.
 

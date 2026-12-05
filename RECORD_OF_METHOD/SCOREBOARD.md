@@ -1,8 +1,8 @@
 # Scoreboard
 
-*Tallied 13 Nov 2026, before the flow step. The tally on the flow step, sorted by where each result comes from, is in [`ONE_PAGE.md`](../ONE_PAGE.md).
+*Tallied 13 Nov 2026, before the flow step. The tally on the flow step, sorted by where each result comes from, is in [`ONE_PAGE.md`](../ONE_PAGE.md).*
 
-What CO has, sorted by where it comes from. Updated after each climb; the records hold the detail. As of 2026-11-13.
+What CO has, sorted by where it comes from. A tally as of 2026-11-13, not kept up since; the records hold the detail.
 
 ## Ladder table (by domain)
 
@@ -23,7 +23,7 @@ One line per domain; the measure is in [`MEASURE.md`](MEASURE.md). As of 2026-11
 | statistics | compatible, not forced | — | — | the exchange sign |
 | nucleus | wall, stated | — | the count three | a third primitive (not earned) |
 
-Running counts, kept with each update: independent posits; data met; walls turned into ways; walls still standing.
+Running counts, as of the tally: independent posits; data met; walls turned into ways; walls still standing.
 
 ## By origin
 

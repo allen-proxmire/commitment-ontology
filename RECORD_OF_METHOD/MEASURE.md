@@ -17,7 +17,7 @@ An accommodating addition is not a failure; it is a debt. It turns progressive w
 
 ## 2. The ladder table
 
-Kept in [`SCOREBOARD.md`](SCOREBOARD.md), one line per domain, updated when a rung is climbed or lost.
+Kept in [`SCOREBOARD.md`](SCOREBOARD.md), one line per domain, tallied to 13 Nov 2026; the current tally is in [`ONE_PAGE.md`](../ONE_PAGE.md).
 
 ## 3. What this measure is not
 

@@ -58,5 +58,5 @@ String theory makes gravity a quantum interaction. Two masses each put in two pl
 ## Open
 
 - A place as where position matrices nearly commute, on CO's own step: whether it can keep the near-term tests (the photon and neutrino tests rest on the frame).
-- Boosts acting on pairs with backreaction (the frame note's remaining loophole), read in matrix language.
+- Boosts acting on pairs with backreaction (the frame note's pair-boost loophole, closed on the evidence by analogy; CO's own one-loop run not done), read in matrix language.
 - A matrix-model hole on CO's step: whether the severed-ties count and the matrix-entry count are the same count.

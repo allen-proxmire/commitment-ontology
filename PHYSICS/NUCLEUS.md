@@ -30,7 +30,7 @@ What C9 takes: the count, three (chosen; the measured count); unit determinant (
 
 *The split reading* (recorded alternative): a quark as one of three alike parts of a split whole, three because a fermion whole of fermion parts needs an odd number and three is the least; it gives the count and unit determinant a reason, at the price of quarks being parts rather than patterns. The contrast idea (`OPEN_DIRECTIONS_notes/contrast.md`) belongs to it.
 
-## Quarks and gluons (shape; the spectrum by identification)
+## Quarks and gluons (chosen, candidate; the spectrum by identification)
 
 *What commits.* Quarks are the coloured patterns, each in one of three colour states (C9); gluons are patterns of the colour field on the relations, as light is of the which-way field. A proton is three quarks bound by that field into a colour-neutral whole. It commits as a whole: one commitment, shared by the three, at the proton's own rate; a quark has none of its own (chosen, candidate). The line is colour cancelled (chosen, candidate): a part whose colour is not cancelled has no commitment of its own. Colour is cancelled by binding (confinement, imported). Above the crossover the soup is patterns: nothing coloured commits.
 

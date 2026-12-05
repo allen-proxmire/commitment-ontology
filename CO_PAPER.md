@@ -33,11 +33,12 @@ From these CO recovers:
 
 It does not derive the masses, the fine-structure constant, the weak interaction or three generations. It makes no tested prediction that differs from established physics.
 
-It names three ways it could fail:
+It names four ways it could fail:
 
 - gravity that entangles two masses;
 - a measurement threshold that is not universal;
-- if its network has a rest frame, photons above a fixed energy splitting into electron pairs.
+- if its network has a rest frame, photons above a fixed energy splitting into electron pairs;
+- on the same condition, an extra flavour change for high-energy neutrinos, growing with energy.
 
 Each result is graded by where it comes from, and every withdrawn step is kept on record.
 
@@ -319,7 +320,7 @@ The lattice adds two things to a web of relations: regular axes, and a rest fram
 
 **Tunings.** CO stands at tree level. This is its weakest point.
 
-- **Equal top speeds.** A lattice picks a rest frame, and its loops would give each species its own top speed. Counter-terms set by hand keep the speeds equal to the 10⁻²⁰ the data require. Collins et al. (2004) show the problem for Yukawa theory. The one exit known on a lattice is a network whose coordinates do not commute, which would remove the photon test.
+- **Equal top speeds.** A lattice picks a rest frame, and its loops would give each species its own top speed. Counter-terms set by hand keep the speeds equal to the 10⁻²⁰ the data require. Collins et al. (2004) show the problem for Yukawa theory. The one exit known on a lattice is a network whose coordinates do not commute, which would remove the photon test (and, in Snyder's form, the neutrino test).
 - **Fermion masses.** Each fermion mass needs a counter-term, unless matter is the mode bound to a wall in a short inner direction (candidate).
 - **Straight link forms.** Every field between places (light, gluons, gravity) is given a straight lattice form, so none slows at short wavelength (posited).
 
@@ -355,6 +356,17 @@ split into electron pairs. Photon decay from broken Lorentz symmetry is known (C
 - A confirmed photon above about 2.1 × 10¹⁷ eV would exclude CO's form of light on the lattice at every allowed hop.
 - If a hole's entropy is the severed ties in full, the ceiling sits near 70–160 PeV.
 
+**Neutrinos that change kind (candidate).** Also a test of the lattice's rest frame. The Wilson term gives each neutrino mass state a speed excess (the excess kept, chosen), so neutrinos crossing the Earth gain a flavour change that grows with energy,
+
+  |c_μτ| = r(m₃ − m₂) sin 2θ₂₃/(4E_ℓ),  E_ℓ = ħc/ℓ,
+
+a real, isotropic dimension-four coefficient in the language of Lorentz-violation searches.
+
+- The mark is extra ν_μ disappearance for up-going neutrinos, rising as E·L, the same in every direction and for antineutrinos.
+- IceCube's atmospheric neutrinos show none, |Re c̊⁽⁴⁾_μτ| < 2.7 × 10⁻²⁸ (IceCube Collaboration 2018), which bounds ℓ ≲ 1.0 × 10⁻³² m and δ ≳ 3 × 10⁻⁵ (candidate; normal ordering, lightest mass near zero).
+- The term has a floor, about 1.5 × 10⁻³⁰ (1.0 × 10⁻³⁰ if the lightest mass is 0.03 eV; lower if the masses are nearly equal), since ℓ cannot be below 5.7 × 10⁻³⁵ m; a null result at that level would exclude the term. That is not within reach of atmospheric neutrinos.
+- It assumes neutrinos are particles on the step with ordinary (Dirac) masses; CO has no weak interaction.
+
 Notes for each experiment are in [`TESTS_FOR_EXPERIMENTERS/`](TESTS_FOR_EXPERIMENTERS/).
 
 ## 10. What it does not do
@@ -382,7 +394,7 @@ CO is two primitives and their qualities: possibility that moves and is conserve
 - the Dirac electron, light and atoms by identification with lattice constructions;
 - measurement placed at engagements.
 
-It is incomplete, and the places are named. It can be broken by two experiments on its core and one on its lattice. Every step, including the withdrawn ones, is on record in the repository.
+It is incomplete, and the places are named. It can be broken by two experiments on its core and two on its lattice (one of them, the neutrino floor, beyond present reach). Every step, including the withdrawn ones, is on record in the repository.
 
 ## References
 
@@ -401,6 +413,7 @@ It is incomplete, and the places are named. It can be broken by two experiments 
 - Frauchiger, Renner, Nat. Commun. 9, 3711 (2018).
 - Goyal, Knuth, Skilling, Phys. Rev. A 81, 022109 (2010).
 - Haag, Commun. Math. Phys. 132, 245 (1990).
+- IceCube Collaboration, Nature Physics 14, 961 (2018).
 - Jacobson, arXiv:gr-qc/9404039 (1994).
 - Jacobson, Liberati, Mattingly, Phys. Rev. D 67, 124011 (2003).
 - Kastner, *The Transactional Interpretation of Quantum Mechanics: A Relativistic Treatment* (Cambridge University Press, 2022).
