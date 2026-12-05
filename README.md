@@ -50,7 +50,7 @@ Notes for the experiments that could check these: [`TESTS_FOR_EXPERIMENTERS/`](T
 
 **The documents.** [`CO_PLAIN_LANGUAGE.md`](CO_INTRO_PLAIN_LANGUAGE/CO_PLAIN_LANGUAGE.md): the theory in plain language. [`ONE_PAGE.md`](ONE_PAGE.md): everything that goes in and comes out, with grades, constants and bounds. [`TECHNICAL_APPENDIX.md`](TECHNICAL_APPENDIX.md): the rules as equations. [`OPEN_DIRECTIONS.md`](OPEN_DIRECTIONS_notes/OPEN_DIRECTIONS.md): what is open. [`RECORD_OF_METHOD/`](RECORD_OF_METHOD/): every route tried, with the runs.
 
-It asks to be judged as an ontology without a measurement dynamics is judged, the standard applied to Haag's programme and to the interpretations: internal consistency, economy of assumptions, recovery of what is known, and, if a difference that can be tested.
+It asks to be judged as an ontology without a measurement dynamics is judged, the standard applied to Haag's programme and to the interpretations: internal consistency, economy of assumptions, recovery of what is known, and, where possible, a difference that can be tested.
 
 The intent is that it resonates as a logical story of how the universe operates, and for others to advance the ideas if possible.
 

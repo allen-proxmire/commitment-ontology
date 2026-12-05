@@ -61,7 +61,7 @@ It asks to be judged as interpretations and ontologies are judged: internal cons
 | chosen | a reading the rules leave open, picked |
 | candidate | proposed, open to reversal |
 | needed | forced by data or by an exclusion |
-| excluded | ruled out |
+| excluded | shown not to hold |
 | shape | a form without a rule |
 | silence | the rules do not speak |
 | reading | an interpretation of a result |
@@ -112,7 +112,7 @@ Since record only grows, time has one direction (immediate from C3).
 | constant | what it is | what it sets | value |
 |---|---|---|---|
 | δ | the share of each renewal kept as record | gravity's strength, G = δc³ℓ²/(4πħ), so with G measured it fixes ℓ | δ ≤ 1; δ ≳ 6 × 10⁻⁸ if the web has a rest frame (Section 9) |
-| P_max | a place's capacity | the beginning (every first place over capacity) and how it ends | not given |
+| P_max | a place's capacity | the beginning (every first place over capacity) and how it ends; where places are made inside a hole (candidate) | not given |
 | λ_b | the chance per place per tick that a new place is born, with a birth share P_b | the cosmological constant: λ_b = τc√(3Λ) | 5.5 × 10⁻¹⁸ s⁻¹ per place, from data, that is about 1.8 × 10⁻²⁶ (ℓ/1 m) per tick; P_b open |
 | N | the stopping number: a contact's chain completes a measurement at N quanta | where measurement ends | set by experiment; N ≳ 50 |
 
@@ -286,7 +286,7 @@ Whether the severed ties alone count (n_k s ≈ 11.8, δ ≈ 0.27) or the outsid
 
   r_c = 12^{1/6}(r_s ℓ²)^{1/3},  Δt = (2/3) r_c^{3/2}/(c√r_s) ≈ 1.2 ℓ/c.
 
-What that last tick does is a silence.
+What that last tick does is a silence. The matter of a core that collapses together is not carried that far (chosen, candidate): over capacity makes places wherever it arises, the core's places pass capacity near 3.5 r_N, with r_N ≈ 0.2 to 0.3 N^(1/3) ℓ where the waves of its count N reach the hop, and forced commitments make places, the count going to them; to the outside it is lost with the hole (posited). This is conditional on a shortest wave, on the count being kept at ħc/ℓ a particle, and on capacity counting the matter's own energy; what is left when a hole radiates down is open ([`black_holes.md`](OPEN_DIRECTIONS_notes/black_holes.md)).
 
 ## 8. What needs the lattice
 

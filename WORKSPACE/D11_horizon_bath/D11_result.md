@@ -63,7 +63,7 @@ Against the first run (path B: the fit at its ceiling, ≥ 6.3; misfit 0.12 to 0
 | T/(H_eff/2π) | 1.04 ± 0.08 (jackknife) | within 10%, error at most 10% |
 | rms misfit to the fitted Fermi form | 0.010 | below 0.02 |
 | excess over the bath, 1.5 ≤ ε/H ≤ 2 | 0.009 ± 0.011 | within three errors of zero |
-| excess, 0.5 ≤ ε/H ≤ 1 (reported, not ruled on) | 0.012 ± 0.012 | |
+| excess, 0.5 ≤ ε/H ≤ 1 (reported, not decided on) | 0.012 ± 0.012 | |
 | total weight, \|ε\| ≤ 2H | 1.91 to 2.07 | flat (no mass) |
 
 | ε/H | 0.25 | 0.5 | 0.75 | 1.0 | 1.5 | 2.0 |

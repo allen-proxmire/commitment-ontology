@@ -15,7 +15,7 @@ Everything else in CO is built from those two.
 
 ## Space is who is linked to whom
 
-There is no empty stage that things sit "in". Space is just which places pass possibility to which, the way "near" in a circle of friends means "in touch". So there is no clock for the whole universe. Each place keeps its own count, and two counts can only be compared with each other:
+There is no empty stage that things sit "in". Space is just which places pass possibility to which, the way "near" in a circle of friends means "in touch". So there is no clock for the whole universe. Each clock keeps its own count, and two counts can only be compared with each other:
 
 $$\frac{\text{time at } A}{\text{time at } B}=\frac{\text{count at } A}{\text{count at } B}.$$
 
@@ -83,7 +83,7 @@ No weak force (the one behind radioactivity). No reason for the three families o
 - The tunings, which come with the grid's rest frame.
 - Strong gravity and spinning bodies in three dimensions.
 - The weak force.
-- **New places and empty space.** Empty space is not nothing: the field matter is made of sits in its calmest state everywhere. When the universe adds a place, the place has to be fitted in without a ripple, to about one part in 10¹²³. A sudden birth does not manage it, so a new place's links grow in gradually (chosen, a candidate; tested on a line only, and how long a join lasts is open). Plain account: [`births_and_the_sea.md`](../OPEN_DIRECTIONS_notes/births_and_the_sea.md).
+- **New places and empty space.** Empty space is not nothing: the field matter is made of sits in its calmest state everywhere. When the universe adds a place, the place has to be fitted in without a ripple, to about one part in 10¹²³. A sudden birth does not manage it, so a new place's links grow in gradually (chosen, a candidate; tested on a line only; a join lasts a fixed share of the expansion's own time, the size of that share open). Plain account: [`births_and_the_sea.md`](../OPEN_DIRECTIONS_notes/births_and_the_sea.md).
 - **Where a black hole keeps its entropy.** A candidate: not in the places of its edge, but in the links of empty space that the edge cuts. Plain account: [`black_holes_in_plain_words.md`](../OPEN_DIRECTIONS_notes/black_holes_in_plain_words.md).
 
 Independent, speculative, not peer-reviewed.

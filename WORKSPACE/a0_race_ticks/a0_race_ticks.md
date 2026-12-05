@@ -22,7 +22,7 @@ Under item 3 a renewal of a relation that holds nothing changes nothing; this is
 | at random, rate g/c | 1/(1 + y) = x/(1 + x): the simple law | g → g_N + a₀ |
 | regular, every c/g | (1 − e^(−y))/y = x(1 − e^(−1/x)) | g → g_N + a₀/2 |
 
-and in general σ = (1 − L(r))/(r t̄), L the Laplace transform of the interval between ticks and t̄ its mean (simulation: 0.9752, 0.6319, 0.1984, 0.0499 at y = 0.05, 1, 5, 20 for regular ticks, the formula giving 0.9754, 0.6321, 0.1987, 0.0500; 0.9528, 0.5005, 0.1670, 0.0476 for random ticks, against 0.9524, 0.5000, 0.1667, 0.0476). The deep field is the same for any interval law: σ → g/a₀, g² = a₀g_N, v⁴ = GMa₀. So the two laws differ only in whether the ticks are regular. CO's free-share rule has a commitment's ticks regular, not by chance (posited, candidate), which would pick the second.
+and in general σ = (1 − L(r))/(r t̄), L the Laplace transform of the interval between ticks and t̄ its mean (simulation: 0.9752, 0.6319, 0.1984, 0.0499 at y = 0.05, 1, 5, 20 for regular ticks, the formula giving 0.9754, 0.6321, 0.1987, 0.0500; 0.9528, 0.5005, 0.1670, 0.0476 for random ticks, against 0.9524, 0.5000, 0.1667, 0.0476). The deep field is the same for any interval law: σ → g/a₀, g² = a₀g_N, v⁴ = GMa₀. So the two laws differ only in whether the ticks are regular. CO's free-share rule has a commitment's ticks regular, not by chance (posited, candidate; resting on the rule alone, no datum excluding chance ticks), which would pick the second.
 
 **The regular law.** Between the limits its turn is sharper than the simple one's: g/g_N = 1.40 at g_N = a₀, against 1.62. Its approach to Newton, 1 − σ ≈ a₀/2g, is half the simple form's.
 

@@ -8,7 +8,7 @@ A reading; nothing here is derived or run.
 
 **The engineering problem.** Measurement completes once a contact's chain reaches N quanta (C8). So the whole problem is keeping every chain shorter than N until the answer is wanted, chains carried on into the surroundings included. The final readout is the one chain deliberately let run past N; the check readings of error correction are others, made on purpose mid-run.
 
-**No wall in size.** N counts quanta handed on, not mass or the number of parts. A body left alone is not resolved in position however heavy, as in quantum mechanics; what limits it is being left alone (heat given off, collisions). This rests on commitments inside a body recording nothing of where it is (candidate): a cluster of 7,000 atoms holds far more than N quanta, so the interference of sodium clusters above 170 kDa (Pedalino et al., Nature 649, 866 (2026)) makes that clause needed.
+**No wall in size.** N counts quanta handed on, not mass or the number of parts. A body left alone is not resolved in position however heavy, as in quantum mechanics; what limits it is being left alone (heat given off, collisions). This rests on commitments inside a body recording nothing of where it is (posited): a cluster of 7,000 atoms holds far more than N quanta, so the interference of sodium clusters above 170 kDa (Pedalino et al., Nature 649, 866 (2026)) makes that clause needed.
 
 **Which steps join a chain** (chosen, candidate). A chain is the quanta reached from the opening contact by the system's own hand-ons; a step whose quantum a drive supplies extends no chain. So:
 - A one-qubit gate that adds or removes a quantum extends no chain: its quantum is exchanged, reversibly, with the drive.

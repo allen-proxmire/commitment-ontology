@@ -60,4 +60,4 @@ The matter of a star that collapses into a hole may not get that far. No two par
 
 ## Black holes and new places
 
-The universe grows by adding places, and a falling grid near a black hole spreads out. One way of filling the gaps was tried: the new place gets a state of its own. It glows by itself, edge or no edge, so it is ruled out. A gentler way exists on paper. This is the same question as for the universe's expansion: see [`births_and_the_sea.md`](births_and_the_sea.md).
+The universe grows by adding places, and a falling grid near a black hole spreads out. One way of filling the gaps was tried: the new place gets a state of its own. It glows by itself, edge or no edge, so it is excluded. The way now chosen (candidate) is for a new place's links to grow in gradually; it has not been tried at a black hole's edge. This is the same question as for the universe's expansion: see [`births_and_the_sea.md`](births_and_the_sea.md).

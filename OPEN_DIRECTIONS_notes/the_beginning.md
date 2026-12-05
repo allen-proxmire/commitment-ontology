@@ -51,7 +51,7 @@ Working picture: the ripples are part of the beginning itself; the one event was
 | bell-curve shape | skew below about 5 × 10⁻⁴ of the unevenness |
 | matter-to-light ratio | the same everywhere to about 10⁻⁵ beyond the ripple itself |
 
-So the first event's unevenness does not average away with size: any region, of 10⁷⁷ places or 10⁹⁰, is off in its count by about one part in seven thousand. That is a correlation across the whole ball, which a rule for the beginning has to supply. The epoch as now ruled decelerates (H falls faster than 1/a: by 10⁴ over about 6 e-folds, H ∝ a^−1.5), so it cannot stretch small jitter to these sizes as inflation does. Grade: silence, with the targets stated.
+So the first event's unevenness does not average away with size: any region, of 10⁷⁷ places or 10⁹⁰, is off in its count by about one part in seven thousand. That is a correlation across the whole ball, which a rule for the beginning has to supply. The epoch as now chosen decelerates (H falls faster than 1/a: by 10⁴ over about 6 e-folds, H ∝ a^−1.5), so it cannot stretch small jitter to these sizes as inflation does. Grade: silence, with the targets stated.
 
 ## Can the growth make the ripples? (21 Nov 2026, desk; run C14)
 
