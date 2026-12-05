@@ -58,7 +58,7 @@ Each rule's grade is in its own column: posited (a quality decided, not derived)
 | P7d which-way phase | match (minimal coupling) | charge, g = 2, Aharonov–Bohm, two-body binding |
 | P8 meeting | theorem (conservation, scalelessness, associativity) | interference, the amplitude rule |
 | C1 renewal | nature (an act that repeats while fed) | matter's persistence, the sink |
-| C2 clock | theorem from C1 and C4 under the free-share rule (candidate); the rule is data (redshift; clock coherence against chance ticks, if h counts every mass), its power one is data (Cassini) | redshift, the lapse, free fall |
+| C2 clock | theorem from C1 and C4 under the free-share rule (candidate); the rule is data (redshift), its power one is data (Cassini) | redshift, the lapse, free fall |
 | C3 retention; fixed share δħ | retention nature (the record only grows); fixed form data (lunar ranging excludes a drifting G) | the arrow of time, the sink; fixed form: G constant |
 | C4 one quantum | nature and data (ħ) | mass as frequency |
 | C5 phase | posit (the matter sector's one addition; interference needs it) | the walk's waves |
@@ -81,16 +81,12 @@ On that count the qualities fall into about eight groups: conservation with the 
 
 $$\omega=\omega_0(1-h)=\frac{mc^{2}}{\hbar}(1-h),$$
 
-which is C2. Two other readings are excluded, and a third is excluded if h counts every mass:
+which is C2. Two other readings are excluded, and a third is not reached by data:
 - *It takes free possibility wherever it lies.* While at least ħ is free nearby, nothing waits, ω = ω₀ for every h, and there is no gravitational redshift: excluded by Pound–Rebka and Gravity Probe A.
 - *An engagement is n quanta, each needing the free share.* Then ω = ω₀(1 − h)ⁿ and N = e^{−nU}. The route factor (step 4) does not change, so g_ij = e^{2U}δ_ij against g₀₀ = −e^{−2nU} gives γ = 1/n. Cassini's γ − 1 = (2.1 ± 2.3)×10⁻⁵ forces n = 1. If each part is one hop quantum (n = ħ/q), this is q = ħ from a second direction (candidate).
-- *Each beat completes by chance, with probability 1 − h.* The mean rate is again C2, but a clock's own time then wanders by σ_τ = √(h t/ω₀), and two atoms with clock transition ω_tr lose step after
+- *Each beat completes by chance, with probability 1 − h.* The mean rate is again C2, and the count's own time would wander by σ_τ = √(h t/ω₀). This is not reached by data. A clock's readable phase is the wave's, carried by the step at the place's lapse; it follows the count's rule in the mean rate and is not read off the count beat by beat (a clock in two branches has two phases and one count: [`WORKSPACE/time_in_the_lab.md`](WORKSPACE/time_in_the_lab.md)), so the wander does not reach a clock. An earlier reading charged it to a transition's phase and excluded chance completion by strontium atoms staying in step for 26 s (Zheng et al., Nature 602, 425, 2022); withdrawn. Silence.
 
-$$T_c=\frac{\omega_0}{\omega_{\text{tr}}^{2}\,h}.$$
-
-For the bound, an atom's count is its whole, ω₀ = Mc²/ħ; independent counts of its parts give the same σ_τ, since their rates add. For strontium (ω₀ = Mc²/ħ = 1.2×10²⁶ s⁻¹, ω_tr = 2.7×10¹⁵ s⁻¹), atoms in one lattice stay in step for 26 s (Zheng et al., Nature 602, 425, 2022), so h ≲ 7×10⁻⁷. The galaxy's potential at the Sun, |Φ|/c² ≈ 1–2×10⁻⁶, already exceeds this, and the bound is 10⁵ times tighter if a transition follows the electron's own beat. Excluded if h counts every mass.
-
-So C2 is C1 and C4 under the free-share rule (candidate: the list of readings is not exhaustive). Under it the leftover share carries to the next beat, so tick times stray from uniform by less than one beat (1/ω₀ ≈ 10⁻²⁶ s for Sr) and never build up; only differences in h are seen, as in GR.
+So C2 is C1 and C4 under the free-share rule (candidate: the list of readings is not exhaustive). Under it the leftover share carries to the next beat, so tick times stray from uniform by less than one beat (1/ω₀ ≈ 10⁻²⁶ s for Sr) and never build up; only differences in h are seen, as in GR. The ticks' regularity rests on the rule alone.
 
 ## 2. One derivation: the weak-field metric
 

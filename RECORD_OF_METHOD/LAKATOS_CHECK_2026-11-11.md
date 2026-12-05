@@ -4,7 +4,7 @@ Measured by `MEASURE.md`. Each addition, what it was added for, what else it gav
 
 | addition | added for | what else it gave | verdict |
 |---|---|---|---|
-| the free-share rule (the clock) | to see whether C2 follows from C1 and C4 | C2 derived, one quality fewer; chance ticks excluded by strontium coherence (a new contact with data); only differences in h seen, as in GR | **progressive** |
+| the free-share rule (the clock) | to see whether C2 follows from C1 and C4 | C2 derived, one quality fewer; chance ticks excluded by strontium coherence (a new contact with data; withdrawn 4 Dec: a clock's phase is the wave's, not its count's); only differences in h seen, as in GR | **progressive** |
 | C8's channel: frequency, direction, width | to see how much of C8 is a posit | the frequency and direction clauses follow from the walk and the phase; recoil; the continuum clause follows from the width; a sharp cutoff excluded by line wings | **progressive** (posits removed) |
 | resonance (the author's "sync" picture) | an idea, to read | Rabi resonance from rules already held; feeds the C8 result above | **progressive** |
 | record is not possibility | to place record | P = P∞ inside matter to ≲ 10⁻⁴⁹ instead of 10⁻¹⁴; removed a conflict with first-epoch record | progressive, but it opened a contradiction with conservation |

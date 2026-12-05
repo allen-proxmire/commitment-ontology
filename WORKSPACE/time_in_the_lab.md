@@ -60,8 +60,4 @@ So a clock in two rates has two phases and one count, and the count's time is th
 
 The appendix's third exclusion under the free-share rule (each beat completing by chance, excluded by strontium atoms staying in step for 26 s) takes a clock's readable time to be its count: the wander it computes is the count's, and it is charged to the transition's phase. The first two exclusions (the redshift, Cassini's γ) need the phase to follow the count's rule only in the mean rate, which the lapse gives; the third needs it beat by beat. The record of 7 Nov, on a count with chance timing, concluded that the phase is not read off the count; the entry of 10 Nov took the other horn. A reading under which both stand is the disjunction: either a clock's phase follows its count beat by beat, and chance completion is excluded by the atoms (h ≲ 7 × 10⁻⁷), or it does not, and the timing of beats is silent, as on 7 Nov. The first needs a rule that gives split branches their own phases; the only form seen is the last of the list above, which is not CO's step.
 
-No predicted number changes either way: the mean rate is C2 in both. If the exclusion is withdrawn, a contact with data goes with it (the appendix's clock section and its C2 row, the scoreboard's clock row, the check of 11 Nov), and the ticks' regularity rests on the free-share rule alone (posited, candidate). Not regraded here.
-
-## Open
-
-Whether the appendix's third exclusion is kept, with a rule by which a clock's phase follows its count beat by beat and split branches still keep their own phases, or withdrawn, the phase being the wave's throughout.
+No predicted number changes either way: the mean rate is C2 in both. Chosen: the exclusion is withdrawn, the phase being the wave's throughout. A contact with data goes with it (the appendix's clock section and its C2 row, the scoreboard's clock row, the check of 11 Nov), and the ticks' regularity rests on the free-share rule alone (posited, candidate).
