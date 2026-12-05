@@ -1,6 +1,6 @@
 # Open directions
 
-What is open, each with its status and what it would take. Status words: posited (decided, not derived), candidate (proposed, open to reversal), chosen (a reading the rules leave open, picked), needed (forced by data or exclusion), excluded, shape (a form without a rule), silence (the rules do not speak), reading, open. Every route tried is in [`RECORD_OF_METHOD/`](../RECORD_OF_METHOD/); longer notes are in [`OPEN_DIRECTIONS_notes/`](./), among them how patterns combine, dark matter and matter over antimatter, the frame with loops, the beginning, black holes, and births and the sea.
+What is open, each with its status and what it would take. Status words: posited (decided, not derived), candidate (proposed, open to reversal), chosen (a reading the rules leave open, picked), needed (forced by data or exclusion), excluded, shape (a form without a rule), silence (the rules do not speak), reading, open. Every route tried is in [`RECORD_OF_METHOD/`](../RECORD_OF_METHOD/); longer notes are in [`OPEN_DIRECTIONS_notes/`](./), among them how patterns combine, dark matter and matter over antimatter, the frame with loops, the beginning, black holes, and births and the sea. Two maps lay the open items side by side (Method, below).
 
 ## Space and gravity
 
@@ -41,3 +41,5 @@ What is open, each with its status and what it would take. Status words: posited
 ## Method
 
 A cold reading by a reader with no context on every candidate before it enters a results document.
+
+- **Maps of the open items.** [`negative_space.md`](negative_space.md): every open item laid against the missing pieces it waits on, and counted (a snapshot of 12 Nov; its tables not updated). [`tuning_map.md`](tuning_map.md): what is tuned by hand, at what precision, and what has been tried to remove each tuning (14–21 Nov). Both are kept as written; where they and the results docs differ, the results docs are current.
