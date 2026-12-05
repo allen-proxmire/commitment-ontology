@@ -39,6 +39,29 @@ Barontini's internal time is τ = (σ/k_B)∫(dS/dϕ)|dϕ|, with S the observed 
 
 In CO's terms the entropic time is a summary: a closed system, passing throughout, with a time read off the entropy of the part that is watched. Whether entropy's rise follows from record's growth is not shown in CO; until it is, CO's arrow and the entropic one are two accounts.
 
+## A clock in two rates (reading)
+
+A clock whose wave is in two branches b at separate places, with weights p_b = |a_b|² and free shares 1 − h_b (two heights).
+
+- *The phase* is the wave's. The step carries each branch at its place's lapse (P7f), so each keeps its own phase, advancing at ω₀(1 − h_b). The lapse is the clock rule's own (a clock's rate is 1 − h at a place), so phase and count follow one rule place by place and can differ only in total. An interferometer that holds its arms at two heights reads the difference, mgΔz·t/ħ (Xu et al., Science 366, 745 (2019)); the proposal above would read it as more than one proper time.
+- *The count* is one. A renewal is one event at one place, drawn from |a|² (C10). How the free-share rule, stated at one place, carries over to a wave in two is not in the rules; three ways give the same mean rate to first order in h,
+
+  ω = ω₀ Σ_b p_b (1 − h_b):
+
+  each beat landing as a renewal does and advancing by the free share there (ticks then wander, the count's time by √(p(1 − p) t/ω₀)·Δh: 5 × 10⁻³² s after a second for strontium split by a centimetre); each completed tick landing (the same wander, the mean differing at second order); or each beat engaging the weighted share (no wander, the ticks regular, as the MATTER record has it: free possibility has no amplitude, so the clock is regular). Out of reach in every case.
+
+So a clock in two rates has two phases and one count, and the count's time is the weighted mean of the branches'. Other ways fail or are not CO's:
+- each branch's phase driven by the beats landing in it: its rate would go as its weight, p_b ω₀(1 − h_b), against the wave's linearity;
+- both phases driven by the one count: held arms would stay in step;
+- a count for each branch: the two would differ by one after 1/(ω₀Δh), some 8 ns in the example, and mark the way (C10);
+- both phases advancing on the count's own time, each at its free share, θ_b = ω₀(1 − h_b)·s(t) with s the count's time: linear, and it keeps the arms' difference; but CO's step runs on the common tick with the place's lapse (C6, P7f), not on the particle's beats. Not CO's as written.
+
+**What this touches.** C5 has the phase "advancing by one cycle per repeat". For a wave at one rate, or a stationary one, that holds as worded (to first order in h); for separated branches at different rates it holds only for the weighted mean of the branches' phases.
+
+The appendix's third exclusion under the free-share rule (each beat completing by chance, excluded by strontium atoms staying in step for 26 s) takes a clock's readable time to be its count: the wander it computes is the count's, and it is charged to the transition's phase. The first two exclusions (the redshift, Cassini's γ) need the phase to follow the count's rule only in the mean rate, which the lapse gives; the third needs it beat by beat. The record of 7 Nov, on a count with chance timing, concluded that the phase is not read off the count; the entry of 10 Nov took the other horn. A reading under which both stand is the disjunction: either a clock's phase follows its count beat by beat, and chance completion is excluded by the atoms (h ≲ 7 × 10⁻⁷), or it does not, and the timing of beats is silent, as on 7 Nov. The first needs a rule that gives split branches their own phases; the only form seen is the last of the list above, which is not CO's step.
+
+No predicted number changes either way: the mean rate is C2 in both. If the exclusion is withdrawn, a contact with data goes with it (the appendix's clock section and its C2 row, the scoreboard's clock row, the check of 11 Nov), and the ticks' regularity rests on the free-share rule alone (posited, candidate). Not regraded here.
+
 ## Open
 
-What the count does for a clock in a superposition of two rates. The phase is in both; a record is one fact.
+Whether the appendix's third exclusion is kept, with a rule by which a clock's phase follows its count beat by beat and split branches still keep their own phases, or withdrawn, the phase being the wave's throughout.
