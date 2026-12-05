@@ -1,6 +1,6 @@
 # Negative space: what the open items wait on (12 Nov 2026)
 
-*A snapshot of 12 Nov. Since then: the doublers are not particles (needed); D checked on the step in weak fields (F1–F5); E reduced at weak field (E1); the tuning chosen.*
+*A snapshot of 12 Nov, kept as written; its tables are not updated. Since then: the doublers are not particles (needed); D checked on the step in weak fields (F1–F5) and beyond (a horizon crossed, a hole in two dimensions, a collapse: OPEN_DIRECTIONS, The nonlinear rule); E reduced at weak field (E1); the tuning chosen; colour a three-state kind (C9, chosen, candidate), the split and parton readings recorded alternatives; the trace anomaly's reading entered in NUCLEUS (by identification, candidate); the step now the flow step. Where this note and the main docs differ, the main docs are current.*
 
 The idea: physics has a true shape underneath. Each result chips the block, and the hollows that keep reappearing under separate open items show where the next constraint has to land. This note lays every open item in `OPEN_DIRECTIONS.md` against the missing pieces it waits on, and counts.
 
