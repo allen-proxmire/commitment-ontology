@@ -16,7 +16,7 @@ Relativity has no single "now" for the whole universe, and quantum mechanics has
 
 Possibility (the P rules):
 - It has no size scale of its own, so places compare their neighbours by ratio. Each hop carries one quantum, ħ (Planck's constant, the smallest unit of action).
-- A place can hold only so much free possibility. Overfilled, it commits on its own.
+- A place can hold only so much energy above what empty space holds. Overfilled, it commits on its own.
 - What an event takes in is given back when it finishes, except a small share kept as record.
 - Possibility flows toward wherever more is being taken in.
 - Possibility on the move keeps its direction until an event turns it.
@@ -49,7 +49,7 @@ the frequency physics already gives every particle.
 
 ## Gravity
 
-**Why clocks run slow near matter.** Near matter, more of the local possibility is already taken in (call the fraction h), so a clock has less to tick on:
+**Why clocks run slow near matter.** A clock resting near matter finds less of the possibility around it free (call the fraction not free h), so it has less to tick on:
 
 $$\text{rate}=\frac{mc^2}{\hbar}\,(1-h).$$
 

@@ -1,5 +1,7 @@
 # Capacity and admissibility
 
+*Written under the earlier P2 (P_free ≤ P_max); kept as written. P2 is since restated (appendix §1, Capacity restated): a place's local energy above the vacuum's, the least over observers of T_μν u^μ u^ν times ℓ³, is at most (P_max − P_b)c/ℓ, field energy counted as T_μν.*
+
 **Point.** Lattice constructions of one-handed matter (Lüscher's, and Craig's arXiv:2610.09093) hold only for "admissible" gauge fields: every plaquette's field below a cap at the grid scale. CO has a cap at the grid scale of its own, capacity (P2: P_free ≤ P_max; above it the place commits). The two have the same form. On the sizes available they do not match: capacity at about ħc/ℓ per place (a reading; P_max is not given) allows fields roughly ten times stronger than the proven admissibility bounds, and the field's own zero-point motion already exceeds those bounds. Reading, candidate.
 
 **The admissibility bound.** For every plaquette p, with U(p) the product of link phases around it,

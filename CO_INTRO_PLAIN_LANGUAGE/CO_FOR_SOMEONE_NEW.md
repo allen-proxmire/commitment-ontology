@@ -33,7 +33,7 @@ Each beat keeps a small share, δ, as record. The record only grows. That is why
 
 ## Gravity is crowding
 
-Near matter, much of the local possibility is already in use. So every heartbeat there runs a little slower. If h is the share already in use,
+A clock resting near matter finds less of the possibility around it free. So every heartbeat there runs a little slower. If h is the share it finds not free,
 
 $$\text{rate}=\frac{mc^2}{\hbar}\,(1-h).$$
 
@@ -51,7 +51,7 @@ A measurement is when something finally happens. Picture news passed along a cha
 - **How matter steps** on the grid, step by step: a chosen rule (candidate), matched to a standard construction.
 - **Four numbers of CO's own:**
   - δ, the share of each beat kept as record. It sets the strength of gravity.
-  - P_max, how much possibility a place can hold.
+  - P_max, a place's capacity: how much energy above empty space's a place can hold.
   - Λ, how often new places appear. That is what makes the universe's expansion speed up.
   - N, the length of chain that settles a measurement.
 - **Measured numbers,** taken from experiment as every standard theory takes them: the strength of gravity G, the speed of light c, Planck's constant ħ, the strength of the electric force (about 1/137), and the masses of the particles.

@@ -1,5 +1,7 @@
 # The contact that would gap the mirrors
 
+*Written under the earlier P2 (P_free ≤ P_max); kept as written. P2 is since restated (appendix §1, Capacity restated): a place's local energy above the vacuum's, the least over observers of T_μν u^μ u^ν times ℓ³, is at most (P_max − P_b)c/ℓ, field energy counted as T_μν.*
+
 **Point.** Gapping the far wall's mirrors (weak_mirrors.md) needs a contact among patterns at one place, strong, acting on that wall only. CO has one many-pattern contact, capacity (P2), and it cannot do the job: it depends only on how much is at a place, so it keeps the count, and the count is anomalous with the weak SU(2) for every generation (run D9). The contacts must break B + L (possibly down to a discrete part) and may keep B − L, which is anomaly-free: the proton-decay kind, Q Q Q L. CO already has a shape that changes counts this way, the trading (C7): the weak interaction trading baryons and leptons together, keeping B − L. Its per-generation contact is Q Q Q L. Reading; no rule.
 
 **The anomalies (run D9, exact).** Per generation, 16 left-handed fields:
