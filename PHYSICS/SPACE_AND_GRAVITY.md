@@ -14,7 +14,7 @@ Results only. Grades are in [`TECHNICAL_APPENDIX.md`](../TECHNICAL_APPENDIX.md);
 | **Record** | what every draw keeps: δħ per renewal, and a share of travel, light and field energy. Not possibility. It only grows: the arrow of time |
 | **Pattern** | possibility organised in a shape that moves and has not committed. It keeps its mean direction (inertia). It renews nothing and has no count or clock; light is one, and draws 2ħω |
 | **Particle** | a chain of commitments, each at a place, moving between them and renewing while fed; travelling is part of its committing, so a moving clock runs slow. A closed whole draws its turning once and its travel twice |
-| **Relation** | who passes possibility to whom. It carries direction-reversing quantities: a one-way part and a which-way phase. Places carry size (the held share, read for a commitment at rest there; the stretch); the squares between relations carry shear |
+| **Relation** | who passes possibility to whom. It carries direction-reversing quantities: a one-way part and a which-way phase. Places carry size in the static form (the held share, read for a commitment at rest there; the stretch); in empty space around a mass at rest, in the web's common tick, its field is the river on the relations; the squares between relations carry shear |
 
 The substrate is scaleless; moving or relabelling places, and resetting a place's clock, cost nothing (there is no backdrop, in space or in time); field equations are second order.
 
@@ -26,8 +26,8 @@ The substrate is scaleless; moving or relabelling places, and resetting a place'
 | capacity | a place's local energy above the vacuum's is at most (P_max − P_b)c/ℓ, the least any observer finds there; over capacity it commits |
 | hold-and-release | P_free = P(1 − h), h the fraction engaged |
 | clock | renewal rate (mc²/ħ)(1 − h), following from the commitment cycle under the free-share rule |
-| gravity | net transit runs toward the end that engages more; a place's h is the share of its possibility it holds. Particles and patterns fall by refraction on the clock-rate field |
-| draws set the network | a draw sets the held share and stretch of the places around it, against a stiffness of one quantum per relation |
+| gravity | net transit runs toward the end that engages more; h is the share a commitment at a place finds not free (in the static form, the place's held share). Particles and patterns fall by refraction on the clock-rate field |
+| draws set the network | a draw sets the field around it, against a stiffness of one quantum per relation: in the static, linear form the held share and stretch of the places; in empty space around a mass at rest, in the web's common tick, the inward river on the relations (chosen, candidate) |
 | now | a commitment's now is its past light cone; spacelike events are not ordered with respect to it |
 
 ## Results
@@ -60,7 +60,7 @@ $$S=\frac{1}{16\pi G}\int (R-2\Lambda)\sqrt{-g}\,d^4x .$$
 
 Tensor waves with two polarizations and Einstein's quadrupole coefficient; Schwarzschild–de Sitter outside a body (Schwarzschild for Λ → 0). The mass that sets the exterior is GR's for dust and Tolman's, ∫(ρ + S)N√γ d³x, for pressure-supported bodies short of nuclear stress, given the walk on the curved network and P = P∞ at a place (an identification).
 
-**What carries each part.** Lapse and stretch: each place's held share (for a commitment at rest there, in the static labelling) and its stretch. Frame dragging: each relation's one-way part, which behaves like a U(1) link (only its loops are physical). Shear: the squares between relations. Of the three placements tested, this staggered one is the only one on which no backdrop holds exactly, at nearest-neighbour range (run G3). Each is set by the matching part of the source: ρ + S, the diagonal stress, the momentum density, the off-diagonal stress.
+**What carries each part.** Lapse and stretch: in the static form, each place's held share (for a commitment at rest there) and its stretch; in empty space around a mass at rest, in the web's common tick, the field is instead the river, the gradient part of the relations' one-way part (kept by the places being fixed), with the places' stretch flat and nothing held (chosen, candidate). The river does not add up, so the linear results are stated in the static form. Frame dragging: each relation's one-way part, which behaves like a U(1) link (only its loops are physical). Shear: the squares between relations. Of the three placements tested, this staggered one is the only one on which no backdrop holds exactly, at nearest-neighbour range (run G3). Each is set by the matching part of the source: ρ + S, the diagonal stress, the momentum density, the off-diagonal stress.
 
 **Gyroscopes.** The carriers are symmetric, so they couple to the symmetric part of the walk's stress tensor, which carries half the curl of the spin density. Spin and orbital angular momentum then precess alike: frame dragging Ω = −(c/2)∇ × h_0i, and geodetic Ω = (γ + ½)(GM/c²r³)(r × v), GR's 3/2 at γ = 1. Gravity Probe B: −6601.8 ± 18.3 and −37.2 ± 7.2 mas/yr, against GR's −6606.1 and −39.2; its rotors test the orbital part, not the spin's own ratio, which rests on P8b's frame identification. Matter's response is fixed, given no backdrop applied to the walk (P7e): it feels the field through the coupling that sources it. Candidate, given that ruling, the single coupling and γ = 1, at linear order; exact on the lattice for a free, continuous-time stand-in for the walk (run G4).
 

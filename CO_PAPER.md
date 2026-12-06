@@ -84,7 +84,7 @@ Possibility is conserved in passing: no hop makes or loses it. Its rules:
 - **Capacity (P2).** A place's local energy above the vacuum's is at most (P_max − P_b)c/ℓ, the least any observer finds there; the gap is counted in quanta and set at ħc/ℓ each. Above it, the place commits on its own. Grade: posited; what it counts, chosen, candidate (a bound naming no commitment has no definite meaning on the free share, free being free for a commitment).
 - **Hold and release (P3).** P_free,i = P_i(1 − h_i). Here h_i is the share a commitment at i finds not free: engaged by a commitment, or held as Section 4 describes. It is fixed by the field and the commitment's motion together, not by the place alone (free for a commitment), and shows as its rate against a clock at rest far away. What a commitment engaged returns to the free stock on completion, less what is kept as record. Grade: posited; free for a commitment, chosen, candidate.
 - **Inertia (P5).** Possibility in transit keeps its mean direction until its own commitment redirects it. Grade: posited.
-- **Draws (P6).** A body draws record from its surroundings: a closed whole draws δ × (turning + 2 × travel), and light draws δ × 2E. Every draw becomes record and sets the held share and stretch of the places around it, against a stiffness of one quantum per relation. Light, a pattern, draws with no engagement and no renewal; that it draws is needed (the route to Einstein's equations needs every energy to source, and the cosmic background's early integrated Sachs–Wolfe effect needs free light to pull). Grade: draws candidate; light's draw needed; setting the held share and stretch, chosen, candidate.
+- **Draws (P6).** A body draws record from its surroundings: a closed whole draws δ × (turning + 2 × travel), and light draws δ × 2E. Every draw becomes record and sets the field around it, against a stiffness of one quantum per relation: in the static, linear form (where a clock can rest) the held share and stretch of the places; in empty space around a mass at rest, in the web's common tick, the inward river on the relations. Light, a pattern, draws with no engagement and no renewal; that it draws is needed (the route to Einstein's equations needs every energy to source, and the cosmic background's early integrated Sachs–Wolfe effect needs free light to pull). Grade: draws candidate; light's draw needed; setting the field, chosen, candidate.
 - **Meeting (P8).** Two routes meeting at a place combine as
   p = |√p₁ e^{iθ₁} + √p₂ e^{iθ₂}|².
   Grade: identified. This is the Goyal–Knuth–Skilling theorem (2010), which forces the rule from the symmetries of combining routes in series and in parallel. CO's conservation in passing and scalelessness are read as supplying those symmetries.
@@ -127,7 +127,7 @@ This is C2. Its derivation from C1 and C4 under the free-share rule is a candida
 
 Two things follow.
 
-- **Redshift and universality.** Two clocks at different held shares tick at different rates. The factor (1 − h) does not depend on m, so redshift and free fall are the same for every mass. This is derived for the clock factor; on the lattice step a correction of order rmcℓ/ħ remains (Section 4.3).
+- **Redshift and universality.** Two clocks at rest at different held shares tick at different rates. The factor (1 − h) does not depend on m, so redshift and free fall are the same for every mass. This is derived for the clock factor; on the lattice step a correction of order rmcℓ/ħ remains (Section 4.3).
 - **The moving clock.** Given the step's relativistic dispersion, a moving particle's energy splits into turning, m²c⁴/E, and travel, pv. The turning part sets its proper rate, ω₀mc²/E = ω₀/γ.
 
 ## 4. Gravity
@@ -152,7 +152,7 @@ This is a static form. Read in time, the inflow is diffusion, far too slow to se
 
   𝒩 = e^{−U} = 1 − U + U²/2 − …,  g₀₀ = −𝒩² = −(1 − 2U + 2U² − …).
 
-**Routes.** By P6 a draw also sets the stretch of the places around it. A route's length is the product of its places' stretch factors, which at rest give P∞/P_free = e^{U} (posited, given the stretch; candidate):
+**Routes.** By P6, in the static form, a draw also sets the stretch of the places around it. A route's length is the product of its places' stretch factors, which at rest give P∞/P_free = e^{U} (posited, given the stretch; candidate):
 
   g_ij = e^{2U} δ_ij = (1 + 2U + …) δ_ij.
 
@@ -176,7 +176,7 @@ P = P∞ at a place is an identification, and κ_h = ħ/τ is a choice.
 
 **Linearised Einstein (derived, given the metric identification).** Suppose moving places and resetting each place's clock cost nothing: "no backdrop". Moving places is posited; resetting clocks is chosen, candidate. Add locality, two derivatives, time reversal and long wavelengths. Then the relations' cost is forced to the linearised Einstein–Hilbert form, up to a strength and a speed.
 
-This holds exactly on the cubic lattice when the field's carriers sit as CO places them: the lapse and stretch at places, the one-way part on relations, and the shear on squares. It is isotropic up to (kℓ)² terms. That the carriers behave as a tensor is an identification.
+This holds exactly on the cubic lattice when the field's carriers sit as CO places them: the lapse and stretch at places (the static, linear form), the one-way part on relations, and the shear on squares. It is isotropic up to (kℓ)² terms. That the carriers behave as a tensor is an identification.
 
 **Full Einstein (identified).** Full general relativity is the only consistent continuation of that linear cost (Wald 1986; Boulanger, Damour, Gualtieri and Henneaux 2001), given:
 
