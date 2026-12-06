@@ -59,7 +59,7 @@ For the primitives, what has committed, for a commitment, is its past light cone
 | constant | what it is | what it sets | value |
 |---|---|---|---|
 | δ | the share of each renewal kept as record: every repeat of a commitment keeps δħ, the rest returns to free possibility | gravity's strength, G = δc³ℓ²/(4πħ), so with G measured it fixes the hop length ℓ | δ ≤ 1; if the web has the lattice's rest frame, δ ≳ 6 × 10⁻⁸ (LHAASO's photon) and δ ≳ 3 × 10⁻⁵ (IceCube's atmospheric neutrinos, candidate) |
-| P_max | capacity: the most free possibility a place can hold; above it the place commits on its own | the beginning (every first place over capacity) and how it ends; where places are made inside a hole (candidate) | not given |
+| P_max | capacity: a place's local energy above the vacuum's is at most (P_max − P_b)c/ℓ, the least any observer finds there; above it the place commits on its own | the beginning (every first place over capacity) and how it ends; where places are made inside a hole (candidate) | not given |
 | λ_b | the birth chance: new places appear in the voids at a constant chance per place, each with its share P_b | the cosmological constant, λ_b = τc√(3Λ) | from data, 5.5 × 10⁻¹⁸ s⁻¹ per place, about 1.8 × 10⁻²⁶ (ℓ/1 m) per tick; P_b open |
 | N | the stopping number: a contact's chain completes a measurement once it reaches N quanta | where measurement ends | set only by experiment; N ≳ 50 |
 
