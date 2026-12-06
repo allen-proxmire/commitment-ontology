@@ -20,7 +20,28 @@ These are the standard formulas with G written out. Nothing is derived by them: 
 
 ## What it would ask of a place
 
-(On the count before P2's restatement of 5 Dec, a place of light holding about P_max quanta; under the restated count a place at capacity holds about 0.66 ħc/ℓ of light, entropy of order one, which this reading has not been set against. Not redone.) If the entropy is held on the horizon's places, each patch holds π/δ: about 3 at δ = 1 (ℓ = 3.5 ℓ_P), up to 5 × 10⁷ at the lowest δ the photon bound allows and 10⁵ at the neutrino bound's (photon bound needed, neutrino bound candidate; both if the web has the lattice's rest frame). A place filled with light holds about 2[ln(P_max/ħ) + 1] ([`dark_matter.md`](dark_matter.md)), which grows only as the logarithm of the capacity. So, if G's form holds and the entropy is held as light's states one place deep, δ ≳ π/(2[ln(P_max/ħ) + 1]): 0.6 at P_max = 6ħ, 0.02 at 10⁴⁰ħ (the per-place figure is a sketch). Otherwise it is held deeper than one place, or in other states, or not on the horizon's places. Which, is open.
+If the entropy is held on the horizon's places, each patch holds π/δ: about 3 at δ = 1 (ℓ = 3.5 ℓ_P), up to 5 × 10⁷ at the lowest δ the photon bound allows and 10⁵ at the neutrino bound's (photon bound needed, neutrino bound candidate; both if the web has the lattice's rest frame).
+
+*Held as the places' contents, one place deep.* Two things bear on it under P2 as restated.
+
+*The capacity count.* A place holds at most the gap, g ħc/ℓ, of local energy above the vacuum's. For a given list of kinds the most entropy that energy can carry is a hot gas's: with g_* massless kinds' worth of states, a = (π²/30) g_*,
+
+$$S_{\text{place}}=\tfrac43\,a^{1/4}\,g^{3/4}$$
+
+(the continuum count for a gas filling many places; a lattice with finite modes a place gives the same or less, and a single layer less still, so these are upper estimates; more kinds raise it as g_*^(1/4)). A patch asks π/δ, at least π:
+
+| | light alone, g = 0.66 | the known kinds, g = 0.66 | the known kinds, g = 35 |
+|---|---|---|---|
+| S_place | 0.88 | 2.4 | 47 |
+| δ it would need | 3.6 | 1.3 | 0.07 |
+
+The first column is the gap as assumed (light alone at the hop's energy at the first epoch's end): excluded, 0.88 against π. The second mixes that gap with kinds that would have been there at the epoch's end too; with them at the hop's temperature the gap is about 35 and the reading is met easily. So the capacity count excludes it for light alone and otherwise turns on the gap, which is not given.
+
+*The least over observers.* P2 counts the least any observer finds. At the horizon of a large hole an observer falling freely finds the vacuum, to order (ℓ/r_s)⁴ ħc/ℓ a place; the hot gas an observer held there finds is not contents by this count. So in a hole's actual state the horizon's places hold next to nothing above the vacuum's, at one place deep or at any depth. This is what stands against the reading whatever the gap: the places are not filled. (A radiating hole's small inward negative flow at the horizon is where the least has no lower bound: the appendix's open item.)
+
+(The earlier figure here, 2[ln(P_max/ħ) + 1] a place of light, δ ≳ 0.6 at P_max = 6ħ, was on the count before P2's restatement; withdrawn.)
+
+What is left: not as the places' contents. That is the reading below, which a count of contents does not touch: the vacuum's severed ties are nothing a place holds above the vacuum's, and they are the held observer's hot gas seen the other way.
 
 ## Held as the vacuum's severed ties (candidate)
 
