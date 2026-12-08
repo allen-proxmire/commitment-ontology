@@ -250,7 +250,7 @@ Measurement completes once a contact's chain reaches N quanta (N posited; C8 cho
 
 **Wigner's friend.** With a real update at engagements, a friend's laboratory reaches N at once, so the friend is not in a superposition for anyone outside. The contradiction of Frauchiger and Renner (2018) needs the outer observer to treat the friend's laboratory as evolving unitarily throughout, so it does not arise.
 
-**Gravity's source.** A particle's contribution to gravity's source follows what it has engaged, not its unresolved state (chosen, candidate); a pattern's energy draws without an engagement (P6, P9). The field is classical. Here is how CO stands on the standard objections:
+**Gravity's source.** A particle's contribution to gravity's source follows what it has engaged, not its unresolved state, each engagement counted in the field at a point no sooner than light from it could arrive there (chosen, candidate); a pattern's energy draws without an engagement (P6, P9). The field is classical. Here is how CO stands on the standard objections:
 
 - A mean source of an unresolved state is excluded, since with the Lüders update it would signal faster than light (Bahrami et al. 2014). In CO the source is the body's state given the record of its engagements.
 - Macroscopic bodies are engaged constantly, so Page and Geilker's test (1981) is passed.
