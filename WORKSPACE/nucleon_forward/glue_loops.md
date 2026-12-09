@@ -1,6 +1,6 @@
 # Wholes of glue alone: does the fence say anything? (desk)
 
-*The widening was taken 9 Dec 2026 (chosen, candidate): the fence is fed by the whole, so a closed loop may feed itself. Entered in the appendix (C9) and NUCLEUS. The sections before "The loop's spin" are as worked before it was taken.*
+*That a loop commits as a whole was taken 9 Dec 2026 (chosen, candidate; appendix C9), after this note; where the note says that is open, the appendix is current. The widening was taken 9 Dec 2026 (chosen, candidate): the fence is fed by the whole, so a closed loop may feed itself. Entered in the appendix (C9) and NUCLEUS. The sections before "The loop's spin" are as worked before it was taken.*
 
 **Asked.** The fence (chosen, candidate) has a whole's quarks feed the matching's relations between them. Does the same rule say anything about a whole with no quarks at all, a glueball? If it does, the posit cascades; if not, it is a rule for quarks only.
 

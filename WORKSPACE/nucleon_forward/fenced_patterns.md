@@ -49,7 +49,9 @@ The earlier candidate, "below a grain the matching rides on vacuum-fed relations
 
 So the two ranges are the bag's inside and the bag stretched, and the "two feeds" wording is set down. σ stays the input; the relation is a check on the B it needs against the background's energy (an upper size). The grain and the tube are two descriptions of one width: the grain a = √(ħc/σ) ≈ 0.45 fm against a tube radius of 0.6 to 0.8 fm at α_s = 0.3 to 0.5. The same order, not equal; which is the fence's width is open. The fence starting at the grain's edge stays on the table.
 
-## Does a loop of glue commit? (desk; no ruling)
+## Does a loop of glue commit? (desk)
+
+*Taken 9 Dec 2026 (chosen, candidate): a loop commits as a whole; entered in the appendix (C9, C10, P9) and NUCLEUS. The section is as worked before it was taken.*
 
 - **For.** C9 has "the smallest whole that is colour-neutral and has a mass" commit at its mass's rate; a loop is neutral and has a mass (at least 3√σ). And loops mix with quark–antiquark mesons of the same spin and parity (in models the scalar mesons near 1.5 to 1.7 GeV are read as such mixtures; no glueball is established); a meson commits as a whole (C9), and a state that is part committing whole and part not would have no rate. That shows the mixed state commits; a pure loop, if there is one, by C9's wording.
 - **What it costs.** C10 lists how a particle starts (binding patterns that carry a count, a pair, the trading, a carried dark particle's first renewal). A loop carries no count and is no pair, so the list would gain "a closed fence". Where its commitment lands needs parts: the fence's quanta would then be fenced patterns (open above), and the place drawn from their density.
