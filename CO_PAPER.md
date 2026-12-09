@@ -235,7 +235,7 @@ in units of ħc/ℓ. Here α_j and β_D are Dirac's matrices, r = ½ (posited), 
 
 Quarks are read as patterns in three colour states, turned into each other by SU(3) (C9). A quark has no commitment of its own. What commits is the smallest colour-neutral whole with a mass: that whole is the particle.
 
-Confinement and the hadron masses follow by identification with lattice QCD. They are conditional on the colour reading, the tunings and the quark masses. Confinement is numerical, not proved.
+Confinement's shape follows from one choice, the fence (chosen, candidate): the colour field's connections are fed by the whole they belong to, not by empty space, with a whole quantum on every stretch. A quantum cannot be split, so a fence cannot thin: its cost grows with length (E = σL), three quarks are joined by a Y, a stretched fence breaks, closed loops of glue can hold themselves (whether one commits as a whole is open), and a spinning meson's mass squared rises with its spin at slope 1/2πσ, matching the measured slope to within about 10% with σ from the force between heavy quarks. The strength σ is an input. The hadron masses follow by identification with lattice QCD, conditional on the colour reading, the tunings and the quark masses; confinement's strength is numerical there, not proved.
 
 ## 6. Measurement
 

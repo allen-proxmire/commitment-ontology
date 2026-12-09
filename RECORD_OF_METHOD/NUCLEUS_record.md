@@ -716,3 +716,5 @@ Cold read of the entry: C9's and NUCLEUS's "confinement, imported" restated (str
 Ruled (chosen, candidate): the fence widened to "fed by the whole" (its quarks, or a closed loop's own quanta), so a fence may feed itself; wholes of glue alone allowed, at least three grains (m ≥ 3√σ). Nothing retired. Entered in the appendix (C9) and NUCLEUS.
 
 Loop spin (glue_loops.md, desk; shape): the even loop is 0⁺⁺; a ring's first true wobble is twofold (spin 2, no light spin 1), sharp from four grains (m ≥ 4√σ against 4.8–4.89√σ); the counting is the flux-tube model's, the floors CO's. Cold read: a triangle can squash (its spin unsettled mod 3); parity argued by inversion; SU(3) lattice values 3.41 and 4.89 (Athenodorou and Teper 2020).
+
+Meson spin (WORKSPACE/nucleon_forward/meson_spin.md, desk; reading): a meson's fence spinning with light ends gives J = E²/2πσ, slope 0.84–0.88 GeV⁻² from σ alone against 0.88–0.94 measured. Front pages (README, ONE_PAGE, CO_PAPER) updated: confinement's shape from the fence, its strength an input.

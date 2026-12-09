@@ -1,0 +1,6 @@
+check: E/(pi s R) = 1.0  J/(pi s R^2/2) = 1.0  J*2pi s/E^2 = 1.0
+sigma=0.18 GeV^2 -> alpha'=0.884 GeV^-2
+sigma=0.19 GeV^2 -> alpha'=0.838 GeV^-2
+rho -> rho3: slope 0.889 GeV^-2
+a2 -> a4: slope 0.938 GeV^-2
+rho -> a2 (alternating): slope 0.880 GeV^-2
