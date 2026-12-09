@@ -1,0 +1,12 @@
+f0(500)                                       M/Gamma = 0.6 to 1.4   per cycle: 0.09 to 0.22
+K0*(700)                                      M/Gamma = 0.9 to 1.4   per cycle: 0.15 to 0.22
+rho(770)                                      M/Gamma = 5.2   per cycle: 0.828
+Delta(1232)                                   M/Gamma = 10.5   per cycle: 1.68
+K*(892)                                       M/Gamma = 17.3   per cycle: 2.76
+omega(782)                                    M/Gamma = 90.2   per cycle: 14.4
+phi(1020)                                     M/Gamma = 240   per cycle: 38.2
+W                                             M/Gamma = 38.5   per cycle: 6.13
+Z                                             M/Gamma = 36.5   per cycle: 5.82
+top quark (coloured: no whole of its own)     M/Gamma = 122   per cycle: 19.3
+neutron                                       M/Gamma = 1.25e+27   per cycle: 1.99e+26
+break W=3.0 -> 0.938+0.14: ticking 0.5498 + travelling 2.4502 = 3.0000 (W = 3.0)

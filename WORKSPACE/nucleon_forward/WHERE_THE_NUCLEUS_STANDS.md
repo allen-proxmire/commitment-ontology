@@ -38,4 +38,4 @@ The fence and the bag are the standard picture in CO's words. CO's own statement
 
 ## Notes in this folder, in order
 
-`nucleon_forward.md` (the forward list) → `the_fence.md` → `comparison.md` → `glue_loops.md` → `meson_spin.md` → `three_in_fence.md` → `short_range_and_conforms.md` → `fenced_patterns.md` → `inside_the_bag.md`. Each is kept as worked; where a note and the main docs differ, the main docs are current.
+`nucleon_forward.md` (the forward list) → `the_fence.md` → `comparison.md` → `glue_loops.md` → `meson_spin.md` → `three_in_fence.md` → `short_range_and_conforms.md` → `fenced_patterns.md` → `inside_the_bag.md` → `struck_whole.md` (the next question above, worked: desk, no ruling). Each is kept as worked; where a note and the main docs differ, the main docs are current.
