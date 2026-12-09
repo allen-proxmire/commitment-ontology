@@ -1,0 +1,8 @@
+baryon: <L_Y> = 2.627 beta, <sum|p|> = 2.764/beta, <sum 1/r> = 2.397/beta
+meson:  <r> = 1.129 beta, <sum|p|> = 2.257/beta, <1/r> = 1.129/beta
+sigma=0.9 GeV/fm alpha_s=0.0: baryon E=2.271 GeV (rms r=0.48 fm), meson E=1.345 GeV, ratio 1.69
+sigma=0.9 GeV/fm alpha_s=0.3: baryon E=2.065 GeV (rms r=0.44 fm), meson E=1.203 GeV, ratio 1.72
+sigma=0.9 GeV/fm alpha_s=0.5: baryon E=1.915 GeV (rms r=0.40 fm), meson E=1.098 GeV, ratio 1.74
+sigma=0.96 GeV/fm alpha_s=0.0: baryon E=2.346 GeV (rms r=0.46 fm), meson E=1.389 GeV, ratio 1.69
+sigma=0.96 GeV/fm alpha_s=0.3: baryon E=2.132 GeV (rms r=0.42 fm), meson E=1.243 GeV, ratio 1.72
+sigma=0.96 GeV/fm alpha_s=0.5: baryon E=1.978 GeV (rms r=0.39 fm), meson E=1.134 GeV, ratio 1.74

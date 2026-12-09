@@ -718,3 +718,5 @@ Ruled (chosen, candidate): the fence widened to "fed by the whole" (its quarks, 
 Loop spin (glue_loops.md, desk; shape): the even loop is 0⁺⁺; a ring's first true wobble is twofold (spin 2, no light spin 1), sharp from four grains (m ≥ 4√σ against 4.8–4.89√σ); the counting is the flux-tube model's, the floors CO's. Cold read: a triangle can squash (its spin unsettled mod 3); parity argued by inversion; SU(3) lattice values 3.41 and 4.89 (Athenodorou and Teper 2020).
 
 Meson spin (WORKSPACE/nucleon_forward/meson_spin.md, desk; reading): a meson's fence spinning with light ends gives J = E²/2πσ, slope 0.84–0.88 GeV⁻² from σ alone against 0.88–0.94 measured. Front pages (README, ONE_PAGE, CO_PAPER) updated: confinement's shape from the fence, its strength an input.
+
+Three in a fence (WORKSPACE/nucleon_forward/three_in_fence.md, desk; reading): massless quarks in a Y fence, Gaussian trial, σ only: baryon 1.9–2.3 GeV, meson 1.1–1.4 GeV (1.7 to 2.1 times the spin-weighted masses); the ratio, free of σ, 1.69–1.74 against 1.84. The fence does not yet set the nucleon's mass; missing: a constant per hadron, the fence's jitter, spin, the cloud.
