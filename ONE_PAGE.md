@@ -18,7 +18,7 @@
 - Light bending, the Shapiro delay, Mercury's precession, once Cassini fixes γ = 1 and Mercury β = 1. Gravity Probe B's two precessions (candidate).
 - The Dirac equation and spin ½ (lattice Dirac fermions); Maxwell's equations from the which-way phase (the phase a relation carries for the direction possibility passed).
 - Helium, positronium and hydrogen's 21 cm line at tree level; pair creation and annihilation (lattice QED, candidate); the exchange sign, ±1 in three dimensions given a flat exchange factor, and (−1)^{2s} (candidate).
-- Colour as three states of a pattern whose colour-neutral whole commits (quarks), turned into each other by SU(3) (C9, chosen, candidate); the fence (chosen, candidate) gives confinement's shape (a linear cost, a Y, breaking, a slope 1/2πσ for mass squared against spin), its strength σ an input; the hadron masses (lattice QCD, candidate; conditional on C9, the tunings and the quark masses).
+- Colour as three states of a pattern whose colour-neutral whole commits (quarks), turned into each other by SU(3) (C9, chosen, candidate); the fence and the bag (chosen, candidate) give confinement's shape (a linear cost, a Y, breaking, a slope 1/2πσ for mass squared against spin), its strength σ an input; the hadron masses (lattice QCD, candidate; conditional on C9, the tunings and the quark masses).
 - Friedmann's eras.
 
 **Imported** (taken from standard physics without a reason of CO's own).

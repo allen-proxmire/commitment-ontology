@@ -1,4 +1,6 @@
-# What feeds the inside of the bag: the grain and the tube as one (desk; no ruling)
+# What feeds the inside of the bag: the grain and the tube as one (desk)
+
+*Taken 9 Dec 2026 (chosen, candidate): the fence restated as one whole unit of the matching's flux; entered in the appendix (C9) and NUCLEUS. The note is as worked before it was taken.*
 
 **Asked.** The fence (chosen, candidate) has the whole feed its relations with "a whole quantum per grain", which cannot be split. Displacement (chosen, candidate) has the field spread freely inside the bag and be squeezed to a tube when stretched. What is the whole quantum, so that both hold? And why two widths, the grain (0.45 to 0.47 fm) and the tube's radius (0.6 to 0.8 fm)?
 
