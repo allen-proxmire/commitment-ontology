@@ -1,4 +1,6 @@
-# The fence (desk; no ruling)
+# The fence (desk)
+
+*Taken 9 Dec 2026 (chosen, candidate): entered in the appendix (C9) and NUCLEUS. The note below is as worked before it was taken.*
 
 **The picture.** The three quark patterns fit together so as to make a fence around the possibility they hold ("bag" for short). What is the fence? Three ways of seeing it:
 

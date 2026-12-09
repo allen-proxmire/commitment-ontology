@@ -706,3 +706,9 @@ Ruled (chosen, candidate), T1: the whole's commitment is drawn from the one-body
 Compared against the quark facts (WORKSPACE/nucleon_forward/comparison.md): the fence is a held stock (P7a), so the whole's beats need not feed it; a desk balance of confined motion and a Y overshoots the proton's mass about fourfold; a Y needs legs of a grain, so d ≳ √3 a ≈ 0.8 fm, near where lattice studies see the potential leave the triangle form (0.7 fm). Cold read: marks and counts redone.
 
 The fence (WORKSPACE/nucleon_forward/the_fence.md): a relation lasts while fed (C7, P7a); the posit on the table, not taken: the fence's relations are fed by the quarks, one whole quantum per grain a. Gives confinement's shape (a tube, linear cost, a Y given C9's junction, breaking); σ an input. Cold read: eight fixes (the grain is part of the posit; half quanta excluded is what selects the Y over the half-strength triangle; the breaking threshold is run C16d's 2.44, not 2m).
+
+## 2026-12-09 — The fence taken
+
+Ruled (chosen, candidate): the matching's relations between a whole's quarks are fed by the whole's quarks, not by the vacuum, at least one whole quantum per grain a = √(ħc/σ). Taken on the comparison's showing: one posit gives a tube, a linear cost, a Y (half quanta excluded) and breaking; σ stays an input. Entered in the appendix (C9) and NUCLEUS (the fence). NUCLEUS's "confinement (named, not obtained)" now reads "its shape from the fence; its strength an input".
+
+Cold read of the entry: C9's and NUCLEUS's "confinement, imported" restated (strength imported, shape from the fence); P7a's vacuum feed marked "the fence's relations apart"; the quanta's energy ħc/a marked assumed. Glue alone (WORKSPACE/nucleon_forward/glue_loops.md, desk): silent as written; widened to "fed by the whole" a closed loop of at least three grains is a whole, m ≥ 3√σ, against lattice 0⁺⁺ ≈ 3.3–3.55√σ; tweak on the table, not taken.
