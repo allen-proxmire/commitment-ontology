@@ -67,7 +67,7 @@ against 2.793 and −1.913 measured (7% and 5%). The quark model's own baryon fi
 | The bubble's size and energy | a scale near 1 fm | none of CO's scales is near it (§2); Λ_QCD stays an input |
 | How the bubble "shapes" possibility | a rule for what confined, patterned possibility does to the free stock around it | open; F2 says it must act through a matching of P7d's form, not the held share |
 | Which spread the whole commits from | a choice: the whole's centre, or the density of its parts | open in C9; the parts' density gives F5 |
-| Whether the bubble (field alone) can commit | a rule for a neutral whole made only of the matching's patterns | open (glueballs) |
+| Whether the bubble (field alone) can commit | a rule for a neutral whole made only of the matching's patterns | open (glueballs); allowed by the widened fence (glue_loops.md); whether it commits, open |
 | Why three, not one | a rule that a coloured release is never a single pattern | F4; not posited |
 | Two kinds nearly alike (n − p = 1.29 MeV) | a rule for kinds | open (dark_matter.md, the rule for kinds) |
 | The charges +⅔, −⅓ | the kind label with a field of its own | shape |

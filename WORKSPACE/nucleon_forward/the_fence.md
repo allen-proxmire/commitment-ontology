@@ -1,6 +1,6 @@
 # The fence (desk)
 
-*Taken 9 Dec 2026 (chosen, candidate): entered in the appendix (C9) and NUCLEUS. The note below is as worked before it was taken.*
+*Taken 9 Dec 2026 (chosen, candidate): entered in the appendix (C9) and NUCLEUS. The note below is as worked before it was taken. Widened the same day from "fed by the quarks" to "fed by the whole", so a closed loop may feed itself ([`glue_loops.md`](glue_loops.md)).*
 
 **The picture.** The three quark patterns fit together so as to make a fence around the possibility they hold ("bag" for short). What is the fence? Three ways of seeing it:
 
