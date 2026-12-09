@@ -31,7 +31,7 @@ If, as a second assumption, the quanta's wavelength is set by the same grain, ε
 
 σ ≈ ħc/a², a ≈ √(ħc/σ) ≈ √(0.197 GeV fm / (0.9 to 1) GeV fm⁻¹) ≈ 0.45 to 0.47 fm,
 
-the grain NUCLEUS already names (a = ħc/√σ, Kogut–Susskind). Light's field is a phase on relations the vacuum already feeds, so nothing stops it spreading, and it falls off as Coulomb's does. In the posit, the difference between the two is who feeds the relations (a phase field can also confine when its coupling is strong, as on Kogut and Susskind's lattice; the posit does not use that route). The grain a is not given: σ stays an input.
+the grain NUCLEUS already names (a = ħc/√σ with σ in GeV², Kogut–Susskind). Light's field is a phase on relations the vacuum already feeds, so nothing stops it spreading, and it falls off as Coulomb's does. In the posit, the difference between the two is who feeds the relations (a phase field can also confine when its coupling is strong, as on Kogut and Susskind's lattice; the posit does not use that route). The grain a is not given: σ stays an input.
 
 **2. A Y, not a triangle.** If every grain of fence costs a whole quantum, the cheapest fence joining three quarks is the shortest network that connects them: three legs meeting at one point (the Steiner point), length L_Y. The junction itself is C9's colour-neutral three (ε^{abc}), not something the quanta give. For an equilateral triangle of side d:
 

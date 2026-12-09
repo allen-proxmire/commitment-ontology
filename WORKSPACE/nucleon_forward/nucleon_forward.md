@@ -49,9 +49,9 @@ So CO's own rules call for a label of at least three values **if** three alike s
 
 **F5. "The whole commits from its parts' spread" and "the beats fall to the quarks by turns, unrecorded" are the same law.** Take the open item in C9 (which spread the whole's commitment is drawn from) as **the density of its parts**:
 
-P(place x) = ⅓ Σ_k |a_k(x)|²
+P(place x) = ρ₁(x) = ⅓ Σ_k ∫|Ψ|² with the k-th quark at x (the whole's one-body density; a bound whole has no separate amplitude per quark)
 
-That is the same as sending each beat to quark k with chance ⅓ and drawing its place from |a_k|², with which quark it went to recorded nowhere. Nothing tells the two apart. The 21 Nov objection to "the quarks commit by turns" was aimed at landings that name a quark; with the quark unrecorded it does not apply. So the running-lights choice and "3 commitments, ⅓ of the clock" can be read as one picture, provided "a third of the clock" means a statistical share of the whole's beats, not a quark's own rate.
+That is the same as sending each beat to quark k with chance ⅓ and drawing its place from that quark's share of the density, with which quark it went to recorded nowhere. Nothing tells the two apart. The 21 Nov objection to "the quarks commit by turns" was aimed at landings that name a quark; with the quark unrecorded it does not apply. So the running-lights choice and "3 commitments, ⅓ of the clock" can be read as one picture, provided "a third of the clock" means a statistical share of the whole's beats, not a quark's own rate.
 
 Read further, as a mass, it would clash with C9 (the quarks have no commitment of their own) and with P9 (a rate belongs to a particle). If a quark's share of the whole's energy is taken as M_p/3 ≈ 313 MeV and used as the mass in its moment, then with charges +⅔ and −⅓ (input, waiting on the kind label), the step's g = 2 and the quark model's arrangement of spins (imported):
 
