@@ -1,0 +1,10 @@
+sigma=0.18 GeV^2 alpha_s=0.3: B=0.42 GeV/fm^3 (B^1/4=238 MeV), tube radius 0.59 fm
+sigma=0.18 GeV^2 alpha_s=0.5: B=0.25 GeV/fm^3 (B^1/4=210 MeV), tube radius 0.76 fm
+sigma=0.19 GeV^2 alpha_s=0.3: B=0.47 GeV/fm^3 (B^1/4=245 MeV), tube radius 0.57 fm
+sigma=0.19 GeV^2 alpha_s=0.5: B=0.28 GeV/fm^3 (B^1/4=215 MeV), tube radius 0.74 fm
+vacuum (gluon background, SVZ): (9/32)*0.012 = 0.44 GeV/fm^3 (fourth root 241 MeV)
+quark-mass part (GMOR): f_pi^2 m_pi^2 = 0.021 GeV/fm^3
+bag fits: B^1/4=145 MeV -> 0.058 GeV/fm^3
+bag fits: B^1/4=200 MeV -> 0.208 GeV/fm^3
+bag fits: B^1/4=235 MeV -> 0.397 GeV/fm^3
+one quantum per grain cube: 4.1 GeV/fm^3
