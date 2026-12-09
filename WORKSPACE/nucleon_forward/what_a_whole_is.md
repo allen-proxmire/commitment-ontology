@@ -28,20 +28,22 @@ Scope: the rule is for coloured parts only. A colourless particle (an electron, 
 |---|---|---|---|
 | A nucleon at rest | yes; the pairs that come and go inside sit in the same flux and are not sets of their own | yes | one whole |
 | A struck nucleon | yes, one connected fence until a pair starts in it | yes: W τ/ħ of order tens for W of a few GeV and a first break after about 1 fm/c (at high W it breaks into several) | one whole until it breaks |
-| The hot soup, a collider's fireball | no: every quark's flux is screened by the medium and ends on no partners of its own; the fireball is neutral only as a total | (not reached) | patterns; nothing commits (as chosen 1 Dec), at every temperature |
+| The hot soup, a collider's fireball | no: every quark's flux is screened by the medium and ends on no partners of its own; the fireball is neutral only as a total | (not reached) | patterns; no light set commits (as chosen 1 Dec), at every temperature; heavy pairs below |
 | C7's first set, at the beginning's heat | no: released into a medium that screens | (not reached) | patterns until the crossover, where it binds (as C7 has it) |
 | A nucleus | each nucleon, yes; the nucleus as one set, no (no flux joins nucleon to nucleon) | yes | many wholes, bound |
 | A meson | yes, quark to antiquark | yes (the broad ones near the line) | one whole |
 | An entangled pair of photons | no coloured parts | not a question of wholes | one stock, two chains (as it stands) |
 | A whole of glue alone | yes, a closed unit | if its width is below about its mass | one whole |
-| A heavy pair (Υ, J/ψ) in the soup | yes while it is smaller than the screening length | yes, n of order a hundred | a whole, and it commits |
+| A heavy pair in the soup | yes while it is smaller than the screening length | Υ: n of order a hundred; J/ψ, surviving only just above the crossover, about 30 | a whole, and it commits |
 
-The last row is a consequence, not a standing statement: the rule has tightly bound heavy pairs commit inside the soup for as long as they survive it (lattice studies and the collider data on their stepwise melting have the Υ surviving well above the crossover). It does not clash with "nothing coloured commits" (the pair is neutral), but how_patterns_combine.md's "above about 150 MeV there are no hadrons" would read "no light hadrons". Light mesonic correlations just above the crossover sit near n ≈ 1.
+The last row is a consequence the standing text does not have, and it would need a ruling: the rule has tightly bound heavy pairs commit inside the soup for as long as they survive it (the Υ survives well above the crossover). It strains the 1 Dec wording, "the soup is patterns, nothing coloured commits" (the Υ is made of coloured parts, though neutral), and how_patterns_combine.md's "above about 150 MeV there are no hadrons" would have to read "no light hadrons". Light mesonic correlations just above the crossover sit near n ≈ 1.
+
+Untried: a neutron star's core. Quark matter there is screened, so the rule has nothing commit; but quark and hadron matter may pass into each other smoothly at high density, so the verdict could change with no transition. The temperature-only soup ruling does not cover it.
 
 ## What else it sorts
 
 - **Four-quark states.** A loosely bound pair of mesons has two sets whose flux closes on themselves: two wholes, bound. A compact four-quark state has one. States such as the X(3872) are probably mixtures; the rule gives no verdict for a mixture.
-- **A top quark.** Made with its partner in a colour-neutral pair (as in electron–positron collisions, or at threshold), the pair is a set of mass about 2m_t living about ħ/2Γ_t: n ≈ 345/2.8 ≈ 120; it commits as a whole about a hundred times though no hadron forms, and the top itself never commits. At hadron colliders the pair is mostly made coloured, and its flux ends on other partons: the set is then larger; a single top has no partner of its own.
+- **A top quark.** Made with its partner in a colour-neutral pair (as in electron–positron collisions, or at threshold), the pair is a set of mass at least 2m_t (√s above threshold) and commits as a whole though no hadron forms; the top itself never commits. When the tops decay (t → bW) the flux carries on with the b b̄, so the set outlives the tops: n is at least 345/2.8 ≈ 120. At hadron colliders the pair is mostly made coloured, and its flux ends on other partons: the set is then larger; a single top has no partner of its own.
 - **The broad mesons.** The f₀(500) and K₀*(700), at n ≈ 1, sit on the rule's line.
 
 ## Where it is weak
@@ -53,4 +55,4 @@ The last row is a consequence, not a standing statement: the rule has tightly bo
 
 ## Grade
 
-Candidate, not taken: a whole is a set of fenced patterns whose flux closes on its own parts, unscreened, for at least about a repeat. It would replace "one coordinated state" (no rule) with the fence read as a test plus the count of repeats; it gives the standing verdicts in the cases tried and one new consequence (a heavy pair commits inside the soup). A first form, by neutral count, failed and is kept above.
+Candidate, not taken: a whole is a set of fenced patterns whose flux closes on its own parts, unscreened, for at least about a repeat. It would replace "one coordinated state" (no rule) with the fence read as a test plus the count of repeats; in the cases tried it gives the standing verdicts for light sets and one consequence that would need a ruling (a heavy pair commits inside the soup), and leaves dense quark matter untried. A first form, by neutral count, failed and is kept above.
