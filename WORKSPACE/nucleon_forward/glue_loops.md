@@ -28,7 +28,7 @@ There is no clean experimental glueball (the lightest ones mix with mesons); the
 
 m(0⁺⁺)/√σ ≈ 3.3, m(2⁺⁺)/√σ ≈ 4.8
 
-(Lucini, Teper and Wenger, quoted in arXiv:0801.1113), and SU(3)'s are close to these. The smallest loop's 3√σ and four grains' 4√σ sit below the lightest two, by 10 to 20% (wider against SU(3)'s, about 3.55 and 4.9). The size is right. It is not a test: any closed-tube picture with a tension gives masses of a few √σ (the flux-tube model of Isgur and Paton, 1985, is the standard one), and the grain count says nothing yet about spin or parity.
+(Lucini, Teper and Wenger, quoted in arXiv:0801.1113), and SU(3)'s are close to these. The smallest loop's 3√σ and four grains' 4√σ sit below the lightest two, by 10 to 20% (wider against SU(3)'s, 3.41 and 4.89). The size is right. It is not a test: any closed-tube picture with a tension gives masses of a few √σ (the flux-tube model of Isgur and Paton, 1985, is the standard one), and the grain count says nothing yet about spin or parity.
 
 ## What it would cost and pay
 
