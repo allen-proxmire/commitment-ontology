@@ -1,4 +1,6 @@
-# What a whole is (desk; no ruling)
+# What a whole is (desk)
+
+*Taken 9 Dec 2026 (chosen, candidate), with the heavy-pair consequence: entered in the appendix (C9, C7, C10) and NUCLEUS. The note is as worked before it was taken.*
 
 **Asked.** Today's choices lean on "a whole": where its commitment lands, what feeds its flux, when it commits. The 23 Nov reason the hot soup is not one whole was that it is "not one coordinated state", which has no rule. What makes a set of coloured parts one whole with one clock?
 

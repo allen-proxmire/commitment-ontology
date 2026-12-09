@@ -1,4 +1,6 @@
-# A struck whole: what keeps time between the hit and the hadrons (desk; no ruling)
+# A struck whole: what keeps time between the hit and the hadrons (desk)
+
+*9 Dec 2026: a whole breaking in two was added to C7's and C10's starts, and what a whole is was taken (chosen, candidate; what_a_whole_is.md). The note is as worked before.*
 
 **Asked.** A probe strikes one quark of a nucleon hard. The quark flies off, the fence stretches and breaks, and new hadrons form. Between the hit and the hadrons, what commits, and where?
 

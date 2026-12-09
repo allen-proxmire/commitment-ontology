@@ -9,6 +9,7 @@ A handoff. Start here, not from the standard theory: the method is forward, from
 3. **Displacement.** Fenced patterns displace the vacuum's settled colour background from the region they fill; the vacuum presses back with B. With 2: inside the bag the flux spreads (Coulomb-like); stretched, it is squeezed to a tube, E = σL, σ = √(8πα_sC_FB), radius R = 2√(α_sC_F)·a, a = √(ħc/σ).
 4. **Fenced pattern** (a name): a pattern on the matching's relations that a whole feeds, so it stays with that whole. A whole's quarks; the parts of a whole of glue alone.
 5. **A whole of glue alone commits.** A closed unit of flux with no quarks is colour-neutral with a mass and repeats at that mass's rate; C7's and C10's starts gained it.
+6. **What a whole is.** Among coloured parts, a set of fenced patterns whose flux closes on its own parts, unscreened, for about a repeat (n = Mτ/ħ ≳ 1). In the soup no light set commits; a heavy pair (Υ) does. A whole breaks in two once a pair starts in its fence (C7, C10).
 
 ## Readings
 
