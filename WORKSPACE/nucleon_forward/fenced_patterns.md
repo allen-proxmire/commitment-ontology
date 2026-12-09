@@ -38,4 +38,21 @@ The pressure the fence needs at α_s = 0.3 to 0.5 (1) and the energy of the patt
 
 ## Grade
 
-The name: chosen, candidate (a definition under P9 and C9). The displacement rule: shape, on the table, not taken; the fence's needed pressure and the vacuum's energy agree within a factor of two, given α_s = 0.3 to 0.5.
+The name: chosen, candidate (a definition under P9 and C9). The displacement rule: taken 9 Dec 2026 (chosen, candidate), entered in the appendix (C9) and NUCLEUS; the fence's needed pressure and the vacuum's energy agree within a factor of two, given α_s = 0.3 to 0.5.
+
+## With displacement taken: the short range (desk)
+
+The earlier candidate, "below a grain the matching rides on vacuum-fed relations" (short_range_and_conforms.md), does not sit with displacement as worded: inside the region fenced patterns fill, the vacuum's colour background is displaced. (That background is not P7a's feed; what feeds the matching's relations inside the bag is open: the fence has the whole feed them.) Restated with displacement, as a reading:
+
+- **inside the bag** nothing presses on the field, so it spreads: Coulomb-like, −kα_sħc/r (the bag model's own premise);
+- **pulled apart**, the vacuum's pressure squeezes the region to a tube, which is the fence: σ = √(8πα_sC_FB).
+
+So the two ranges are the bag's inside and the bag stretched, and the "two feeds" wording is set down. σ stays the input; the relation is a check on the B it needs against the background's energy (an upper size). The grain and the tube are two descriptions of one width: the grain a = √(ħc/σ) ≈ 0.45 fm against a tube radius of 0.6 to 0.8 fm at α_s = 0.3 to 0.5. The same order, not equal; which is the fence's width is open. The fence starting at the grain's edge stays on the table.
+
+## Does a loop of glue commit? (desk; no ruling)
+
+- **For.** C9 has "the smallest whole that is colour-neutral and has a mass" commit at its mass's rate; a loop is neutral and has a mass (at least 3√σ). And loops mix with quark–antiquark mesons of the same spin and parity (in models the scalar mesons near 1.5 to 1.7 GeV are read as such mixtures; no glueball is established); a meson commits as a whole (C9), and a state that is part committing whole and part not would have no rate. That shows the mixed state commits; a pure loop, if there is one, by C9's wording.
+- **What it costs.** C10 lists how a particle starts (binding patterns that carry a count, a pair, the trading, a carried dark particle's first renewal). A loop carries no count and is no pair, so the list would gain "a closed fence". Where its commitment lands needs parts: the fence's quanta would then be fenced patterns (open above), and the place drawn from their density.
+- **Against.** C9 speaks of coloured patterns (quarks) whose whole commits, and C10's list of starts has no place for a loop.
+
+Grade: candidate reading (a loop commits as a whole, by C9 as written and by mixing), not taken; it would add one start to C10 and settle the fence's quanta as fenced patterns.

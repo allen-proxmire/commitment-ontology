@@ -34,7 +34,7 @@ Below that, the legs hold less than a quantum and there is no Y. What the short 
 | Quark and antiquark make mesons; two quarks never neutral | matched, given C9 | C9's colour combinations |
 | No free quark | allowed | the fence (posit on the table): linear cost; C9 names confinement |
 | Linear potential, tension about 0.9 to 1 GeV/fm | shape; value input | the fence, E = σL |
-| Y at large range, near the triangle at short range | Y allowed; short range silent | the fence's Y (half quanta excluded); where it sets in, d ≈ 0.8 fm, a reading (above) |
+| Y at large range, near the triangle at short range | Y allowed; short range a reading since (fenced_patterns.md) | the fence's Y (half quanta excluded); where it sets in, d ≈ 0.8 fm, a reading (above) |
 | The string breaks into hadrons | allowed | the fence, step 3; run C16d in one dimension |
 | About 99% of the nucleon's mass is not the quarks' own | allowed | C4 (mass is the repeat rate) with run C10 (confined transit weighs); the shares are lattice QCD's |
 | The nucleon's size, about 0.84 fm | borrowed | lattice QCD by identification (the grain a ≈ 0.45 fm is not the size) |
