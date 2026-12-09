@@ -1,0 +1,5 @@
+hop bound: l=2.4e-16 fm  capacity/place=5.43e+14 GeV  proton/place=5.21e-48 GeV  ratio=9.6e-63
+hop candidate: l=1.0e-17 fm  capacity/place=1.30e+16 GeV  proton/place=3.77e-52 GeV  ratio=2.9e-68
+proton: c/omega=0.210 fm  radius=0.8409 fm  radius/reach=4.00
+pion+: c/omega=1.414 fm  radius=0.659 fm  radius/reach=0.47
+kaon+: c/omega=0.400 fm  radius=0.56 fm  radius/reach=1.40
