@@ -56,7 +56,7 @@ Below that, the legs hold less than a quantum and there is no Y. What the short 
 
 ## Reading the table
 
-Counted: 2 matched (both matched to the rules: mesons and baryons given C9, the hot soup), 5 allowed, 1 input (the colour count), 7 borrowed, 3 posited, 4 silent, 2 shape, and one row split (the Y allowed, the short range silent).
+Counted: 2 matched (both matched to the rules: mesons and baryons given C9, the hot soup), 4 allowed, 1 input (the colour count), 7 borrowed, 3 posited (one of them the spins, also borrowed), 4 silent, 2 shape, and one row split (the Y allowed, the short range silent).
 
 What the forward work added: the bag as a field (F1), its form (F2), confinement's shape (the fence), where a Y can set in (the fence's grain), and where the whole's commitment lands (T1). What it did not add: any number not already put in. The fence carries the most: with it, no free quark, the linear potential, the Y and string breaking each have a form in CO's terms.
 
