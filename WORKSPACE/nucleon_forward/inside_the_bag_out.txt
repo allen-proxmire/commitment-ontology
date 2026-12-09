@@ -1,0 +1,7 @@
+alpha_s=0.19: A/a^2=3.183 (g^2 C_F=3.183), R=0.47 fm, a=0.47 fm, R/a=1.01 (2 sqrt(alpha_s C_F)=1.01), field share 0.50, volume share 0.50
+alpha_s=0.3: A/a^2=5.027 (g^2 C_F=5.027), R=0.59 fm, a=0.47 fm, R/a=1.26 (2 sqrt(alpha_s C_F)=1.26), field share 0.50, volume share 0.50
+alpha_s=0.5: A/a^2=8.378 (g^2 C_F=8.378), R=0.76 fm, a=0.47 fm, R/a=1.63 (2 sqrt(alpha_s C_F)=1.63), field share 0.50, volume share 0.50
+R = a at alpha_s = 0.1875
+alpha_s=0.19: ring no smaller than its tube: circumference >= 2 pi R = 6.3 grains
+alpha_s=0.3: ring no smaller than its tube: circumference >= 2 pi R = 7.9 grains
+alpha_s=0.5: ring no smaller than its tube: circumference >= 2 pi R = 10.3 grains
