@@ -1,0 +1,7 @@
+share of legs shorter than a/2 at beta=0.45 fm, a=0.47 fm: 0.31
+sigma=0.9 alpha_s=0.0: baryon total-cut 1.646 (1.45x) per-leg 1.747 (1.54x); meson 0.945 (1.53x); ratio total 1.74, per-leg 1.85
+sigma=0.9 alpha_s=0.3: baryon total-cut 1.443 (1.27x) per-leg 1.548 (1.36x); meson 0.810 (1.31x); ratio total 1.78, per-leg 1.91
+sigma=0.9 alpha_s=0.5: baryon total-cut 1.297 (1.14x) per-leg 1.404 (1.24x); meson 0.711 (1.16x); ratio total 1.82, per-leg 1.97
+sigma=0.96 alpha_s=0.0: baryon total-cut 1.700 (1.50x) per-leg 1.804 (1.59x); meson 0.976 (1.59x); ratio total 1.74, per-leg 1.85
+sigma=0.96 alpha_s=0.3: baryon total-cut 1.491 (1.31x) per-leg 1.599 (1.41x); meson 0.836 (1.36x); ratio total 1.78, per-leg 1.91
+sigma=0.96 alpha_s=0.5: baryon total-cut 1.340 (1.18x) per-leg 1.451 (1.28x); meson 0.735 (1.19x); ratio total 1.82, per-leg 1.97

@@ -1,0 +1,8 @@
+targets (spin-weighted): baryon 1.134, meson 0.616, ratio 1.84
+sigma=0.9 GeV/fm (sigma*a=0.421 GeV) alpha_s=0.0: baryon 1.639 (1.44x), meson 0.924 (1.50x), ratio 1.77
+sigma=0.9 GeV/fm (sigma*a=0.421 GeV) alpha_s=0.3: baryon 1.433 (1.26x), meson 0.782 (1.27x), ratio 1.83
+sigma=0.9 GeV/fm (sigma*a=0.421 GeV) alpha_s=0.5: baryon 1.283 (1.13x), meson 0.677 (1.10x), ratio 1.89
+sigma=0.96 GeV/fm (sigma*a=0.435 GeV) alpha_s=0.0: baryon 1.693 (1.49x), meson 0.954 (1.55x), ratio 1.77
+sigma=0.96 GeV/fm (sigma*a=0.435 GeV) alpha_s=0.3: baryon 1.480 (1.30x), meson 0.808 (1.31x), ratio 1.83
+sigma=0.96 GeV/fm (sigma*a=0.435 GeV) alpha_s=0.5: baryon 1.325 (1.17x), meson 0.699 (1.14x), ratio 1.89
+one quantum per grain cube: 4.10 GeV/fm^3; bag model B: 0.058 GeV/fm^3; ratio 71
