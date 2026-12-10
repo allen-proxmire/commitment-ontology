@@ -65,3 +65,21 @@ Work in [`WORKSPACE/`](../WORKSPACE/README.md), runs D2–D9.
 - *Capacity and admissibility.* Lattice constructions of one-handed matter hold only for fields below a cap at the grid scale; capacity (P2) is a cap of the same form, but on the sizes available it allows fields about ten times stronger than the proven bounds (reading, candidate; written under the earlier P2; [`capacity_admissibility.md`](../WORKSPACE/capacity_admissibility.md)).
 - *The contact the mirrors would need* (run D9). Capacity (P2), CO's one many-pattern contact, cannot gap them: it weighs only how much is at a place, so it keeps the count, which is anomalous with the weak SU(2) (4 per generation). The contact must break B + L and may keep B − L, of the proton-decay kind (Q Q Q L). That is the trading's own contact. Read on the ring, the trading is spectral flow: a unit change of the kind field's winding moves one Q Q Q L per generation from one wall to the other, the ring's total count kept (as run B6 shows for charge). It has the right quantum numbers, but it acts across the walls (what one wall gains the other loses), so it cannot gap the mirrors at any strength; its rate is the field's own (about 10⁻⁶ T per particle in the hot era, suppressed by about 10⁻¹⁶³ today). Reading, candidate ([`mirror_contact.md`](../WORKSPACE/mirror_contact.md), [`the_trading.md`](../WORKSPACE/the_trading.md)).
 - *Checked, not taken.* The Gioia–Thorngren doublet charges (run D4) sit on the step but give a particle–hole SU(2) with fermion number as its diagonal generator, not the weak SU(2). A chiral gauge measure (Craig's) has no route to a real-time step yet: the Euclidean bridge from walls to overlap does not apply there (run D2), and no lattice Hamiltonian has such a measure ([`chiral_lattice.md`](../WORKSPACE/chiral_lattice.md)).
+
+## Worked forward: three fates of one form (10 Dec 2026, desk; reading)
+
+Work in [`WORKSPACE/weak_forward/`](../WORKSPACE/weak_forward/weak_forward.md), started from what CO says happens (a beat, a pattern on the step), not from the standard machinery.
+
+- *A change of kind is a passing, not a making* (candidate, not taken). A renewal resolves nothing of kind, as it resolves nothing of place: kaons and B mesons pass between kinds coherently over 10¹³ beats or more, neutrinos over kilometres, and a beat that settled kind every ħ/Mc² would make decays at least (M/Q)⁵ ≈ 2 × 10¹⁴ too fast and lose the sharp β endpoint. A change is settled only at an engagement. For oscillations this rests on an extended reading (one count, a phase per kind); for decays on a further candidate (a renewal names only what is common to every branch: the baryon's chain goes on, the leptons' start at the engagement), not taken. An ordinary decay is not C7's trading (that is the hot era's, of baryons and leptons together).
+- *What changes kind* is the kind label's matching on the relations, the form a force felt by one label alone takes (the same reasoning as for colour, candidate).
+- *Three forces of one form, three fates*, by what the vacuum's settled background does to each label's flux:
+
+| Label | The vacuum | Result |
+|---|---|---|
+| charge | nothing presses on the flux | it spreads: long range |
+| colour | the colour background is displaced and presses back (C9) | squeezed to a tube: confinement |
+| kind | a background carrying the kind label soaks the flux up | it dies out within ħ/M_W c ≈ 2.5 × 10⁻¹⁸ m: short range, heavy carriers |
+
+  The last two are limits of one thing, continuously connected (Fradkin and Shenker 1979, for a background in the fundamental representation, which the weak one is). The "direction at each place" (What the direction belongs to, above) then has a third reading beside its two: the vacuum's settled kind background, the sibling of colour's displacement. It strains the premise that what sits on places acts on every energy alike. In the standard theory the background is an elementary field, and data so far fit that; one made of patterns would have to give a light scalar at 125 GeV, and versions copied from QCD are excluded. QCD's own quark condensate carries the kind label too but would give the carriers only about 30 MeV. No ruling.
+- *Not given:* the hand, the background's size, the coupling, the generations.
+

@@ -24,7 +24,7 @@ Two switchings, kept apart: a proton and a neutron in a nucleus swapping identit
 
 - *(a) as a kind-resolving beat is out.* A neutron's beats come every ħ/Mc² = 7.0 × 10⁻²⁵ s; the decay's own time is ħ/Q = 5.1 × 10⁻²² s (Q = 1.293 MeV), 727 times longer. Settling kind that often opens an energy window of about Mc², and the weak phase space keeps rising above Q, so decays would come faster by at least (M/Q)⁵ ≈ 2 × 10¹⁴ (the anti-Zeno case), with electrons far above Q. Seen instead: a sharp electron endpoint at Q, and rates that follow the phase space (about Q⁵ at large Q, Sargent's rule).
 - *(a) with energy kept at each beat is (b) in other words.* A beat that keeps energy cannot tell "changed or not" faster than ħ/Q; it then amounts to a fixed share Γ/M of beats, exactly exponential, and nothing tells it from (b).
-- *The direct evidence is oscillation.* Neutral kaons, B mesons and neutrinos pass between kinds coherently over some 10¹⁵ beats or more. A neutrino of one flavour is three masses, so three rates, and they stay in step for kilometres. If renewals marked kind or mass, these would not oscillate. This is evidence of the same form as the sodium clusters for place: interference.
+- *The direct evidence is oscillation.* Neutral kaons and B mesons pass between kinds coherently over some 10¹³ beats or more (a kaon makes about 7 × 10¹³ in a K_S lifetime). Neutrinos do so over kilometres (few beats, about 13 a kilometre at 1 MeV, but three rates that would part). A neutrino of one flavour is three masses, so three rates, and they stay in step for kilometres. If renewals marked kind or mass, these would not oscillate. This is evidence of the same form as the sodium clusters for place: interference.
 
 So the standard account's own position (a mass's phase is not a measurement) is what CO's C10 already says of place, extended to kind. Grade: candidate; needed, on the oscillations, if taken.
 
@@ -68,9 +68,58 @@ For the muon Γ/m = (G_F m²)²/192π³ = 2.8 × 10⁻¹⁸, the standard rate r
 | The term in the step that changes kind | a turn of the internal state that takes down to up and makes an electron and an antineutrino: a second kind of flip. The step has one flip (the mass term) and nothing that changes kind |
 | Its strength and reach | a scale: √G_F ħc ≈ 6.7 × 10⁻¹⁹ m, some 10¹² hops or more. Not a hop-scale contact; an input (the 246 GeV size, or the carriers' mass) |
 | One hand only | nothing in CO picks a hand. The step treats both hands alike; a field on one hand does not stand on the lattice (weak_interaction.md) |
-| How the new chains start | an entry in C10's and C7's starts: "by a change of kind in the step, resolved at an engagement" |
+| How the new chains start | §4a: a renewal names only what is common to every branch; a chain there in every branch goes on, the others start at the engagement (candidate, not taken) |
 | Three generations, the mixing | silence |
 | What a renewal's record marks across unresolved kinds | reading for oscillations (two or three phases, one count, the count's rate the weighted mean); open for a decay (F1) |
+
+## 4a. How new chains start (desk; candidate, not taken)
+
+**The gap.** F1 needs "one count" across a neutron and a proton with an electron and an antineutrino. The same gap sits under two other starts: a pair made by light (C6), and a whole breaking in two once a pair starts in its fence (C9, 9 Dec). All three are passings in the step, unresolved until an engagement.
+
+**Three clauses the rules already have, and what they share.**
+- A renewal's place is drawn afresh and its dent **marks no way** (C10; needed, matter interference).
+- A whole's commitment is one event at one place, **naming no quark** (C9; chosen, candidate).
+- A clock in two branches has two phases and **one count** (time_in_the_lab.md; reading).
+
+Each says the same thing of a different unresolved thing: the way, the part, the branch.
+
+**The candidate.** *A renewal is an event at a place and names only what is common to every branch.* Branches are the energy-keeping outcomes an engagement could resolve (a passing admixture that keeps no energy of its own, such as light's cloud of pairs, is not a branch). So:
+
+- **A chain that is there in every branch goes on through the change, its kind unresolved.** In n → p e ν̄ the baryon is in both branches: one chain, one count, neutron-or-proton, as a kaon is K_S-or-K_L. The count it carries (B = 1) never leaves it.
+- **A chain that is there in only some branches waits.** The electron's and the antineutrino's chains start at the engagement that settles the change (each end in its own past cone, as for an entangled pair). Until then their beats are among the unresolved state's unnamed events.
+- **Rate.** The unresolved state's events come at the weighted mean of its branches' total ticking,
+
+  ω = Σ_b p_b Σ_{i in b} m_i²c⁴/(ħE_i)
+
+  for free parts (each ticking at ω₀mc²/E, C10; a bound part at mc²⟨1/γ⟩), p_b the branch's weight. The formula is a sum, so it cannot tell one count from several: what it fixes is the total.
+- **Landing.** By the density weighted by rate, ρ(x) ∝ Σ_b p_b Σ_i (m_i²c⁴/ħE_i) ρ_{b,i}(x), so that record lands where the ticking is (a light antineutrino takes almost none of it). C9's equal thirds is the case of parts with no rates of their own.
+
+**Cases.**
+
+| Case | Common to every branch | What the candidate gives |
+|---|---|---|
+| One particle at two heights | the particle | one count at the weighted mean; the standing reading |
+| One particle in two energies | the particle | the same, with m²c⁴/ħE_b |
+| A neutrino | the neutrino (three masses) | one count at Σ p_b m_b²c⁴/ħE; three phases; oscillates |
+| A neutral kaon | the kaon (K_S, K_L; Δm = 3.5 × 10⁻⁶ eV) | one count; counts of their own would part by one after ħ/Δm = 1.9 × 10⁻¹⁰ s, about two K_S lifetimes, inside the 13 lifetimes of one full oscillation |
+| A neutron's decay | the baryon | the baryon's chain goes on, neutron-or-proton; the leptons' chains wait for an engagement |
+| A pair made by light | nothing that renews (light does not) | the pair's chains start at an engagement; there is no old chain |
+| A whole breaking in two | the count's carrier (the baryon), if one piece is a baryon | that chain goes on; the other piece's chain waits (W = Σ m²/E + Σ pv gives each branch's rate) |
+| An entangled pair | both particles | two chains throughout, one joint law: unchanged; for identical particles, one count at the summed rate, unlabelled |
+
+**What it would change.**
+- C10's first clause, "a particle is a chain of commitments": a decay product never engaged has, on this candidate, no chain of its own yet; its beats are unnamed. Either "particle" is kept for what an engagement has resolved, or the clause is reworded. C1's "adds one to its count n" likewise.
+- C1 lists "the start of a pair" among single-event commitments. Here a pair's start is a passing. Nothing in the rules depends on its being an event: C6 keeps the count in the step, and the record already has "pair-making is walk dynamics" (NUCLEUS record); whether it keeps record is marked not settled (how_patterns_combine.md).
+- The 9 Dec start "a whole breaking in two once a pair starts in its fence" would read "settled at an engagement".
+- C10's and C7's starts would gain "by a change of kind in the step (the weak interaction's; the term a shape)".
+- Gravity's source (C8) is untouched: record lands either way, by rate.
+
+**Where it is weak.**
+- The weighted mean across unequal masses and across branches with different numbers of parts extends a reading made for one mass at two heights to first order; nothing derives it.
+- Nothing measures a count (only phases are read), so the rate formula has no test of its own. What is testable is the negative: no branch keeps a count of its own.
+- For a pair's start the evidence is thinner than for kind: no oscillation speaks to it.
+
+Grade: candidate, not taken. One sentence covering C10's "marks no way" (needed), C9's "naming no quark" (chosen, candidate), the one count of a clock in two branches (reading) and a renewal resolving nothing of kind (needed if taken, on the oscillations); the rate, the landing and the waiting chains are choices.
 
 ## 5. What in the step could change kind (desk; reading)
 
@@ -98,4 +147,4 @@ One background of patterns that carries the kind label is already there: QCD's q
 
 ## Grade
 
-Candidate (needed, on the oscillations, if taken): a renewal resolves nothing of kind, so a change of kind is a passing and is settled only at an engagement (F1, F2); its condition is met for oscillations on an extended reading (two or three phases, one count, the count's rate the weighted mean) and open for decays, which wait on how new chains start. Also a reading: the kind label's matching on the relations as what changes kind, and the vacuum's kind background as what makes it short-ranged, the sibling of colour's displacement (§5). Further readings: the neutron–proton difference as two terms in the step (F4); the neutrino between the dark particle and the electron (F5). Silences named: the kind-changing term, its scale, the hand, the starts. Nothing here gives a number.
+Candidate (needed, on the oscillations, if taken): a renewal resolves nothing of kind, so a change of kind is a passing and is settled only at an engagement (F1, F2); its condition is met for oscillations on an extended reading (two or three phases, one count, the count's rate the weighted mean); for decays it rests on §4a's candidate (the baryon's chain goes on, the leptons' wait), not taken. Also a reading: the kind label's matching on the relations as what changes kind, and the vacuum's kind background as what makes it short-ranged, the sibling of colour's displacement (§5). Further readings: the neutron–proton difference as two terms in the step (F4); the neutrino between the dark particle and the electron (F5). Silences named: the kind-changing term, its scale, the hand, the starts. Nothing here gives a number.
