@@ -4,26 +4,14 @@ CO is an ontology with two primitives, possibility and commitment.
 - *Possibility* sits at places on a network and moves between related places; it is never made or lost in passing.
 - A *commitment* is an irreversible event that engages possibility.
 Two things are built from them. A *pattern* is possibility organised in a shape that moves and has not committed; it engages nothing and renews nothing. A *particle* is a chain of commitments, each at a place, moving between them and renewing while fed.
-Time is the count of commitments, matter is what keeps re-committing, and gravity is the pull toward where commitments run slow. From these it reaches gravity and, largely by identification with known constructions, quantum mechanics up to 1930 for a fixed number of particles (pair creation by identification, candidate).
 
-**Where it starts.** Two plain observations: things happen, and time goes forward. CO asks for the least that must exist for both to hold.
+Time is the count of commitments, matter is what keeps re-committing, and gravity is the pull toward where commitments run slow. The theory also reaches, largely by identification with known constructions, early-era quantum mechanics for a fixed number of particles (pair creation by identification, candidate).
 
-```mermaid
-flowchart TD
-    A["Observe<br/>things happen; time goes forward"] --> B["Ask<br/>what is the least needed?"]
-    B --> C["Two primitives<br/>possibility and commitment"]
-    C --> D["Build<br/>places, patterns, particles, clocks"]
-    D --> E["Average<br/>known physics is the summary"]
-    E --> F["Test the edge<br/>where the summary gets it wrong"]
-```
-
-**What it says of the known theories.** They are not wrong; they are summaries. Passing is reversible; making is one-way. Possibility passes between places by a step that runs as well backwards as forwards; record is made and stays, and places are made and stay. General relativity and quantum mechanics describe the passing and keep, of the making, a smooth time parameter. The count, the order and the record are what that parameter leaves out (reading: no run yet without a common tick). A finer picture has to show where the summary gets it wrong, or has nothing to say. CO's places are listed under How it could fail, below.
-
-The network is computed on as a cubic lattice. The lattice is a stand-in for the web of relations, the simplest web to compute on; what needs the lattice itself is listed in [`ONE_PAGE.md`](ONE_PAGE.md).
+**Where it starts.** Two plain observations: things happen, and time goes forward. CO asks for the least that must exist for both to hold and arrives at its two primitives. 
 
 GR has no global now; QM has no event. CO takes both as primitives, which places it among event theories (Haag's programme, Blanchard–Jadczyk) rather than collapse models.
 
-It is incomplete, and says where.
+The network is computed on as a cubic lattice. The lattice is a stand-in for the web of relations, the simplest web to compute on; what needs the lattice itself is listed in [`ONE_PAGE.md`](ONE_PAGE.md).
 
 **What goes in.**
 - The two primitives and their qualities, P1–P9 and C1–C10, each posited or candidate ([`TECHNICAL_APPENDIX.md`](TECHNICAL_APPENDIX.md)).
@@ -41,6 +29,8 @@ It is incomplete, and says where.
 - *Dark matter* (shape, [`OPEN_DIRECTIONS_notes/dark_matter.md`](OPEN_DIRECTIONS_notes/dark_matter.md)): a particle that renews with no channel, permitted, not predicted; given CO's present inventory a fermion, so, if the shape holds, not ultralight (m ≥ 0.13 keV).
 - *Not yet in:* the weak interaction as a built rule (a change of kind is a passing settled at an engagement, chosen, candidate; its form a reading, [`weak_interaction.md`](OPEN_DIRECTIONS_notes/weak_interaction.md); its hand, scale and coupling inputs), three generations.
 
+**What it says of the known theories.** They are not wrong; they are summaries. Passing is reversible; making is one-way. Possibility passes between places by a step that runs as well backwards as forwards; record is made and stays, and places are made and stay. General relativity and quantum mechanics describe the passing and keep, of the making, a smooth time parameter. The count, the order and the record are what that parameter leaves out (reading: no run yet without a common tick). A finer picture has to show where the summary gets it wrong, or has nothing to say. CO's places are listed under How it could fail, below.
+
 **How it could fail.**
 - *Gravity that entangles.* CO's gravity follows what a body engages, not its unresolved state (chosen, candidate), so two masses entangled through gravity alone would falsify it.
 - *A stopping number that isn't universal.* Measurement completes at N quanta, the same N in every system. Present data: N ≳ 50 ([the test](TESTS_FOR_EXPERIMENTERS/stopping_number_echo.md)).
@@ -51,7 +41,7 @@ Notes for the experiments that could check these: [`TESTS_FOR_EXPERIMENTERS/`](T
 
 **The documents.** [`CO_PLAIN_LANGUAGE.md`](CO_INTRO_PLAIN_LANGUAGE/CO_PLAIN_LANGUAGE.md): the theory in plain language. [`ONE_PAGE.md`](ONE_PAGE.md): everything that goes in and comes out, with grades, constants and bounds. [`TECHNICAL_APPENDIX.md`](TECHNICAL_APPENDIX.md): the rules as equations. [`OPEN_DIRECTIONS.md`](OPEN_DIRECTIONS_notes/OPEN_DIRECTIONS.md): what is open. [`RECORD_OF_METHOD/`](RECORD_OF_METHOD/): every route tried, with the runs.
 
-It asks to be judged as an ontology without a measurement dynamics is judged, the standard applied to Haag's programme and to the interpretations: internal consistency, economy of assumptions, recovery of what is known, and, where possible, a difference that can be tested.
+It is incomplete, and says where. It asks to be judged as an ontology without a measurement dynamics is judged, the standard applied to Haag's programme and to the interpretations: internal consistency, economy of assumptions, recovery of what is known, and, where possible, a difference that can be tested.
 
 The intent is that it resonates as a logical story of how the universe operates, and for others to advance the ideas if possible.
 
