@@ -1,4 +1,6 @@
-# The weak interaction, worked forward (desk; no ruling)
+# The weak interaction, worked forward (desk)
+
+*Taken 10 Dec 2026 (chosen, candidate): a renewal names only what is common to every branch, and with it a renewal resolves nothing of kind (§4a, F1); entered in the appendix (C10, C1, C7), NUCLEUS and OPEN_DIRECTIONS. The note is as worked before.*
 
 **Asked.** Start from what CO says happens (a commitment, a beat, a pattern moving on the step) and ask what a decay is in those terms. Which rules already speak to a change of kind, what do they force, and where are they silent? The standard account is used at the end, to compare. Earlier notes started from the standard machinery ([`weak_interaction.md`](../../OPEN_DIRECTIONS_notes/weak_interaction.md)).
 
