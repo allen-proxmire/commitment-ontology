@@ -42,6 +42,17 @@ The last row is a consequence the standing text does not have, and it would need
 
 Untried: a neutron star's core. Quark matter there is screened, so the rule has nothing commit; but quark and hadron matter may pass into each other smoothly at high density, so the verdict could change with no transition. The temperature-only soup ruling does not cover it.
 
+## Does a heavy pair's committing in the soup leave a trace? (10 Dec 2026, desk)
+
+Asked whether "a heavy pair commits inside the soup, light sets do not" could be measured in heavy-ion collisions. On the rules as chosen (light only, chosen, candidate; N posited) it cannot:
+
+- A renewal names only what is common to every branch (C10) and changes no amplitude; engagements are the one trigger for the update (C8). The pair's survival, melting and regeneration are the step's, as in the standard account.
+- A fireball does emit light (direct photons and dileptons are measured), but one contact is not an engagement: C8 needs a chain of N ≳ 50 quanta through light. A purely electromagnetic contact takes of order ħ/(α²T) ≈ 10⁴ fm/c a particle at T = 0.3 GeV, and emission off a strongly scattered quark of order 300 fm/c, against a lifetime of about 10 fm/c. No chain reaches N inside; the light is in transit and the chains complete in the detector.
+- So by C10 the bound pair in a collider's fireball has no chain of its own: it is there in only some branches, and nothing settles them before the fireball flies apart; the unresolved state renews as one, at the weighted mean. "Commits inside the soup" holds where engagements have time to settle branches (the early universe's soup), not as a statement about a collision.
+- Gravity does not tell either: a pattern's draw reaches gravity's source with no engagement and no renewal (P9; needed for light), a particle's as engaged (C8), and the amounts are far below reach.
+
+So the statement is a reading of what keeps time, with no test of its own; no note is owed to TESTS_FOR_EXPERIMENTERS. More widely: a renewal, by rule, leaves nothing a laboratory can read; what shows of it is its mean rate, as gravity's source (candidate; [`time_in_the_lab.md`](../time_in_the_lab.md)). What CO can be tested on is the engagement side: of the four written tests, `stopping_number_echo.md` and `gravity_no_entanglement.md`; the other two (`photon_ceiling.md`, `neutrino_flavour.md`) test the lattice's step.
+
 ## What else it sorts
 
 - **Four-quark states.** A loosely bound pair of mesons has two sets whose flux closes on themselves: two wholes, bound. A compact four-quark state has one. States such as the X(3872) are probably mixtures; the rule gives no verdict for a mixture.
