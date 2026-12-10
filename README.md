@@ -39,7 +39,7 @@ It is incomplete, and says where.
 - *Matter* ([`MATTER.md`](PHYSICS/MATTER.md)): Dirac's equation and spin ½; helium, positronium and the 21 cm line at tree level; all by identification with standard constructions; pair creation (candidate).
 - *Nucleus* ([`NUCLEUS.md`](PHYSICS/NUCLEUS.md)): quarks as patterns in three colour states whose colour-neutral whole commits (chosen, candidate); confinement's shape from the fence (chosen, candidate: one whole unit of colour flux, fed by the whole and squeezed to a tube by the vacuum it displaces; its strength an input); the hadron masses by identification with lattice QCD (candidate; conditional on colour, the tunings and the quark masses; confinement numerical, not proved).
 - *Dark matter* (shape, [`OPEN_DIRECTIONS_notes/dark_matter.md`](OPEN_DIRECTIONS_notes/dark_matter.md)): a particle that renews with no channel, permitted, not predicted; given CO's present inventory a fermion, so, if the shape holds, not ultralight (m ≥ 0.13 keV).
-- *Not yet in:* the weak interaction, three generations.
+- *Not yet in:* the weak interaction as a built rule (a change of kind is a passing settled at an engagement, chosen, candidate; its form a reading, [`weak_interaction.md`](OPEN_DIRECTIONS_notes/weak_interaction.md); its hand, scale and coupling inputs), three generations.
 
 **How it could fail.**
 - *Gravity that entangles.* CO's gravity follows what a body engages, not its unresolved state (chosen, candidate), so two masses entangled through gravity alone would falsify it.

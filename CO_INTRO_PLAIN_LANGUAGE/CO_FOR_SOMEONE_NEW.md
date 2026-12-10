@@ -69,7 +69,7 @@ A measurement is when something finally happens. Picture news passed along a cha
 
 ## What it does not do yet
 
-No weak force (the one behind radioactivity). No reason for the three families of particles. Strong gravity in three dimensions is not yet run. It has no confirmed prediction that differs from standard physics.
+No weak force built (the one behind radioactivity): CO can say what a decay is in its terms, but the force's hand, reach and strength go in as measured. No reason for the three families of particles. Strong gravity in three dimensions is not yet run. It has no confirmed prediction that differs from standard physics.
 
 ## How it could be proved wrong
 
