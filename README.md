@@ -9,6 +9,7 @@ The provided texts introduce the Commitment Ontology (CO), a speculative theoret
 CO is an ontology with two primitives, possibility and commitment. 
 - *Possibility* sits at places on a network and moves between related places; it is never made or lost in passing.
 - A *commitment* is an irreversible event that engages possibility.
+
 Two things are built from them. A *pattern* is possibility organised in a shape that moves and has not committed; it engages nothing and renews nothing. A *particle* is a chain of commitments, each at a place, moving between them and renewing while fed.
 
 Time is the count of commitments, matter is what keeps re-committing, and gravity is the pull toward where commitments run slow. The theory also reaches, largely by identification with known constructions, early-era quantum mechanics for a fixed number of particles (pair creation by identification, candidate).
