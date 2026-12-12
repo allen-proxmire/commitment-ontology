@@ -2,7 +2,7 @@
 
 **Introduction**
 
-The provided texts introduce the Commitment Ontology (CO), a speculative theoretical framework that builds physics from two fundamental primitives: possibility that moves reversibly and commitment (irreversible events that leave a permanent record). By combining these principles with a discrete network stand-in and a few specific constants, the framework derives unidirectional time, mass, and the foundational rules of quantum mechanics such as the Born rule and Dirac equation. Furthermore, it recovers Newtonian gravity and Einstein's general relativity through a network-based approach where gravitational time dilation stems from commitments operating near constrained resources. While the model successfully matches numerous classical tests and standard physics constructions, it remains open, incomplete, and testable through specific empirical bounds involving high-energy photons, neutrinos, and gravitational entanglement.
+The provided texts introduce the Commitment Ontology (CO), a speculative theoretical framework that builds physics from two fundamental primitives: possibility that moves reversibly and commitment, the irreversible events that leave a permanent record. By combining these principles with a discrete network stand-in and a few specific constants, the framework derives unidirectional time, mass, and the foundational rules of quantum mechanics such as the Born rule and Dirac equation. Furthermore, it recovers Newtonian gravity and Einstein's general relativity through a network-based approach where gravitational time dilation stems from commitments operating near constrained resources. While the model successfully matches numerous classical tests and standard physics constructions, it remains open, incomplete, and testable through specific empirical bounds involving high-energy photons, neutrinos, and gravitational entanglement.
 
 **Possibility and Commitment**
 
@@ -18,7 +18,7 @@ Time is the count of commitments, matter is what keeps re-committing, and gravit
 
 **Where it starts.** Two plain observations: things happen, and time goes forward. CO asks for the least that must exist for both to hold and arrives at its two primitives. 
 
-GR has no global now; QM has no event. CO takes both as primitives, which places it among event theories (Haag's programme, Blanchard–Jadczyk) rather than collapse models.
+GR has no global now; QM has no event. CO takes both as primitives, which places CO among event theories (Haag's programme, Blanchard–Jadczyk) rather than collapse models.
 
 The network is computed on as a cubic lattice. The lattice is a stand-in for the web of relations, the simplest web to compute on; what needs the lattice itself is listed in [`ONE_PAGE.md`](ONE_PAGE.md).
 
