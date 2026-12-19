@@ -1,0 +1,8 @@
+Regions: A, B, D; mass energy=100, photon=1, detector=10
+Photon at D before/after: 1 0
+Detector at D before/after: 10 11
+p=1/10: A outcome (90, -90, 0), B outcome (-10, 10, 0), mean (0, 0, 0)
+p=1/2: A outcome (50, -50, 0), B outcome (-50, 50, 0), mean (0, 0, 0)
+p=9/10: A outcome (10, -10, 0), B outcome (-90, 90, 0), mean (0, 0, 0)
+Staggered source totals (including D): (111, 161, 111)
+Fixed linear stock-energy conversion sign check: passed.
