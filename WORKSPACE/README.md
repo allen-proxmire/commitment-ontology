@@ -124,3 +124,5 @@ Work in progress, to be sorted into the results docs, open notes and record.
 - `possibility_detector/` tests [unresolved phases and a physical detector](possibility_detector/POSSIBILITY_DETECTOR.md). Fixed-charge packet, conditional C5 and C8 readout, finite-volume charge positivity failure of the normalized thermal response, and a speed sweep. Existing rules, grades and falsifiers unchanged.
 
 - `selection_charge/` examines [which possibilities couple and what the record reveals](selection_charge/SELECTION_CHARGE.md). Unfiltered soft modes, resonant collectors, photon counts and directional evidence, a finite charge repair obstruction, and staggered mass and speed checks. Existing rules, grades and falsifiers unchanged.
+
+- `count_echo/` asks [whether the count can be read after an echo](count_echo/COUNT_ECHO.md). Broad opening with retained radiation, count-resolved interference and missed photons, a driven charge response below the proposed edge, and a tangent Hamiltonian locality test. Existing rules, grades and falsifiers unchanged.
