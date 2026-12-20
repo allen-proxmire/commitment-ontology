@@ -1,0 +1,36 @@
+analytic m=0.3 r=0.5: diff,energy,momentum,symmetry,Hermitian,band=4.996e-16,2.665e-15,1.333e-15,0.000e+00,1.937e-16,4.441e-16
+  scalar-only current energy defect=2.665e-15, stress asymmetry=1.129370
+analytic m=0.03 r=0.5: diff,energy,momentum,symmetry,Hermitian,band=4.996e-16,1.776e-15,8.882e-16,0.000e+00,1.285e-16,4.441e-16
+  scalar-only current energy defect=1.776e-15, stress asymmetry=1.003797
+analytic m=0.0 r=0.5: diff,energy,momentum,symmetry,Hermitian,band=4.441e-16,1.444e-15,8.882e-16,0.000e+00,1.110e-16,4.441e-16
+  scalar-only current energy defect=1.444e-15, stress asymmetry=0.989847
+explicit analytic kernel: Pauli-bilinears=766, max matter L1 separation=3, max midpoint-to-carrier L1=0.5
+independent vertex checks E,J,parity,T,C4,Hermitian,total E: 1.358e-15,4.809e-16,3.404e-16,0.000e+00,2.864e-16,4.475e-16,4.441e-16
+membership in strict 3D cubic/parity/T centered basis: 2.649e-16
+independent original Ward residual of analytic coefficients=5.334e-16
+analytic full rest-spin defect=1.178e-16
+exact-clock null target conformal: fraction=3.94498876e-04, stop=2, iterations=481
+  defects Ward,clock,spin,jet=2.221e-11,4.788e-12,7.187e-12,1.975e-11
+  delta block=0.019361963; baseline splits=[0.35302401 0.35302401], plus null=[0.35408359 0.35408359]
+independent vertex checks E,J,parity,T,C4,Hermitian,total E: 3.708e-11,3.794e-11,2.441e-15,0.000e+00,2.654e-15,5.551e-16,7.644e-12
+exact-clock null target shift: fraction=3.91525080e-04, stop=2, iterations=477
+  defects Ward,clock,spin,jet=1.271e-11,3.131e-12,5.739e-12,2.661e-11
+  delta block=0.009838503; baseline splits=[0.38658868 0.38658868], plus null=[0.38522734 0.38522734]
+independent vertex checks E,J,parity,T,C4,Hermitian,total E: 1.509e-11,2.083e-11,1.962e-15,0.000e+00,1.114e-15,6.753e-16,3.348e-12
+flat redraw q=0.196350: analytic degenerate block norm=0.000e+00
+  current local: split/strain=0.002407637, formula=0.002407637, direct=0.002407637
+  old web-wide: split/strain=0.000011649, formula=0.000011650, direct=0.000011650
+  no Wilson lifting control projected defect=3.551e-18
+flat redraw q=0.392699: analytic degenerate block norm=0.000e+00
+  current local: split/strain=0.009607360, formula=0.009607360, direct=0.009607359
+  old web-wide: split/strain=0.000188219, formula=0.000188219, direct=0.000188220
+  no Wilson lifting control projected defect=2.150e-17
+flat redraw q=0.785398: analytic degenerate block norm=0.000e+00
+  current local: split/strain=0.038060234, formula=0.038060234, direct=0.038060236
+  old web-wide: split/strain=0.003135866, formula=0.003135866, direct=0.003135867
+  no Wilson lifting control projected defect=5.329e-17
+flat redraw q=1.570796: analytic degenerate block norm=0.000e+00
+  current local: split/strain=0.146446609, formula=0.146446609, direct=0.146446610
+  old web-wide: split/strain=0.060660172, formula=0.060660172, direct=0.060660172
+  no Wilson lifting control projected defect=6.650e-17
+All accepted assertions passed. Analytic linear closure and fixed-geometry probes; not a full gravitating stock/record law.
