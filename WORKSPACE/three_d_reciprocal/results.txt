@@ -1,0 +1,19 @@
+3D m=.3 r=.5 separation L1<=1: parameters=61 equations=20608 residual=4.63295e-01 stop=2 iterations=29
+3D m=.3 r=.5 separation L1<=2: parameters=203 equations=76280 residual=1.36767e-01 stop=2 iterations=130
+3D m=.3 r=.5 separation L1<=3: parameters=494 equations=200128 residual=6.35417e-12 stop=1 iterations=240
+independent vertex checks E,J,parity,T,C4,Hermitian,total E: 5.224e-12,1.505e-11,5.633e-16,0.000e+00,5.009e-16,2.220e-16,1.670e-12
+unconstrained rest spin/curl coefficient vs P7f: 0.9999999999752853 matrix [[ 4.814388e-30+1.250000e-01j -6.094819e-30+3.728702e-29j]
+ [ 6.094819e-30+3.728702e-29j  4.814388e-30-1.250000e-01j]]
+spin row-space relative defect max=7.401e-12 (nonzero functionals=2)
+spin-matched fit: total=1.182e-11 Ward=1.186e-11 spin=5.042e-14 stop=1 iterations=455
+independent vertex checks E,J,parity,T,C4,Hermitian,total E: 1.558e-11,2.465e-11,1.341e-15,0.000e+00,1.444e-15,3.361e-16,2.255e-12
+m=.03 same support: residual=5.479e-12; unconstrained spin ratio=1.000000000
+null target conformal: fraction=3.94498876e-04 stop=2 iterations=500
+  defects Ward,spin,jet=3.164e-11,6.312e-11,2.949e-11
+  delta degenerate-block Frobenius=0.019361963; split baseline=[0.353024 0.353024], plus null=[0.354084 0.354084]
+independent vertex checks E,J,parity,T,C4,Hermitian,total E: 6.305e-11,7.004e-11,4.097e-15,0.000e+00,1.062e-15,3.331e-16,5.882e-12
+null target shift: fraction=3.91525080e-04 stop=2 iterations=492
+  defects Ward,spin,jet=1.396e-11,1.211e-11,2.548e-11
+  delta degenerate-block Frobenius=0.009838503; split baseline=[0.386589 0.386589], plus null=[0.385227 0.385227]
+independent vertex checks E,J,parity,T,C4,Hermitian,total E: 1.445e-11,5.531e-11,1.937e-15,0.000e+00,1.295e-15,3.140e-16,4.388e-12
+Tests complete. Fixed lattice, linear free matter, not a physical record law.
