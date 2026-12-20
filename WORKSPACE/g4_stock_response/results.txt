@@ -1,0 +1,26 @@
+m=0.3 r=1.0 R=1: solve=1.335e-13 E=1.991e-15 J=3.091e-15 H=5.551e-16 virial=6.259e-15
+  improvement: divergence=1.388e-17, max trace shift=0.164794, max U shift=0.041935
+  plane wave: E=1.486023 |v|^2=1.267443 G4 E-S=-0.397426 C10 m^2/E=0.060564, periodic sum div W=-2.776e-17
+  uniform P7f: shift mismatch=0.478243, stretch trace mismatch=0.608055; G4 S=1.883448, P7f K=1.275394
+m=0.0 r=1.0 R=1: solve=1.514e-13 E=2.247e-15 J=4.249e-15 H=6.495e-15 virial=7.175e-15
+  improvement: divergence=1.388e-17, max trace shift=0.164794, max U shift=0.041935
+  plane wave: E=1.293161 |v|^2=1.103238 G4 E-S=-0.133503 C10 m^2/E=0.000000, periodic sum div W=1.388e-17
+  uniform P7f: shift mismatch=0.316051, stretch trace mismatch=0.133503; G4 S=1.426664, P7f K=1.293161
+m=0.3 r=0.5 R=2: solve=1.781e-13 E=1.952e-15 J=3.642e-15 H=6.523e-16 virial=9.126e-15
+  improvement: divergence=1.388e-17, max trace shift=0.164794, max U shift=0.041935
+  plane wave: E=1.253339 |v|^2=0.555086 G4 E-S=0.557628 C10 m^2/E=0.071808, periodic sum div W=-6.939e-18
+  uniform P7f: shift mismatch=0.226273, stretch trace mismatch=0.396858; G4 S=0.695710, P7f K=1.092568
+m=0.0 r=0.5 R=2: solve=1.376e-13 E=1.982e-15 J=2.266e-15 H=3.469e-16 virial=4.585e-15
+  improvement: divergence=1.388e-17, max trace shift=0.164794, max U shift=0.041935
+  plane wave: E=1.121543 |v|^2=0.482929 G4 E-S=0.579917 C10 m^2/E=0.000000, periodic sum div W=0.000e+00
+  uniform P7f: shift mismatch=0.362718, stretch trace mismatch=0.579917; G4 S=0.541626, P7f K=1.121543
+r=0.5 m=0.3 R=1 sym: solve=5.899271e-02 stop=2 iterations=460 normal_res=9.560e-15 cond_est=3.198e+03
+r=0.5 m=0.3 R=1 nosym: solve=5.648576e-02 stop=2 iterations=493 normal_res=1.027e-14 cond_est=3.985e+03
+r=0.5 m=0.3 R=2 nosym: solve=1.831835e-13 stop=1 iterations=4497 normal_res=1.796e-13 cond_est=6.746e+04
+r=0.5 m=0.0 R=1 sym: solve=6.748013e-02 stop=2 iterations=401 normal_res=6.947e-15 cond_est=2.379e+03
+static origin shift: max delta W=1.180408, max interior delta div=2.220e-16
+shell r/R=0.5: metric current=-0.079577, correction=0.079577, total=0.000000
+shell r/R=2: metric current=-0.034815, correction=0.000000, total=-0.034815
+self-gravity g=0.01: integrated S=0.006000, force moment=0.006000, integrated div(r p)=5.421e-18, required correction=0.012000, lapse-weighted=0.011846
+self-gravity g=0.001: integrated S=0.000600, force moment=0.000600, integrated div(r p)=5.421e-19, required correction=0.001200, lapse-weighted=0.001198
+All checks passed. These are conditional algebra/representation tests, not a simulation of CO's commitment dynamics.
