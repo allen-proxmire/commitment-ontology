@@ -1,0 +1,38 @@
+0. Bare-stock vs coherent pattern test (conditional identification)
+  same stock (.5,.5); phase sign 1 coherent occupation derivative [ 1. -1.]
+  same stock (.5,.5); phase sign -1 coherent occupation derivative [-1.  1.]
+  P1 net flux at equal free amounts = 0
+  one invariant spectrum, two choices of local record algebra: diagonal off-block 0, rotated off-block 1
+
+1. Transfer composition and generator ambiguity
+  unperturbed endpoint transfer 1.0295220005548027e-34
+  with intervening relative phase 1.0
+  identity transfer: log K=0 or 2pi P+; off-diagonal 3.141592653589793
+  latter operator distance 0.3183098861837907
+
+2. Exact uniform path certificate: d_operator vs additive d_edge
+    1 edges: 1.0000000000 ; additive 1; ratio=1.0000000000
+    2 edges: 1.4142135624 ; additive 2; ratio=0.7071067812
+    3 edges: 2.0000000000 ; additive 3; ratio=0.6666666667
+    4 edges: 2.4494897428 ; additive 4; ratio=0.6123724357
+    5 edges: 3.0000000000 ; additive 5; ratio=0.6000000000
+    7 edges: 4.0000000000 ; additive 7; ratio=0.5714285714
+   10 edges: 5.4772255751 ; additive 10; ratio=0.5477225575
+   20 edges: 10.4880884817 ; additive 20; ratio=0.5244044241
+  100 edges: 50.4975246918 ; additive 100; ratio=0.5049752469
+
+3. Square with same edge magnitudes, different U(1) loop phase
+  flux/pi=0.000000, d_operator=1.0000000000, d_edge=2
+  flux/pi=0.333333, d_operator=1.0352761804, d_edge=2
+  flux/pi=0.500000, d_operator=1.0823922003, d_edge=2
+  flux/pi=1.000000, d_operator=1.4142135624, d_edge=2
+
+4. Current free Wilson generator: uniform affine commutator norm
+  r=0.5 slope=[1. 0. 0.] max=1.0000000000
+  r=0.5 slope=[0.5774 0.5774 0.5774] max=1.0000000000
+  r=0.5 slope=[0.2673 0.5345 0.8018] max=1.0000000000
+  r=0.8 slope=[1. 0. 0.] max=1.0000000000
+  r=0.8 slope=[0.5774 0.5774 0.5774] max=1.3856406461
+  r=0.8 slope=[0.2673 0.5345 0.8018] max=1.2828539612
+
+All desk checks passed; exact scopes and limits in note.
