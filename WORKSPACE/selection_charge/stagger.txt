@@ -1,0 +1,6 @@
+random True mass 0.0 fourfold error 7.549516567451064e-15 zero modes 0
+random True mass 0.17 fourfold error 7.549516567451064e-15 zero modes 0
+random False mass 0.0 fourfold error 7.216449660063518e-15 zero modes 8
+cells 3 sites per side 6 log R(pi) -0.07984802200166763 charge one 0.01918499188575027 smallest q=1 translation bin 2.6331912064063555e-05 maximum DFT error 1.4432899320127035e-15
+cells 5 sites per side 10 log R(pi) -0.8300603077767138 charge one 0.14030186279952017 smallest q=1 translation bin 3.720057660274267e-05 maximum DFT error 3.1086244689504383e-15
+cells 7 sites per side 14 log R(pi) -2.664379371484241 charge one 0.22135285938811086 smallest q=1 translation bin 6.63660769825567e-05 maximum DFT error 2.0618427600181476e-15

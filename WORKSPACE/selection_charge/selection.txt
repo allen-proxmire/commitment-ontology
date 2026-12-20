@@ -1,0 +1,12 @@
+C threshold, photon momentum, velocity, 3D soft slope 0.6031044552934532 0.17424969887613306 0.9360003389600355 0.01479452466599712
+unfiltered lower share u<1 0.037025238812499923
+0.1 lower share with line centered at edge, at interior mode 0.36202453807082835 0.002418838126603564
+0.01 lower share with line centered at edge, at interior mode 0.4762823620866073 0.00023491634662545495
+0.001 lower share with line centered at edge, at interior mode 0.4966008651764516 2.341186644010005e-05
+0.0001 lower share with line centered at edge, at interior mode 0.4995563787020434 2.3403793031120003e-06
+Q threshold, photon momentum, velocity, 3D soft slope 0.6326640614934983 0.19687638094990353 0.9211037529853754 0.014327357836654151
+unfiltered lower share u<1 0.0481926862291515
+0.1 lower share with line centered at edge, at interior mode 0.3789435658070119 0.003363968272886375
+0.01 lower share with line centered at edge, at interior mode 0.47956420417690343 0.00032676539876464155
+0.001 lower share with line centered at edge, at interior mode 0.4970905651248259 3.256448438757824e-05
+0.0001 lower share with line centered at edge, at interior mode 0.4996216655458285 3.255312806073438e-06
