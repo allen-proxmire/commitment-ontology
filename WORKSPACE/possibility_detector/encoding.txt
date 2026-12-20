@@ -1,0 +1,30 @@
+C edge, photon interval 0.6031044552934532 0.17424969887705435 0.7325364751828533
+t 0.0 weight or correlation (0.08893203505517874+0j) error 3.01e-14
+t 1.0 weight or correlation (0.06064077610567595-0.06379294949565398j) error 1.023e-14
+t 5.0 weight or correlation (-0.04512634449972108+0.05217740858190835j) error 9.494e-16
+t 20.0 weight or correlation (0.0023096686213376835-0.014438702466077176j) error 6.217e-16
+t 80.0 weight or correlation (0.0019610203084983063-0.0004277893123808866j) error 1.809e-16
+reference width 0.1 pulse success 0.50000000
+reference width 0.5 pulse success 0.66707576
+reference width 1.0 pulse success 0.82550871
+reference width 2.0 pulse success 0.91275382
+reference width 3.0 pulse success 0.94183588
+reference width 8.0 pulse success 0.97818846
+span 10 modes for 99.99% sampled trace 4
+span 40 modes for 99.99% sampled trace 8
+span 160 modes for 99.99% sampled trace 24
+Q edge, photon interval 0.6326640614934983 0.1968763809497227 0.750665189602596
+t 0.0 weight or correlation (0.08131962357979683+0j) error 2.257e-14
+t 1.0 weight or correlation (0.05384146650449385-0.05985986706150859j) error 7.21e-15
+t 5.0 weight or correlation (-0.034415680208285435+0.053502129597523505j) error 2.483e-16
+t 20.0 weight or correlation (-0.005813889904421498-0.012052263288846982j) error 2.739e-16
+t 80.0 weight or correlation (-0.0015383022660156636-0.0009528276673886498j) error 6.99e-15
+reference width 0.1 pulse success 0.50000000
+reference width 0.5 pulse success 0.64070074
+reference width 1.0 pulse success 0.81028225
+reference width 2.0 pulse success 0.90514006
+reference width 3.0 pulse success 0.93676004
+reference width 8.0 pulse success 0.97628502
+span 10 modes for 99.99% sampled trace 4
+span 40 modes for 99.99% sampled trace 8
+span 160 modes for 99.99% sampled trace 23
