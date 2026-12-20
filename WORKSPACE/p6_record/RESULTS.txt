@@ -1,0 +1,32 @@
+P6 POSITIVE LOCAL RECORD: desk checks (not a proposed law)
+
+1. Poisson which-way records
+mean count=0.01; visibility=0.990049834; relative SD of occupied-rail draw=10
+mean count=0.0304592075; visibility=0.97; relative SD of occupied-rail draw=5.72981632
+mean count=1; visibility=0.367879441; relative SD of occupied-rail draw=1
+mean count=12.5663706; visibility=3.48734236e-06; relative SD of occupied-rail draw=0.282094792
+If each light draw is delta*hbar (extra hypothesis), mean count per optical period = 4*pi, independent of delta.
+Fiber comparison, minimum optical cycles=646780328; delta/(a/hbar) <= 3.74758881e-12 (conditional)
+Background in both channels: signal mean=1, a=1, window=1
+background=0; V=0.367879441; excess signal/occupied-channel SD=1
+background=1; V=0.84233888; excess signal/occupied-channel SD=0.707106781
+background=10; V=0.976458492; excess signal/occupied-channel SD=0.301511345
+background=100; V=0.997515514; excess signal/occupied-channel SD=0.099503719
+Separate rate 3 plus common rate 2 => decoherence rate 3
+
+2. Bell-state remote nonselective measurement
+order: null, A, B
+remote Z: [0.67032005 0.16483998 0.16483998]
+remote X: [0.67032005 0.16483998 0.16483998]
+
+3. Independent segment counts as actual null-energy source
+mean count=0.03; P(nonzero junction residual)=0.0573876876; RMS energy jump/E=8.16496581
+mean count=1; P(nonzero junction residual)=0.691491677; RMS energy jump/E=1.41421356
+mean count=10; P(nonzero junction residual)=0.910219688; RMS energy jump/E=0.447213595
+mean count=100; P(nonzero junction residual)=0.97177284; RMS energy jump/E=0.141421356
+Identical shared count gives zero jump but random total E_j; fixed total photon E needs an additional constraint or compensator.
+
+4. Free EM: signed vacuum-subtracted local energy
+eta=0.25; min local rho=-0.215109073; max=0.450403191; spatial mean=0.117647059 (in hbar*omega/V units)
+Traceless EM: min rho+S=-0.430218147; total E/(hbar*omega)=0.117647059
+All assertions passed.
