@@ -1,0 +1,28 @@
+Grid control at pi/4: transverse Maxwell example v=0.92387953, massless C6 v=0.76411448
+  C6 outermost coefficient of H^n nonzero for n=1..12
+Fringes to complex directions, maximum projective error=1.755e-16
+  Same blocked intensities and zero-phase reading, opposite quadratures: [[0.5, 0.5, 1.0, 0.0], [0.5, 0.5, 1.0, 2.0]]
+  Regroup three alternatives: same final weight 0.555556, same trace 0.333333, different directions (error 0.745356)
+  Same three reference directions: four-route ratios 5.000000, 1.000000
+  Equal incoherent mixture has 4 det(rho)=1.000000
+  det-one change diag(2,1/2) sends trace 1 to 2.125
+Unlabeled endpoint lists, unknown relative projective frames
+  3 routes: 6 compatible permutations (exact test)
+  4 routes: 4 compatible permutations (exact test)
+  5 routes: 1 compatible permutations (exact test)
+  6 routes: 1 compatible permutations (exact test)
+  From 4 readings per direction: mapping=(3, 2, 0, 4, 1), residual=6.753e-16, runner-up=0.31031645
+  One relative phase shifted by pi/2: best residual=0.35047623, exact matches=0
+  Symmetric five-ray control: 10 matches
+Calibrated common two-component frame, trace convention Tr D=1
+  Fit first 3 matched pairs: D error=2.150e-16, last 2 direction errors <= 2.831e-16
+  10 forward null legs, max small eigenvalue magnitude=1.388e-16, endpoint det=0.16000000
+  Rotate receiving frame alone: cross error=6.753e-16, fixed-frame least singular value=0.797188
+  Two fits with independent frames: squared separation ratios=0.794871795,0.538461538, endpoint data errors <= 3.97e-16
+  Four-relay ratio: fits 0.800000000, 0.800000000, fringe prediction 0.800000000
+Sixth route excluded from five-route matching and fit: prediction error=1.495e-16
+50 new synthetic networks with known pairings, 150 unused direction predictions, maximum error=1.667e-15
+Shuffled affine null lines: 10 rays, 25 intersecting pairs, 7 geometric events, multiplicities=[2, 2, 2, 2, 2, 5, 5], error=3.31e-16
+  One missing pair at a five-line meeting gives 8 candidates
+  Independently translate the same rays: 0 finite intersections
+All assertions passed. Conditional synthetic reconstruction only.
