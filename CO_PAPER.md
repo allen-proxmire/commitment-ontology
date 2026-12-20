@@ -152,7 +152,7 @@ This is a static form. Read in time, the inflow is diffusion, far too slow to se
 
   𝒩 = e^{−U} = 1 − U + U²/2 − …,  g₀₀ = −𝒩² = −(1 − 2U + 2U² − …).
 
-**Routes.** By P6, in the static form, a draw also sets the stretch of the places around it. A route's length is the product of its places' stretch factors, which at rest give P∞/P_free = e^{U} (posited, given the stretch; candidate):
+**Routes.** By P6, in the static form, a draw also sets the stretch of the places around it. On a fixed spatial slice the proper length of a route is the sum of its hop lengths. In the static isotropic comparison, each hop has its reference length multiplied by the mean of its endpoint stretches. Ratios of successive stretches multiply to the endpoint ratio. The local stretch at rest is W = P∞/P_free = e^{U} in the weak-field model (posited, given the stretch, candidate). Thus the local spatial metric is
 
   g_ij = e^{2U} δ_ij = (1 + 2U + …) δ_ij.
 
