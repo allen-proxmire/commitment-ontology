@@ -1,0 +1,21 @@
+irregular graph (5 vertices, 5 bonds): exact elementary-edge energy continuity defect=5.356e-15; sum energy defect=0.000e+00
+explicit analytic kernel: Pauli-bilinears=766, max matter L1 separation=3, max midpoint-to-carrier L1=0.5
+actual flat G4 all tensor components: E,J*,P_A,P_B defects=2.613e-16,4.647e-16,2.281e-16,2.257e-16; canonical energy-current improvement norm=0.612372436
+hinge factor=1.000, deficit=+0.000000000: local norm, curl div, canonical energy, improved energy defects=2.793e-16,0.000e+00,6.843e-16,6.843e-16
+  stress A/B local ordinary momentum residual maxima=4.431369858e-16,4.672471387e-16, integrated required exchange norms=[8.92585303e-16 8.94077319e-16 9.16438354e-16], exact commutator check=2.260e-16
+  joint lifts difference at xy carrier=6.182806611e-17, max all carriers=9.398686806e-17, illustrative shear spectrum difference=1.909583602e-14
+hinge factor=0.999, deficit=+0.010353502: local norm, curl div, canonical energy, improved energy defects=0.000e+00,0.000e+00,3.846e-16,3.856e-16
+  stress A/B local ordinary momentum residual maxima=4.488294884e-03,5.533678524e-03, integrated required exchange norms=[0.00890235 0.00890235 0.01051111], exact commutator check=8.400e-16
+  joint lifts difference at xy carrier=4.057793917e-04, max all carriers=1.674050317e-03, illustrative shear spectrum difference=2.574209352e-07
+hinge factor=0.970, deficit=+0.280641700: local norm, curl div, canonical energy, improved energy defects=0.000e+00,0.000e+00,3.861e-16,3.861e-16
+  stress A/B local ordinary momentum residual maxima=1.216983080e-01,1.497097305e-01, integrated required exchange norms=[0.24144323 0.24144323 0.28488823], exact commutator check=4.697e-16
+  joint lifts difference at xy carrier=1.099620549e-02, max all carriers=4.539416512e-02, illustrative shear spectrum difference=1.952765369e-05
+  changing shear A: exact routed energy balance=1.850e-15, route-choice difference=2.296942507e-01, divergence of route difference=2.146e-16, independent local work derivative=3.882e-12
+  changing shear B: exact routed energy balance=1.823e-15, route-choice difference=2.296098639e-01, divergence of route difference=1.995e-16, independent local work derivative=3.524e-12
+  same shear coordinate, different reciprocal work operators: max unit-state work-rate difference=2.789287567e-03 per unit shear rate
+  independent local spin-frame change E,J,F,P_A,P_B covariance defects=[4.1098583830322873e-16, 5.018740822252636e-16, 4.568617490258587e-16, 3.0894192038463837e-16, 3.8334209055848926e-16]
+  pure flat local-frame rotation global exchange defect=1.457e-14
+hinge factor=1.030, deficit=-0.352279837: local norm, curl div, canonical energy, improved energy defects=0.000e+00,0.000e+00,1.811e-15,1.811e-15
+  stress A/B local ordinary momentum residual maxima=1.527915066e-01,1.877210779e-01, integrated required exchange norms=[0.3031723  0.3031723  0.35759313], exact commutator check=1.197e-15
+  joint lifts difference at xy carrier=1.380106585e-02, max all carriers=5.698966714e-02, illustrative shear spectrum difference=2.394871258e-05
+All assertions passed. Exact graph energy current / face circulation; two conditional joint shear constructions and required curved momentum exchange. No new CO rule.
