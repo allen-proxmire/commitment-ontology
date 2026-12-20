@@ -1,0 +1,14 @@
+Pinned source baseline e3b4af945a0c2ec7a02a4d4398bf5a8c0634d0ec
+Python 3.12.16
+NumPy 2.3.5 SciPy 1.17.0
+Pinned Git blobs verified: 17/17
+c8_chain/results.txt: exit=0; exact output match=True; SHA256=767bd7fcc8b1d154939f993abc26fab3ec7ed205ceb1f0e5ec9556b1c6d4512a; last line=All desk checks passed.
+causal_cone/results.txt: exit=0; exact output match=True; SHA256=220c1006afcb9d4ea188c4dd64d752777df15519f75a14f048db531e6fee568f; last line=All registered desk checks passed.
+engagement_residual/results.txt: exit=0; exact output match=True; SHA256=b5915b1e2265fe2e92d6f95b045a5a8e9f7127355cae02c5ba60fe10c852f648; last line=Fixed linear stock-energy conversion sign check: passed.
+organized_source/results.txt: exit=0; exact output match=True; SHA256=30dd429f6a6b69c55a1e0929e8864de20e6f3e1e859e886b4ac443b8bb00bced; last line=All desk checks passed.
+physical_record/results.txt: exit=0; exact output match=True; SHA256=de4bb842b413d9d4097d47c808e318e6bea1e42a42e8a99bb8dc505d74169d1d; last line=All desk checks passed.
+relation_feeding/results.txt: exit=0; exact output match=True; SHA256=a495cd7ae4e35b3a4822a55c24c24cb222bd6b2d3361ce65a752269e84f8b6bf; last line=All desk checks passed.
+relational_flow/results.txt: exit=0; exact output match=True; SHA256=90af8d83175db958b806ac96fccef472de3a66390cca7e37bddcee42e7cd4847; last line=Four-momentum and dipole checks passed.
+relational_order/results.txt: exit=0; exact output match=True; SHA256=eb28b9b933e18a9864f0f9b9c2b9edc1a1f58b650b3b295ba7cdfdbe89529fe9; last line=All desk checks passed.
+causal_cone/control_64.txt: exit=0; exact output match=True; SHA256=0485cc07b8af68e63e98f87d90afe52eaff7923930bd5a27c4c8267a88187fc9; last line=All registered desk checks passed.
+Passed: 9/9
