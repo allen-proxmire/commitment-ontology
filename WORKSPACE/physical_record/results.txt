@@ -1,0 +1,45 @@
+Rest record R in action units; source mass calibrated at age=1:
+age 1: R=1, source from R=100, source from draw rate=100
+age 2: R=2, source from R=200, source from draw rate=100
+age 5: R=5, source from R=500, source from draw rate=100
+age 10: R=10, source from R=1000, source from draw rate=100
+A moving source depositing equal action at five sites leaves five records.
+Accumulated-record sourced masses: [100, 100, 100, 100, 100]
+Instantaneous-draw sourced masses when last site active: [0, 0, 0, 0, 100]
+Equal scalar record histories for distinct degenerate marker labels: (1, 1, 1, 1) (1, 1, 1, 1)
+
+Autonomous chiral gate; readout pointer originally ready (0):
+t=0.0: P(pointer=1|b=1)=0.000000000; b=0 stays 0; +x input E_free=20.000000000, E_int=0.000000000, total=20.000000000
+t=1.5: P(pointer=1|b=1)=0.008628989; b=0 stays 0; +x input E_free=19.607300918, E_int=0.392699082, total=20.000000000
+t=2.0: P(pointer=1|b=1)=0.500000000; b=0 stays 0; +x input E_free=17.643805510, E_int=2.356194490, total=20.000000000
+t=2.5: P(pointer=1|b=1)=0.991371011; b=0 stays 0; +x input E_free=19.607300918, E_int=0.392699082, total=20.000000000
+t=3.0: P(pointer=1|b=1)=1.000000000; b=0 stays 0; +x input E_free=20.000000000, E_int=0.000000000, total=20.000000000
+t=4.0: P(pointer=1|b=1)=1.000000000; b=0 stays 0; +x input E_free=20.000000000, E_int=0.000000000, total=20.000000000
+Ready-state record stable after the photon leaves; reverse gate can erase coherently.
+Fixed support and linear chiral approximation: not full closed recoil or C8 first-passage dynamics.
+
+Record-actuated light source, vertex rest masses:
+emitter daughter mass=979.795897113; target after absorption=519.615242271
+record -1, t=-1: total (E,P,D)=(2000,0,0); worldlines [(1000.0, 0.0, 0.0), (500.0, 0.0, -10.0), (500.0, 0.0, 10.0)]
+record -1, t=5: total (E,P,D)=(2000,0,0); worldlines [(980.0, 20.0, 0.10204081632653061), (500.0, 0.0, 10.0), (500.0, 0.0, -10.0), (20.0, -20.0, -5.0)]
+record -1, t=10: total (E,P,D)=(2000,0,0); worldlines [(980.0, 20.0, 0.20408163265306123), (500.0, 0.0, 10.0), (520.0, -20.0, -10.0)]
+record -1, t=80: total (E,P,D)=(2000,0,0); worldlines [(980.0, 20.0, 1.6326530612244898), (500.0, 0.0, 10.0), (520.0, -20.0, -12.692307692307692)]
+record +1, t=-1: total (E,P,D)=(2000,0,0); worldlines [(1000.0, 0.0, 0.0), (500.0, 0.0, -10.0), (500.0, 0.0, 10.0)]
+record +1, t=5: total (E,P,D)=(2000,0,0); worldlines [(980.0, -20.0, -0.10204081632653061), (500.0, 0.0, -10.0), (500.0, 0.0, 10.0), (20.0, 20.0, 5.0)]
+record +1, t=10: total (E,P,D)=(2000,0,0); worldlines [(980.0, -20.0, -0.20408163265306123), (500.0, 0.0, -10.0), (520.0, 20.0, 10.0)]
+record +1, t=80: total (E,P,D)=(2000,0,0); worldlines [(980.0, -20.0, -1.6326530612244898), (500.0, 0.0, -10.0), (520.0, 20.0, 12.692307692307692)]
+At the remote target the material energy is unchanged before t=L; after arrival it changes by the actual photon energy.
+Illustrative instantaneous slow-motion density potential proxy at x=40,t=80, not retarded Einstein metric:
+  record -1: Phi/G=-52.077832997
+  record +1: Phi/G=-52.581469207
+
+Record-actuated internal mechanical feedback (leading Newtonian limit):
+b=-1, omega*t=0: relative separation=2.000000000, P=0, COM=0, E_mech+heat=0.125000000, Phi/G~-39.375000000
+b=-1, omega*t=1: relative separation=1.867879441, P=0, COM=0, E_mech+heat=0.125000000, Phi/G~-39.141235516
+b=-1, omega*t=5: relative separation=1.520213841, P=0, COM=0, E_mech+heat=0.125000000, Phi/G~-38.599658970
+b=-1, omega*t=15: relative separation=1.500002447, P=0, COM=0, E_mech+heat=0.125000000, Phi/G~-38.571431968
+b=+1, omega*t=0: relative separation=2.000000000, P=0, COM=0, E_mech+heat=0.125000000, Phi/G~-39.375000000
+b=+1, omega*t=1: relative separation=2.132120559, P=0, COM=0, E_mech+heat=0.125000000, Phi/G~-39.624355229
+b=+1, omega*t=5: relative separation=2.479786159, P=0, COM=0, E_mech+heat=0.125000000, Phi/G~-40.356459870
+b=+1, omega*t=15: relative separation=2.499997553, P=0, COM=0, E_mech+heat=0.125000000, Phi/G~-40.402471186
+All desk checks passed.
