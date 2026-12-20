@@ -1,0 +1,52 @@
+One diamond parity, ring L=16, 12 levels for the boundary, 96 local events.
+128 random topological schedules + a greedy depth-first schedule.
+Max final complex amplitude difference 0
+Max norm drift on arbitrary live cuts 5.55e-16
+Max transported cross-current drift on arbitrary live cuts 5.55e-17
+Rank descents in schedules min/max 16/31
+Initial/final energy-like reference observable 0.068793339120/0.068793339120
+Strict support after 8 light hand-ons: outside cone probability = 0 exactly.
+
+Contiguous scales: (mu,k)=a(0.7,1.1); relative continuum errors
+a          energy          group speed      mass-turn rate   trajectory phase rate
+ 1.00000 6.698624643e-02 1.385503468e-01 4.196687957e-01 1.097332667e-01
+ 0.50000 1.505944602e-02 2.821250287e-02 9.080359257e-02 1.742055151e-02
+ 0.25000 3.665461712e-03 6.691736397e-03 2.185284148e-02 3.807583937e-03
+ 0.12500 9.102647789e-04 1.651066362e-03 5.411118750e-03 9.190615805e-04
+ 0.06250 2.271866952e-04 4.114112450e-04 1.349539246e-03 2.277351524e-04
+ 0.03125 5.677298323e-05 1.027682805e-04 3.371825262e-04 5.680724068e-05
+ 0.01562 1.419176552e-05 2.568678981e-05 8.428299260e-05 1.419390669e-05
+
+Exact discrete rates compared, at fixed mass:
+k=0.0: eps=0.310000000, v=0.000000000, mu*d_eps/d_mu=0.310000000, eps-k*v=0.310000000, mu^2/E=0.310000000
+k=0.3: eps=0.427996780, v=0.678073527, mu*d_eps/d_mu=0.217671665, eps-k*v=0.224574722, mu^2/E=0.222766664
+k=1.0: eps=1.030315871, v=0.934573749, mu*d_eps/d_mu=0.059589148, eps-k*v=0.095742122, mu^2/E=0.091790619
+k=1.8: eps=1.788893415, v=0.949930744, mu*d_eps/d_mu=-0.022007423, eps-k*v=0.079018076, mu^2/E=0.052614307
+k=2.8: eps=2.684433266, v=0.722745246, mu*d_eps/d_mu=-0.201866904, eps-k*v=0.660746576, mu^2/E=0.034112993
+
+C6 actual Wilson flow axis: r=.5; comparison of rates for m=1e-6
+k=0.0e+00, turn/C10=1.000000000, trajectory phase/C10=1.000000000
+k=1.0e-04, turn/C10=1.002500000, trajectory phase/C10=1.000027083
+k=1.0e-03, turn/C10=1.249999979, trajectory phase/C10=1.270833307
+k=3.0e-03, turn/C10=3.249998313, trajectory phase/C10=22.937453764
+k=1.0e-02, turn/C10=25.999791667, trajectory phase/C10=2709.265695170
+
+Radar count comparisons in homogeneous null graph:
+null counts (1,1): delta_N=2, delta_X=0, v=0, proper-hop measure=2, proper/reference=1.000000000
+null counts (4,1): delta_N=5, delta_X=3, v=3/5, proper-hop measure=4, proper/reference=0.800000000
+null counts (9,1): delta_N=10, delta_X=8, v=4/5, proper-hop measure=6, proper/reference=0.600000000
+null counts (9,4): delta_N=13, delta_X=5, v=5/13, proper-hop measure=12, proper/reference=0.923076923
+N=1: nominal phase=1/5, completed=0, C1 remainder=1/5
+N=4: nominal phase=4/5, completed=0, C1 remainder=4/5
+N=5: nominal phase=1, completed=1, C1 remainder=0
+N=11: nominal phase=11/5, completed=2, C1 remainder=1/5
+N=100: nominal phase=20, completed=20, C1 remainder=0
+Commitment-free light: 2 versus 10 null hand-ons, same zero commitment count.
+Swapping noncommuting passing/turn operations with equal counts: operator difference=0.437671342
+
+Resolved-record ledger, 64 interleavings, independent banks:
+counts, free, record, remainders: ([20, 30], [Fraction(3, 1), Fraction(2, 1)], [Fraction(2, 1), Fraction(3, 1)], [Fraction(0, 1), Fraction(0, 1)])
+Shared bank with two full-quantum requests: (Fraction(9, 10), [Fraction(1, 5), Fraction(0, 1)]) (Fraction(9, 10), [Fraction(0, 1), Fraction(1, 5)])
+Equal-hop diamond rank: {'s': 0, 'a': 1, 'b': 1, 't': 2}
+One branch subdivided (lengths 2,3): equal-unit rank: None
+All desk checks passed.
