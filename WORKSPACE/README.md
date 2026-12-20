@@ -106,3 +106,5 @@ Work in progress, to be sorted into the results docs, open notes and record.
 - `passage_loops/` compares [repeated circuits, interference and curvature](passage_loops/PASSAGE_LOOPS.md). Separates site, vector and spinor returns. Includes a finite C6 square, a held-out loop and mass, a static Schwarzschild check and a limit on normalized link transport. Existing rules, grades and falsifiers unchanged.
 
 - `ratio_transport/` checks [P1 ratios, moving spin and light in a static layer](ratio_transport/RATIO_TRANSPORT.md). Transverse derivatives, a flat control, direct C6/P7f scattering, a predicted mass-dependent Wilson correction and conditional Maxwell comparisons. The route-length reading is flagged for review. Existing rules, grades and falsifiers unchanged.
+
+- `magnetic_transport/` tests [route length and a magnetic spin measurement](magnetic_transport/MAGNETIC_TRANSPORT.md). Includes a proposed P7a wording patch, a link-derived magnetic response with paired probes, diagonal and two-gradient scattering, and a continuum diffraction comparison. The leading Wilson discrepancy survives in this model. Existing rules, grades and falsifiers unchanged.
