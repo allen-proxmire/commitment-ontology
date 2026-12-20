@@ -118,3 +118,5 @@ Work in progress, to be sorted into the results docs, open notes and record.
 - `wall_light/` compares [light, charged and neutral matter on one clock](wall_light/WALL_LIGHT.md). Includes the photon response of the full ring, uniform heavy-state controls, one-loop matter dispersion, a connected-ring charge test and a conditional gravitational rest-energy result. Existing rules, grades and falsifiers unchanged.
 
 - `relations_without_ring/` tests [mass protection without a physical ring](relations_without_ring/RELATIONS_WITHOUT_RING.md). Exact reduction, inner charge constraints, spatial and spacetime overlap tests, a real-time spectral obstruction, and gravity in varying fields. Existing rules, grades and falsifiers unchanged.
+
+- `record_memory/` asks [what a protected particle must remember](record_memory/RECORD_MEMORY.md). Retarded kernel, phase and record counterexample, conservative auxiliary dynamics, gauge-dependent determinant ratio, bulk cost and one-loop speed comparison. Existing rules, grades and falsifiers unchanged.
