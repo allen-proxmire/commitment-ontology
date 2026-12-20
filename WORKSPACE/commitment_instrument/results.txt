@@ -1,0 +1,50 @@
+Energy-resolved irreversible commitment instrument: conditional comparator
+1. Exact algebra of ready/terminal/null sectors
+isometry energy residual=1.26e-15; swap commutator=1.26e-15
+action ledger: ready free=3, archived R=2; success free=2.9, R=2.1, null unchanged (q=1, delta=.1 illustrative)
+
+2. Opposite energy exchange, common record amount
+energy sign s=+1; outcome=A; p=0.500; pattern delta=+0.700; reservoir delta=-0.700; total=6.100
+energy sign s=+1; outcome=B; p=0.500; pattern delta=+0.700; reservoir delta=-0.700; total=6.100
+energy sign s=-1; outcome=A; p=0.500; pattern delta=-0.700; reservoir delta=+0.700; total=7.500
+energy sign s=-1; outcome=B; p=0.500; pattern delta=-0.700; reservoir delta=+0.700; total=7.500
+
+3. Site information needs coherent reservoir energy
+L= 8; overlap=0.000000000; correct site=0.500000000
+uniform coherent reference
+L= 1; overlap=0.000000000; correct site=0.500000000
+L= 3; overlap=0.333333333; correct site=0.666666667
+L= 8; overlap=0.750000000; correct site=0.875000000
+L=31; overlap=0.935483871; correct site=0.967741935
+L=101; overlap=0.980198020; correct site=0.990099010
+optimal finite-support coherent reference (one parity chain)
+L= 1; overlap=0.000000000; correct site=0.500000000
+L= 3; overlap=0.500000000; correct site=0.750000000
+L= 8; overlap=0.809016994; correct site=0.904508497
+L=31; overlap=0.982973100; correct site=0.991486550
+L=101; overlap=0.998175554; correct site=0.999087777
+identical incoming energy populations: coherent correct=0.875000; dephased correct=0.500000
+nonselective local instrument preserves remote Bell marginal
+
+4. Energy conservation by sector is not conditional expectation conservation
+initial energy expectation=6.660000000
+outcome=A; p=0.823606798; conditional E=6.545023960; variance=1.005886588; difference=-0.114976040
+outcome=B; p=0.176393202; conditional E=7.196840689; variance=2.620402294; difference=+0.536840689
+weighted E=6.660000000; all total-energy spectral weights preserved
+
+5. Eligibility boundary, null without debit
+null: p=0.500000; conditional total energy=3.300000; retained delta=0
+A: p=0.250000; conditional total energy=4.700000; retained delta=delta
+B: p=0.250000; conditional total energy=4.700000; retained delta=delta
+null state inferred energy changes although no positive record is written in this comparator
+
+6. Resonance under strain; independently chosen reservoir spectrum
+reservoir gap=0.70, link gap/2=0.70, energy-intertwining defect=0.000000
+reservoir gap=0.72, link gap/2=0.70, energy-intertwining defect=0.020000
+reservoir gap=0.80, link gap/2=0.70, energy-intertwining defect=0.100000
+
+7. Record-free transit with identical endpoint pattern phase
+cycles= 1; endpoint phase=1.000; literal P6 draw/(delta*hbar)=12.566371; single C3-sized debit=1
+cycles= 2; endpoint phase=1.000; literal P6 draw/(delta*hbar)=25.132741; single C3-sized debit=1
+cycles=10; endpoint phase=1.000; literal P6 draw/(delta*hbar)=125.663706; single C3-sized debit=1
+All assertions passed.
