@@ -1,0 +1,27 @@
+Broad contact / downstream first-completion comparator: N=50, Gamma=4, V=0.2, R=0.040000
+branch A: gamma=1; branch B: gamma=4; same opening and energy per delivery
+t  F_A F_B P(A|no) P(A|yes) dP(A|no)/dt expected delivered counts A B
+   10 0.00000000 0.00178022 0.50044545 0.00000000 +0.00068677 1.75800 7.02803
+   25 0.00000024 0.39194091 0.62186764 0.00000062 +0.00940587 9.19699 25.98203
+   50 0.09639477 0.77630756 0.80156755 0.11045550 +0.00338807 27.97700 41.16428
+  100 0.85898659 0.96972652 0.82325863 0.46972190 +0.00000000 46.93256 48.80422
+  200 0.99741725 0.99944552 0.82325863 0.49949214 +0.00000000 49.94382 49.97810
+No-click derivative and outcome-average identities passed.
+Mean completion times: A 75.00, B 37.50
+Stalled branch: F=0.0, mean delivered=24.0, opening still R=0.04
+
+No-result instrument ambiguity at t=50, same click effects:
+eta=0.00 no-click probability=0.56364884 P(A|no)=0.80156755 off-diagonal=0.39881952
+eta=0.25 no-click probability=0.56364884 P(A|no)=0.80156755 off-diagonal=0.19940976
+eta=0.50 no-click probability=0.56364884 P(A|no)=0.80156755 off-diagonal=0.00000000
+
+Autonomous resonant exchange comparator: exact reversal; no broad opening modeled.
+N= 1 p=0.2 complete=1.0000000000 threshold-only echo=1.0000000000 rail-update echo=0.6800000000
+N= 1 p=0.5 complete=1.0000000000 threshold-only echo=1.0000000000 rail-update echo=0.5000000000
+N= 5 p=0.2 complete=1.0000000000 threshold-only echo=1.0000000000 rail-update echo=0.6800000000
+N= 5 p=0.5 complete=1.0000000000 threshold-only echo=1.0000000000 rail-update echo=0.5000000000
+N=50 p=0.2 complete=1.0000000000 threshold-only echo=1.0000000000 rail-update echo=0.6800000000
+N=50 p=0.5 complete=1.0000000000 threshold-only echo=1.0000000000 rail-update echo=0.5000000000
+N=80 p=0.2 complete=1.0000000000 threshold-only echo=1.0000000000 rail-update echo=0.6800000000
+N=80 p=0.5 complete=1.0000000000 threshold-only echo=1.0000000000 rail-update echo=0.5000000000
+All desk checks passed.
