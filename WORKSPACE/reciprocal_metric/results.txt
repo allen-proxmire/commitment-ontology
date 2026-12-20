@@ -1,0 +1,17 @@
+G4 r=.5 m=.3 R=2 residual=1.781e-13
+G4 gauge: energy=5.055e-14, momentum=1.406e-13; P7f time-relabel relative defect=0.596740
+tick tau=0.4: energy=5.314e-14, momentum=1.220e-13, reciprocal derivative=7.304e-16, static gauge=5.739e-14, time-dependent gauge=1.593e-14
+mean within-tick versus start-time source relative difference=0.613430; improvement gauge=3.553e-15, nonuniform conformal coupling shift=12.225725
+bare link carrier: outside original R=2 patch norm=0.000e+00
+tick support tau=0.02: relative outside-patch norm=1.933834e-03
+tick support tau=0.4: relative outside-patch norm=3.894363e-02
+mode reciprocal: peak total energy drift=1.656691e-10, norm error=2.902e-10
+mode unmatched: peak total energy drift=3.588991e-02, norm error=2.889e-10
+packet m=0.3 ky=0.0 sigma=30.0: a/g lapse,G4,P7f=-1.133090,-1.123349,-1.125172; center-band=-1.150000,-1.150000,-1.150000; G4 full/lapse=0.991403; norm error=4.441e-16
+packet m=0.3 ky=0.0 sigma=60.0: a/g lapse,G4,P7f=-1.145705,-1.143197,-1.143673; center-band=-1.150000,-1.150000,-1.150000; G4 full/lapse=0.997811; norm error=2.220e-16
+G4 r=.5 m=0 R=2 residual=1.376e-13
+packet m=0.0 ky=0.2 sigma=30.0: a/g lapse,G4,P7f=-0.976889,-1.921762,-1.953776; center-band=-1.004983,-1.977694,-2.009967; G4 full/lapse=1.967227; norm error=2.220e-16
+packet m=0.0 ky=0.2 sigma=60.0: a/g lapse,G4,P7f=-0.997744,-1.963274,-1.995486; center-band=-1.004983,-1.977694,-2.009967; G4 full/lapse=1.967713; norm error=4.441e-16
+packet m=0.0 ky=0.8 sigma=30.0: a/g lapse,G4,P7f=-1.072519,-1.684473,-2.145036; center-band=-1.075823,-1.690412,-2.151647; G4 full/lapse=1.570576; norm error=8.882e-16
+packet m=0.0 ky=0.8 sigma=60.0: a/g lapse,G4,P7f=-1.074995,-1.688755,-2.149987; center-band=-1.075823,-1.690412,-2.151647; G4 full/lapse=1.570943; norm error=9.992e-16
+All checks passed. 2D fixed-grid flat-space Ward identities and weak probes only; not a physical stock law or full coupled gravity simulation.
