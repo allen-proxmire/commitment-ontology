@@ -114,3 +114,5 @@ Work in progress, to be sorted into the results docs, open notes and record.
 - `q44_review/` compares [C6 with the squared Wilson term at 4/9](q44_review/Q44_REVIEW.md). Includes neighbor composition, photon, neutrino and Crab estimates, mixed fields, magnetic levels and two conditional one-loop tests. C6 remains the reference. Existing grades and falsifiers unchanged.
 
 - `wall_comparison/` tests [whether mass walls also protect speed](wall_comparison/WALL_COMPARISON.md). C6, Q44 and a hybrid on the same inner ring, including light states, local disturbances, one-loop mass and speed terms, weak gravity and magnetic spectra. C6 remains the reference. Existing grades and falsifiers unchanged.
+
+- `wall_light/` compares [light, charged and neutral matter on one clock](wall_light/WALL_LIGHT.md). Includes the photon response of the full ring, uniform heavy-state controls, one-loop matter dispersion, a connected-ring charge test and a conditional gravitational rest-energy result. Existing rules, grades and falsifiers unchanged.
