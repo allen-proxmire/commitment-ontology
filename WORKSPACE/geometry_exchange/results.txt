@@ -1,0 +1,27 @@
+Static external perturbation, q=pi/4, m=.3, r=.5, N=32
+  12 distinct jumps, smallest gap=0.0217768869, minimum |yz trace|=0.0431127262, maximum energy mismatch=0.00e+00
+  t=0.392699082, jump=0.865606874, yz trace=0.479326561
+  t=0.785398163, jump=0.948562214, yz trace=0.841388828
+  all ten channels: rank=6, relative residual=0.0718777297, yz-only target residual=0.114779289, constant-jump control=0.00e+00
+Free propagating yz shear trial, q=2.8, frequency=1.970899459977
+  t=0.05, center=0.8928741951, jump=0.4416228386, yz trace=-0.0026798416, resonance error=0.00e+00
+  t=0.10, center=0.9190512603, jump=0.4148239709, yz trace=-0.0109380341, resonance error=2.22e-16
+  t=0.15, center=0.9641281243, jump=0.3678708422, yz trace=-0.0253967842, resonance error=0.00e+00
+  t=0.20, center=1.0317441213, jump=0.2959295911, yz trace=-0.0469614350, resonance error=0.00e+00
+  t=0.25, center=1.1328457771, jump=0.1864520252, yz trace=-0.0764696622, resonance error=2.22e-16
+  all ten channels: rank=6, relative residual=0.250251941, yz-only target residual=0.29521419, constant-jump control=0.00e+00
+Reciprocal two-pair shear oscillator (finite truncation)
+  projected couplings=0.0195808957,0.0309565981, max invariant drift=8.318e-13, max |delta L|=0.0135232513
+  least-squares constant=0.947201852, max |delta J - constant*delta L|=0.000875098883, equal-weight control=7.200e-13
+Elastic channel spread divided by d, t1=q/2, t2=q
+  q=0.400 spread/d=0.02950279192 ratio to q^2=0.184392449
+  q=0.200 spread/d=0.007468793718 ratio to q^2=0.186719843
+  q=0.100 spread/d=0.001873047558 ratio to q^2=0.187304756
+  q=0.050 spread/d=0.0004686279404 ratio to q^2=0.187451176
+  q=0.025 spread/d=0.0001171798708 ratio to q^2=0.187487793
+  m=0.0, q=t=.001: jump/d=1.000000156, |shear trace|=0.00133333242
+  m=0.01, q=t=.001: jump/d=1.005000156, |shear trace|=0.000199758946
+  m=0.3, q=t=.001: jump/d=1.150000156, |shear trace|=8.81653364e-06
+P7f shift control, q=(pi/8,-pi/8,0), positive pairs, N=32
+  12 distinct jumps, minimum gap=0.0222035214, minimum projected lapse norm=0.612385543, check=3.33e-16
+All checks passed. Conditional rigid-translation test only.

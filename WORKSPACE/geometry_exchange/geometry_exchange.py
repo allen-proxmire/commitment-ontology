@@ -1,0 +1,214 @@
+"""P7e rigid spatial relabeling at first order in a weak field.
+
+Run from the repository root with NumPy and SciPy:
+OPENBLAS_NUM_THREADS=1 python WORKSPACE/geometry_exchange/geometry_exchange.py
+"""
+from pathlib import Path
+import sys
+from itertools import product
+import numpy as np
+from scipy.optimize import brentq
+from scipy.integrate import solve_ivp
+
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / "relation_variation"))
+from relation_variation import analytic, hsymbol, spinors, O
+
+R = 0.5
+MASS = 0.3
+YZ = O.index(("P", 1, 2))
+norm = np.linalg.norm
+
+
+def momentum(k, m=MASS, r=R):
+    mass = m + r * sum(1 - np.cos(k))
+    return np.sin(k[0]) * (np.cos(k[0]) + r * mass)
+
+
+def vertices(ko, ki, m=MASS):
+    energy, current, stress, _, _ = analytic(ko, ki, m, R)
+    return np.array([energy if o[0] == "E" else current[o[1]]
+                     if o[0] == "J" else stress[o[1:]] for o in O])
+
+
+def probe(q, t, center=0., incoming=1, m=MASS):
+    """Trace all four spin components through exact spectral projectors.
+
+    Use the yz reflection character on four transverse sign choices.
+    This gives a linear combination of necessary equations, independent
+    of any symmetry imposed on the unknown geometric response map.
+    """
+    x = np.array([q/2, 0., 0.])
+    projected = np.zeros(10, complex)
+    blocks = []
+    for sy, sz in product([-1, 1], repeat=2):
+        k = np.array([center, sy*t, sz*t])
+        ko, ki = k+x, k-x
+        u, eo = spinors(ko, m, R)
+        v, ei = spinors(ki, m, R)
+        po = u @ u.conj().T
+        pi = v @ v.conj().T
+        if incoming == -1:
+            pi = np.eye(4) - pi
+        ho, hi = hsymbol(ko, m, R), hsymbol(ki, m, R)
+        assert norm(ho @ po - eo*po) < 1e-12
+        assert norm(hi @ pi - incoming*ei*pi) < 1e-12
+        ops = vertices(ko, ki, m)
+        for a in [ki, ko]:
+            assert norm(vertices(a, a, m)[1] - momentum(a, m)*np.eye(4)) < 1e-12
+        shells = po @ ops @ pi
+        blocks.append(shells.reshape(10, -1).T)
+        projected += sy*sz*np.trace(shells, axis1=1, axis2=2)/4
+    jump = momentum(ko, m) - momentum(ki, m)
+    assert norm(np.delete(projected, YZ)) < 2e-14
+    return jump, projected[YZ], np.vstack(blocks), eo - incoming*ei, u.conj().T @ ops[YZ] @ v
+
+
+def mapping_test(samples):
+    # Deliberately allow arbitrary complex mixing of all ten amplitudes.
+    rows = np.vstack([s[2] for s in samples])
+    target = np.vstack([s[0]*s[2] for s in samples])
+    fit, _, rank, _ = np.linalg.lstsq(rows, target, rcond=1e-11)
+    err = rows @ fit - target
+    rel = norm(err)/norm(target)
+    yz = norm(err[:, YZ])/norm(target[:, YZ])
+    # Constant jumps should fit the identical test to roundoff.
+    control = norm(rows @ (samples[0][0]*np.eye(10)) - samples[0][0]*rows)
+    print(f"  all ten channels: rank={rank}, relative residual={rel:.9g}, "
+          f"yz-only target residual={yz:.9g}, constant-jump control={control:.2e}")
+    assert rel > 1e-4 and yz > 1e-4 and control < 1e-11
+
+
+def static():
+    # Equal positive energies in each pair. All momenta are allowed on 32^3.
+    q = np.pi/4
+    ts = np.arange(1, 13)*2*np.pi/32
+    samples = [probe(q, t) for t in ts]
+    jumps = np.array([s[0] for s in samples])
+    nonzero = min(abs(s[1]) for s in samples)
+    print("Static external perturbation, q=pi/4, m=.3, r=.5, N=32")
+    print(f"  {len(ts)} distinct jumps, smallest gap={min(np.diff(jumps)):.9g}, "
+          f"minimum |yz trace|={nonzero:.9g}, maximum energy mismatch={max(abs(s[3]) for s in samples):.2e}")
+    for i in [1, 3]:
+        jump, shear, _, _, _ = samples[i]
+        print(f"  t={ts[i]:.9f}, jump={jump:.9f}, yz trace={shear.real:.9f}")
+    assert np.all(np.diff(jumps) > 1e-4) and nonzero > 1e-5
+    assert max(abs(s[3]) for s in samples) < 1e-12
+    mapping_test(samples)
+    return [samples[i] for i in [1, 3]]
+
+
+def dynamic():
+    # Explicit representative with continuous time, unit TT speed,
+    # nearest staggered spatial differences. This is a chosen control.
+    q = 2.8
+    freq = 2*np.sin(q/2)
+    print(f"Free propagating yz shear trial, q={q}, frequency={freq:.12f}")
+    samples = []
+    for t in [.05, .10, .15, .20, .25]:
+        def gap(a):
+            return sum(spinors(np.array([a+s*q/2, t, t]), MASS, R)[1]
+                       for s in (-1, 1)) - freq
+        assert gap(0.) > 0 > gap(q/2)
+        center = brentq(gap, 0., q/2, xtol=1e-14)
+        s = probe(q, t, center, -1)
+        print(f"  t={t:.2f}, center={center:.10f}, jump={s[0]:.10f}, "
+              f"yz trace={s[1].real:.10f}, resonance error={abs(s[3]-freq):.2e}")
+        assert abs(s[3]-freq) < 1e-12 and abs(s[1]) > 1e-6
+        samples.append(s)
+    mapping_test(samples)
+
+
+def coupled(samples):
+    """Hamiltonian reduction to two elastic pairs and a real shear mode.
+
+    Variables (c,s) are the two standing-wave quadratures. Their phase
+    rotation is generated by L=c p_s - s p_c. z=c+i s.
+    Reduced spin states are singular vectors of the projected yz vertex.
+    """
+    freq = 2*np.sin(np.pi/8)
+    g = .07
+    v = g*np.array([np.linalg.svd(s[4], compute_uv=False)[0] for s in samples])
+    jump = np.array([s[0] for s in samples])
+    # Pair energies agree, so remove common phase separately for each pair.
+    ini = np.array([.35, -.19, .08, .21, .5, .5j, .5, -.5], complex)
+    def rhs(time, y):
+        c, s, pc, ps = y[:4].real
+        a, b = y[4::2], y[5::2]  # outgoing and incoming
+        z = c + 1j*s
+        source = np.sum(v*a.conj()*b)
+        dy = np.zeros_like(y)
+        dy[:4] = [pc, ps, -freq**2*c-2*source.real, -freq**2*s+2*source.imag]
+        dy[4::2] = -1j*z*v*b
+        dy[5::2] = -1j*z.conjugate()*v*a
+        return dy
+
+    time = np.linspace(0, 20, 501)
+    sol = solve_ivp(rhs, (time[0], time[-1]), ini, t_eval=time, method="DOP853",
+                    rtol=2e-12, atol=2e-14)
+    assert sol.success
+    c, s, pc, ps = sol.y[:4].real
+    a, b = sol.y[4::2], sol.y[5::2]
+    energy = (pc**2+ps**2+freq**2*(c**2+s**2))/2 + 2*np.real(
+        (c+1j*s)*np.sum(v[:, None]*a.conj()*b, axis=0))
+    L = c*ps-s*pc
+    n = abs(a)**2
+    drift = lambda x: max(abs(x-x[0]))
+    err = max(drift(energy), drift(n.sum(axis=0)-L),
+              np.max(abs(n+abs(b)**2-.5)))
+    dn = n-n[:, :1]
+    dL = L-L[0]
+    dj = jump @ dn
+    lam = dL @ dj / (dL @ dL)
+    mismatch = max(abs(dj-lam*dL))
+    print("Reciprocal two-pair shear oscillator (finite truncation)")
+    print(f"  projected couplings={v[0]:.9g},{v[1]:.9g}, max invariant drift={err:.3e}, "
+          f"max |delta L|={max(abs(dL)):.9g}")
+    print(f"  least-squares constant={lam:.9g}, max |delta J - constant*delta L|={mismatch:.9g}"
+          f", equal-weight control={drift(jump[0]*(n.sum(axis=0)-L)):.3e}")
+    assert err < 1e-9 and mismatch > 1e-5
+
+
+def scale():
+    print("Elastic channel spread divided by d, t1=q/2, t2=q")
+    for q in [.4, .2, .1, .05, .025]:
+        s1, s2 = [probe(q, t) for t in [q/2, q]]
+        diff = (s2[0]-s1[0])/(2*np.sin(q/2))
+        exact = 2*R**2*(np.cos(q/2)-np.cos(q))
+        assert abs(diff-exact) < 1e-13
+        print(f"  q={q:.3f} spread/d={diff:.10g} ratio to q^2={diff/q**2:.9g}")
+    for m in [0., .01, .3]:
+        p, w, *_ = probe(.001, .001, m=m)
+        print(f"  m={m}, q=t=.001: jump/d={p/(2*np.sin(.0005)):.10g}, "
+              f"|shear trace|={abs(w):.9g}")
+        assert abs(p/(2*np.sin(.0005)) - (1 + R*m)) < 1e-6
+
+
+def shift_control():
+    """P7f uniform shift, fixed stretch lapse, and a nonaxial mode."""
+    a = np.pi/16
+    jumps, overlaps, errors = [], [], []
+    for u in np.arange(1, 13)*np.pi/16:
+        ko = np.array([u+a, u-a, 0.])
+        ki = np.array([u-a, u+a, 0.])
+        vo, eo = spinors(ko, MASS, R)
+        vi, ei = spinors(ki, MASS, R)
+        # At fixed psi=1 and b=0, P7f differentiates to averaged H.
+        lapse = (hsymbol(ko, MASS, R)+hsymbol(ki, MASS, R))/2
+        overlaps.append(norm(vo.conj().T @ lapse @ vi))
+        delta = np.sin(ko[0])-np.sin(ki[0])
+        jumps.append(delta)
+        errors.append(max(abs(eo-ei), abs(delta-2*np.sin(a)*np.cos(u))))
+    print("P7f shift control, q=(pi/8,-pi/8,0), positive pairs, N=32")
+    print(f"  {len(jumps)} distinct jumps, minimum gap={min(abs(np.diff(jumps))):.9g}, "
+          f"minimum projected lapse norm={min(overlaps):.9g}, check={max(errors):.2e}")
+    assert min(abs(np.diff(jumps))) > 1e-4 and min(overlaps) > 1e-3 and max(errors) < 1e-12
+
+
+if __name__ == "__main__":
+    pairs = static()
+    dynamic()
+    coupled(pairs)
+    scale()
+    shift_control()
+    print("All checks passed. Conditional rigid-translation test only.")
