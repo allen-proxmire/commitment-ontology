@@ -1,0 +1,61 @@
+60 random pairs, full 4-component operator norms
+  energy, sine momentum, rescaled momentum, symmetric stress, uniform current
+  4.220e-15, 2.275e-15, 2.528e-15, 0.000e+00, 4.710e-16
+  sine stress skew=1.99993242, sine in common-shift energy equation=2.11801977
+Elastic pairs and projected clock
+  mirror, min clock singular value=0.373041861, jump spreads k, sin, normalized J=0.000000000,0.000000000,0.012603633
+  swap, min clock singular value=0.393745592, jump spreads k, sin, normalized J=0.000000000,0.057976710,0.164019387
+  k=[0.19 0.37 0.11], required p_x/p_y=0.545738215098
+  k=[0.19 0.37 0.61], required p_x/p_y=0.544847819379
+  minimum singular value of two stress constraints=0.000225158248
+65-site ring, unit displacement
+  k: rms column error=5.26088194e-15, probability at next site=1.000000000
+  sin: rms column error=1.05825272, probability at next site=0.193644518
+  J: rms column error=1.30167845, probability at next site=0.023352914
+  J/(1+rm): rms column error=1.31220258, probability at next site=0.019338295
+  |K[1,0]|=1.000389440, |sin[1,0]|=5.00e-01
+  |K[2,0]|=0.500779517, |sin[2,0]|=2.77e-17
+  |K[8,0]|=0.128169864, |sin[8,0]|=8.82e-18
+  |K[16,0]|=0.069193140, |sin[16,0]|=1.13e-16
+  |K[32,0]|=0.048346311, |sin[32,0]|=3.68e-16
+  zone crossing, q=0.2, principal jump=-6.0831853072, integer phase defect=4.58e-16
+Explicit displacement variable, closed path in a fixed physical lapse wave
+  zero: endpoint difference=9.677e-13, initial generator change=0.00000000
+  sine: endpoint difference=1.317e-12, initial generator change=3.59855159
+  energy current: endpoint difference=9.867e-13, initial generator change=1.91831829
+Two distinguishable C6 copies, illustrative contact interaction
+  swap, N=32: phase error=0.00e+00, max spin overlap=0.86730778, jumps k,sin,J=0,0.0632302792,0.191303613
+  swap, N=64: phase error=0.00e+00, max spin overlap=0.87694078, jumps k,sin,J=0,0.00835987723,0.0291452749
+  swap, N=128: phase error=0.00e+00, max spin overlap=0.92995422, jumps k,sin,J=0,0.00105960812,0.00382369923
+  swap, N=256: phase error=0.00e+00, max spin overlap=0.97451267, jumps k,sin,J=0,0.000132910935,0.000483745151
+  swap, N=512: phase error=0.00e+00, max spin overlap=0.99279896, jumps k,sin,J=0,1.66282624e-05,6.06499711e-05
+  zone transfer, N=32: phase error=2.45e-16, max spin overlap=0.43360240, jumps k,sin,J=-6.28318531,-4,-1.64766759
+Unit Fourier coefficient of clock gradient, cyclic elastic pair
+  m=0.00, N=32: P7f elastic amplitude=0.00181974718, G4 norm=2.06e-17
+  m=0.01, N=32: P7f elastic amplitude=0.00182187141, G4 norm=1.07e-17
+  m=0.30, N=32: P7f elastic amplitude=0.00196142864, G4 norm=2.18e-17
+  m=.30, min singular values spin=0.88973198, site shift=0.0012980679
+  N=32, drift=0.00216584607, drift/h^4=1.45716264, winding error=6.35e-16
+  m=.30, min singular values spin=1.1587109, site shift=0.00021075487
+  N=64, drift=0.000138340661, drift/h^4=1.48919054, winding error=5.75e-16
+  m=.30, min singular values spin=1.3298737, site shift=3.0066514e-05
+  N=128, drift=8.69332481e-06, drift/h^4=1.49729134, winding error=7.82e-16
+  m=.30, min singular values spin=1.3912551, site shift=3.9222586e-06
+  N=256, drift=5.44069842e-07, drift/h^4=1.49932244, winding error=5.57e-16
+  m=.30, min singular values spin=1.4083427, site shift=4.9595291e-07
+  N=512, drift=3.40158897e-08, drift/h^4=1.49983059, winding error=7.03e-16
+Unit uniform shift along x, k_x=2pi/64 (energy derivative)
+  m=0.00, P7f=0.0980171403, G4=0.0976631558
+  m=0.01, P7f=0.0980171403, G4=0.0981532415
+  m=0.30, P7f=0.0980171403, G4=0.112365727
+k=h*(1,2,3), m=.3, stress skew for p=k
+  h=0.080, skew=-0.000147290949, skew/h^4=-3.59597045
+  h=0.040, skew=-9.23011422e-06, skew/h^4=-3.60551337
+  h=0.020, skew=-5.77264003e-07, skew/h^4=-3.60790002
+  h=0.010, skew=-3.60849674e-08, skew/h^4=-3.60849674
+  h=0.005, skew=-2.2554037e-09, skew/h^4=-3.60864592
+Small-k current slope before and after separate mass normalizations
+  m=0.00, J/k=0.9999999999, normalized=0.9999999999
+  m=0.01, J/k=1.0049999999, normalized=0.9999999999
+  m=0.30, J/k=1.1499999999, normalized=1.0000000000
+All assertions passed.
