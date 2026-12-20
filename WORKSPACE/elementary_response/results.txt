@@ -1,0 +1,34 @@
+m=0.3, r=0.0: uniform Ward invariant verification=5.551e-17; J_x harmonic (2,0,0)=-0.250000000i, (1,1,0)=+0.000000000i; F_xy harmonic (2,2,0)=-0.062500000
+  rigorous Parseval lower bound on J_x scalar RMS error (range<=1)=0.353553391, F_xy trace RMS error (P range<=2)=0.125000000
+  truncated actual shear: high F_xy coefficient=1.102e-33, full RMS defect=0.125000000, min forbidden-tail bound=0.125000000
+m=0.3, r=0.3: uniform Ward invariant verification=3.140e-16; J_x harmonic (2,0,0)=-0.227500000i, (1,1,0)=+0.022500000i; F_xy harmonic (2,2,0)=-0.052262500
+  rigorous Parseval lower bound on J_x scalar RMS error (range<=1)=0.327967224, F_xy trace RMS error (P range<=2)=0.107133287
+  truncated actual shear: high F_xy coefficient=2.795e-18, full RMS defect=0.119784739, min forbidden-tail bound=0.107133287
+m=0.3, r=0.5: uniform Ward invariant verification=4.710e-16; J_x harmonic (2,0,0)=-0.187500000i, (1,1,0)=+0.062500000i; F_xy harmonic (2,2,0)=-0.039062500
+  rigorous Parseval lower bound on J_x scalar RMS error (range<=1)=0.318688720, F_xy trace RMS error (P range<=2)=0.091108623
+  truncated actual shear: high F_xy coefficient=1.957e-18, full RMS defect=0.148099945, min forbidden-tail bound=0.091108623
+m=0.3, r=1.0: uniform Ward invariant verification=7.105e-15; J_x harmonic (2,0,0)=+0.000000000i, (1,1,0)=+0.250000000i; F_xy harmonic (2,2,0)=-0.062500000
+  rigorous Parseval lower bound on J_x scalar RMS error (range<=1)=0.707106781, F_xy trace RMS error (P range<=2)=0.330718914
+  truncated actual shear: high F_xy coefficient=4.199e-17, full RMS defect=1.435596566, min forbidden-tail bound=0.330718914
+arbitrary energy-density first variation: off-band added current=8.848160458, uniform momentum Ward defect=23.895601096; gap factor=2.700629268
+explicit analytic kernel: Pauli-bilinears=766, max matter L1 separation=3, max midpoint-to-carrier L1=0.5
+actual anchored G4 P_xy range projection: total norm=0.818535277, missing beyond range1=0.813749040, beyond range2=0.233853587; H norm=3.300000000
+tau=0.04, min exponential derivative singular value=0.039883941, independent finite difference defect=3.376e-11
+  range<=1: truncated response defect=0.032520437; lower bound for ANY static generator variation of this range=0.032455519
+  range<=2: truncated response defect=0.009344672; lower bound for ANY static generator variation of this range=0.009327003
+tau=0.40, min exponential derivative singular value=0.293550030, independent finite difference defect=2.230e-10
+  range<=1: truncated response defect=0.298062863; lower bound for ANY static generator variation of this range=0.238876055
+  range<=2: truncated response defect=0.084668313; lower bound for ANY static generator variation of this range=0.068647727
+tau=0.90, min exponential derivative singular value=0.051742978, independent finite difference defect=5.432e-10
+  range<=1: truncated response defect=0.505803736; lower bound for ANY static generator variation of this range=0.042105799
+  range<=2: truncated response defect=0.134773704; lower bound for ANY static generator variation of this range=0.012100281
+local overlap R=0, support beyond 1=0.000e+00, finite difference defect=2.486e-10, shear mismatch=5.535923003
+local overlap R=1, support beyond 2=0.000e+00, finite difference defect=5.067e-08, shear mismatch=9.036089909
+body-diagonal projected generator target direct block norm=0.027063294
+z=10: exact projected target derivative block=0.036543578, truncated R2=0.022939619, R1=0.000195165, R2 mismatch=0.026679454, fd defect=1.189e-11
+z=20: exact projected target derivative block=0.029543790, truncated R2=0.011032186, R1=0.000046895, R2 mismatch=0.026971718, fd defect=1.475e-11
+z=40: exact projected target derivative block=0.027693307, truncated R2=0.005463667, R1=0.000011616, R2 mismatch=0.027040657, fd defect=4.885e-12
+z=100: exact projected target derivative block=0.027164586, truncated R2=0.002179657, R1=0.000001854, R2 mismatch=0.027059683, fd defect=1.554e-11
+z=1000: exact projected target derivative block=0.027064308, truncated R2=0.000217856, R1=0.000000019, R2 mismatch=0.027063258, fd defect=1.313e-11
+two noncommuting elementary pulses: max commutator norm=2.635909535, interaction band trace vs average defect=4.443e-16, harmonic (2,2,0) control=1.828e-18, target=-0.039062500
+All assertions passed. Uniform Ward range bounds, C6 step derivative, exact projected response obstruction. No new physical coupling or clock law.
