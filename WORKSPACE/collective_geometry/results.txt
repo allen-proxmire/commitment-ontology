@@ -1,0 +1,21 @@
+flat n=8, jitter=0.0: area=1.000000000000, max deficit=0.000e+00, negative cotan edges=0, affine RMS cotan,local-length,edge-only=1.342081e-15,4.699570e-16,0.000000e+00, first eigenvalues=[19.48684  47.233752 47.233752 74.980664]
+flat n=8, jitter=0.24: area=1.000000000000, max deficit=1.776e-15, negative cotan edges=31, affine RMS cotan,local-length,edge-only=3.267171e-15,2.221083e-01,4.583592e-01, first eigenvalues=[19.465345 46.922568 47.300181 74.152526]
+flat n=16, jitter=0.0: area=1.000000000000, max deficit=0.000e+00, negative cotan edges=0, affine RMS cotan,local-length,edge-only=2.121761e-15,8.352376e-16,0.000000e+00, first eigenvalues=[19.675873 48.811616 48.811616 77.947359]
+flat n=16, jitter=0.24: area=1.000000000000, max deficit=1.776e-15, negative cotan edges=133, affine RMS cotan,local-length,edge-only=6.086540e-15,2.844604e-01,5.165421e-01, first eigenvalues=[19.670378 48.71518  48.939082 77.865009]
+flat n=32, jitter=0.0: area=1.000000000000, max deficit=0.000e+00, negative cotan edges=0, affine RMS cotan,local-length,edge-only=3.298347e-15,1.596991e-15,0.000000e+00, first eigenvalues=[19.72336  49.213426 49.213426 78.703491]
+flat n=32, jitter=0.24: area=1.000000000000, max deficit=2.665e-15, negative cotan edges=508, affine RMS cotan,local-length,edge-only=1.293658e-14,2.966278e-01,4.858299e-01, first eigenvalues=[19.722425 49.2096   49.216675 78.677648]
+curved paraboloid n=8: center angle deficit=9.975072683e-03, barycentric-area density=0.636814600, continuum center=0.640000000
+curved paraboloid n=16: center angle deficit=2.498438638e-03, barycentric-area density=0.639200916, continuum center=0.640000000
+curved paraboloid n=32: center angle deficit=6.249023615e-04, barycentric-area density=0.639800057, continuum center=0.640000000
+one diagonal changed (all axis lengths identical): interior deficits=[ 0.46117426 -0.46117426 -0.46117426  0.46117426], sum=-1.776e-15
+intrinsic Delaunay flip: flips=45, negative edges 45 -> 0, length comparator=6.939e-17, area change=0.000e+00, max flat deficit=1.776e-15, affine=3.419e-15, max degree=8
+  same geometry after flips: eigenvalues before=[19.604739 47.747633 47.898395 75.841279], after=[19.465747 47.485781 47.758844 74.611792], max difference=1.229487, vertex-degree ledger sum before/after=640/640
+  conditional log-flow before: uphill edges=45, total stock derivative=-6.384e-16, entropy-like derivative=-5.667026693, identity residual=4.441e-15
+  conditional log-flow after: uphill edges=0, total stock derivative=2.498e-16, entropy-like derivative=-5.307930002, identity residual=8.882e-16
+  if all mesh edges are fed physical relations: axis edges lost=0, nodes needing more half-quantum edge shares=29, max shared feed=4.0 q, global feed=320.0 q unchanged
+  curved geometry flips=1, negative edges 1 -> 0, max change in interior deficit=8.882e-16, area change=0.000e+00
+explicit analytic kernel: Pauli-bilinears=766, max matter L1 separation=3, max midpoint-to-carrier L1=0.5
+analytic shear kernel P_xy, diagonal (0,0,0)->(1,1,0), beta coefficient=-0.112500000
+routes flat: deficit=0.000000000, spin trace/4=1.000000000, route lengths=0.1863390,0.3041901, equal/inverse-length singulars=1.000000000,1.000000000, illustrative beta-hop splits=0.225000000,0.225000000, gauge=5.551e-17
+routes curved diagonal: deficit=0.461174261, spin trace/4=0.973532375, route lengths=0.1940010,0.2968251, equal/inverse-length singulars=0.993361056,0.993653349, illustrative beta-hop splits=0.223506238,0.223572004, gauge=1.241e-16
+All assertions passed. Intrinsic 2D piecewise-flat scalar/parallel-transport comparators; no full CO curved matter dynamics.
