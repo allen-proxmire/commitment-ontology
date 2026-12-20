@@ -1,0 +1,22 @@
+1. Exact two-layer exchange: AB -> BD, distinct source labels 1 versus 2.
+phase=+1: amplitudes -0.250000, -0.250000; coherent P(BD)=0.250000; marked P(BD)=0.125000
+  autonomous square: H^2 element=2.000000; short-time P(BD)/t^4=0.999999
+phase=-1: amplitudes -0.250000, +0.250000; coherent P(BD)=0.000000; marked P(BD)=0.125000
+  autonomous square: H^2 element=0.000000; short-time P(BD)/t^4=0.000000
+
+2. Local transverse deviation in diagonal star: correlation is not flip count.
+leaves=1: spin-flip transfers=0, transverse MQC moment=2.000000, echo=1
+leaves=2: spin-flip transfers=0, transverse MQC moment=2.000000, echo=1
+leaves=3: spin-flip transfers=0, transverse MQC moment=4.000000, echo=1
+leaves=4: spin-flip transfers=0, transverse MQC moment=4.000000, echo=1
+leaves=5: spin-flip transfers=0, transverse MQC moment=6.000000, echo=1
+leaves=6: spin-flip transfers=0, transverse MQC moment=6.000000, echo=1
+Weak exchange control, same diagonal interaction and time:
+g=0.00: MQC=4.000000; single-excitation departure probability=0.000000000
+g=0.01: MQC=3.999356; single-excitation departure probability=0.000022219
+g=0.10: MQC=3.936519; single-excitation departure probability=0.002189247
+g=1.00: MQC=1.372800; single-excitation departure probability=0.028598213
+
+3. Supplied provenance ledger: all 6 topological orders agree: (('rA', ('a1', 'a2', 'q')), ('rB', ('b1', 'b2', 'q')))
+Both origins reach 3 at shared event c; repeat d adds none. Exclusive winner not supplied.
+All desk checks passed.
