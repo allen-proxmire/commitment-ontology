@@ -110,3 +110,5 @@ Work in progress, to be sorted into the results docs, open notes and record.
 - `magnetic_transport/` tests [route length and a magnetic spin measurement](magnetic_transport/MAGNETIC_TRANSPORT.md). Includes the now-applied P7a wording patch, a link-derived magnetic response with paired probes, diagonal and two-gradient scattering, and a continuum diffraction comparison. The leading Wilson discrepancy survives in this model. Existing rules, grades and falsifiers unchanged.
 
 - `shared_detector/` compares [two mirrored routes at one detector](shared_detector/SHARED_DETECTOR.md), two steering models, squared Wilson alternatives, a sharp free group-speed bound and physical estimates at the existing C6 scales. No change to C6, grades or falsifiers.
+
+- `q44_review/` compares [C6 with the squared Wilson term at 4/9](q44_review/Q44_REVIEW.md). Includes neighbor composition, photon, neutrino and Crab estimates, mixed fields, magnetic levels and two conditional one-loop tests. C6 remains the reference. Existing grades and falsifiers unchanged.
