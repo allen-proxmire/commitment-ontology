@@ -116,3 +116,5 @@ Work in progress, to be sorted into the results docs, open notes and record.
 - `wall_comparison/` tests [whether mass walls also protect speed](wall_comparison/WALL_COMPARISON.md). C6, Q44 and a hybrid on the same inner ring, including light states, local disturbances, one-loop mass and speed terms, weak gravity and magnetic spectra. C6 remains the reference. Existing grades and falsifiers unchanged.
 
 - `wall_light/` compares [light, charged and neutral matter on one clock](wall_light/WALL_LIGHT.md). Includes the photon response of the full ring, uniform heavy-state controls, one-loop matter dispersion, a connected-ring charge test and a conditional gravitational rest-energy result. Existing rules, grades and falsifiers unchanged.
+
+- `relations_without_ring/` tests [mass protection without a physical ring](relations_without_ring/RELATIONS_WITHOUT_RING.md). Exact reduction, inner charge constraints, spatial and spacetime overlap tests, a real-time spectral obstruction, and gravity in varying fields. Existing rules, grades and falsifiers unchanged.
