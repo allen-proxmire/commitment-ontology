@@ -1,0 +1,21 @@
+Complete coherent responses, reversible controls: [1, 2, 3, 4]
+Identical separate rates, coherent ranks 1 2
+Fixed two-response regrouping, both four-route ratios 4.00000000
+Single generator link singular values [0.75 0.75 0.25 0.25]
+Two straight generator factors [0.1875 0.1875 0.1875 0.1875]
+40 scrambled six-link tests, three opposite pairs, rank 3, max Gram error 9.99e-16
+Two rank-two sectors, same squared cross ratio on (+x,-x,+y,+z): 2
+Internal plane rotation at 2 pi and 4 pi: -I, +I
+Raw Gram ranks with biased detector and independent source frames: 4 6
+Four-axis control: same 2+2 splitting, Gram rank 4, commutant dimension 1
+Two orders of perpendicular generator factors, relative phase 0, pi/2, pi: [0.08 1.   1.92]
+N=20, t=0.2: ranks axes 3, with faces 6. x vs (-1,-1,0) raw -0.000536, folded 0.500000. x vs (2,1,0) folded 0.29746734 (target .8)
+N=20, t=0.4: ranks axes 3, with faces 6. x vs (-1,-1,0) raw -0.003588, folded 0.500000. x vs (2,1,0) folded 0.26686011 (target .8)
+Repeated half-step composition, 8000 intermediate sites, 2/5/32 groups agree
+N=20, t=0.8: ranks axes 3, with faces 6. x vs (-1,-1,0) raw -0.007248, folded 0.500000. x vs (2,1,0) folded 0.15014866 (target .8)
+N=20, t=1.0: ranks axes 3, with faces 6. x vs (-1,-1,0) raw +0.015790, folded 0.500000. x vs (2,1,0) folded 0.07699033 (target .8)
+N=28, t=0.4: ranks axes 3, with faces 6. x vs (-1,-1,0) raw -0.003588, folded 0.500000. x vs (2,1,0) folded 0.26686011 (target .8)
+Polar transport, straight / out-and-back lengths: raw 0 / 2, reflected 2 / 0
+27 sites, 270 shortest paths, 26 endpoints, max discrepancy 2.31e-14, x vs (2,1,0) squared cosine 0.80000000
+One edge twisted, local response weights unchanged, square errors 0 and 1.41421356
+All checks passed. Conditional calculations and synthetic controls only.
