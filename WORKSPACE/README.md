@@ -96,3 +96,5 @@ Work in progress, to be sorted into the results docs, open notes and record.
 - `displacement_momentum/` tests [what fixes momentum in P5 and P7b](displacement_momentum/DISPLACEMENT_MOMENTUM.md). Separate free currents, the shared shift, a conditional symmetric shear obstruction, gauge and interaction controls, and a fixed-circulation comparison of G4 and P7f. Existing rules, grades and falsifiers unchanged.
 
 - `one_clock_return/` tests [local returns timed by one clock](one_clock_return/ONE_CLOCK_RETURN.md). A remote clock gradient changes the centered P7f return statistic. The analytic G4 response cancels it and retains sensitivity to genuine circulation. Includes a short-path proof, odd winding, occupied bands and a continuous receiver. Conditional detector models only. Existing grades and falsifiers remain.
+
+- `gravity_displacement/` compares [weak gravity, spin and spatial displacement](gravity_displacement/GRAVITY_DISPLACEMENT.md). Matched linear F4/F5 packets, conserved spin and stress adjustments, limits on spatial symmetry, and a flat twistor incidence diagnostic for the massless C6 proxy. Existing rules, grades and falsifiers unchanged.
