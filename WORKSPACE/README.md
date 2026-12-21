@@ -182,3 +182,5 @@ Work in progress, to be sorted into the results docs, open notes and record.
 - `network_feed/` asks [which relationships hold and what they can remember](network_feed/NETWORK_FEED.md). Electric flux on open and narrow networks, a counting argument for P1, paid handoffs and a three-hop read with equal local record totals. Existing rules, grades and falsifiers unchanged.
 
 - `paid_routes/` asks [what happens when every relationship has to be fed](paid_routes/PAID_ROUTES.md). Shared and local budgets, timed passage histories, continuous handoffs and distributed memory. Existing rules, grades and falsifiers unchanged.
+
+- `live_passage/` asks [whether the same passage can keep a relationship alive and move possibility](live_passage/LIVE_PASSAGE.md). Replenished fields, live P1 flow with a two-flight promise, partial turnaround coverage and rewritable traffic patterns. Existing rules, grades and falsifiers unchanged.
