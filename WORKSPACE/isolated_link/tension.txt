@@ -1,0 +1,17 @@
+T, min/max meeting separation, widest separation between events, min/max energy per pulse, min/max duration, max relative invariant drift
+0.5 1.0 4.14768971 4.19950075 0.25000043 1.0369213 1.03833926 3.99999415 2.4e-15
+1.0 1.0 2.03910254 2.09496295 0.50239415 1.0243008 1.02490605 1.99175575 5.8e-15
+1.8 1.0 1.11640328 1.16652847 0.9 1.00476294 1.00478593 1.11111111 5.1e-15
+2.0 1.0 1.0 1.04987562 1.0 1.0 1.0 1.0 0
+periodic H, I, duration, endpoint proper time, P6 total per flight / delta 24.09975124224178 11.04987562112089 1.0 0.9983407889920758 24.09975124224178
+budget, flights with 1 protected, delta=0.01, light only, full 2 25 4
+budget, flights with 1 protected, delta=0.01, light only, full 6 125 20
+2.2 0.90480396 1.0 1.04962855 0.99528422 1.09999998 0.90909092 0.99530597 6e-15
+3.0 0.6512512 1.0 1.04866616 0.97687637 1.49999963 0.66666682 0.97739893 6.8e-15
+4.0 0.47742226 1.0 1.04751624 0.95484313 1.99999878 0.5000003 0.95679377 3.8e-15
+same tension, change starting momentum and energy
+0 1 extreme separation, total active / (H times duration) 0.758227819 1.241783939 1.000037708
+-1 1 extreme separation, total active / (H times duration) 0.568977614 1.480898115 1.000092521
+1 0.9 extreme separation, total active / (H times duration) 0.9 1.049875621 0.999986133
+1 1.1 extreme separation, total active / (H times duration) 0.995284218 1.154591267 1.000013621
+ODE event check, 75 flights, worst absolute difference 2.79e-11

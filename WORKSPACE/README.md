@@ -170,3 +170,5 @@ Work in progress, to be sorted into the results docs, open notes and record.
 - `commitment_source/` asks [what a commitment can tell the field](commitment_source/COMMITMENT_SOURCE.md). Positive renewal rates, midpoint and timing checks, finite competition for P1, irregular circuits and extreme preparations with matching summaries. Existing rules, grades and falsifiers unchanged.
 
 - `passage_clock/` asks [what passage can measure and what has to move](passage_clock/PASSAGE_CLOCK.md). Flow per passage, an engagement-controlled transfer with recoil and a retarded field, local route selection and statistics under different observation rules. Existing rules, grades and falsifiers unchanged.
+
+- `isolated_link/` asks [what keeps a single relationship moving](isolated_link/ISOLATED_LINK.md). Free recoil, a trial tension law, local source balance, gapless reorganization and radar observations. Existing rules, grades and falsifiers unchanged.

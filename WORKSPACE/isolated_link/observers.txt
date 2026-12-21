@@ -1,0 +1,15 @@
+echo index, legs, start proper time, end proper time, radar distance, fast ticks, estimate, slow ticks, estimate
+1 2 0.0 2.2 1.1 22.0 1.1 0.0 0.0
+2 2 2.2 8.11712 2.95856 59.0 2.95 2.0 3.0
+3 2 8.11712 37.5488031 14.7158415 294.0 14.7 10.0 15.0
+4 2 37.5488031 205.8932999 84.1722484 1683.0 84.15 56.0 84.0
+5 2 205.8932999 1193.3127969 493.7097485 9875.0 493.75 329.0 493.5
+first echo, period, phases giving zero count of 300 1/10 0
+first echo, period, phases giving zero count of 300 1 0
+first echo, period, phases giving zero count of 300 3 80
+label, proper time, completed counts (period 3) A0 0.0 0
+label, proper time, completed counts (period 3) B0 0.0 0
+label, proper time, completed counts (period 3) B1 1.0 0
+label, proper time, completed counts (period 3) A1 1.0 0
+label, proper time, completed counts (period 3) A2 2.2 0
+identical event order and velocities at 2x scale, first radar distances 1.1 2.2
