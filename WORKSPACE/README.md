@@ -206,3 +206,5 @@ Work in progress, to be sorted into the results docs, open notes and record.
 - `opening/` asks [which place goes first](opening/OPENING.md). Identical local rules, start differences, simultaneous capacity, continuous activity costs and paired flow memories. Existing rules, grades and falsifiers unchanged.
 
 - `recovery/` asks [whether an exchange can correct its own timing](recovery/RECOVERY.md). Local pacing, first arrival differences, reserved or spent capacity, and flow at equal deadlines. Existing rules, grades and falsifiers unchanged.
+
+- `restart/` asks [whether the same places can start again](restart/RESTART.md). Post-break holdings, correction of a biased interval, opening with finite reaction time and flow memories on timed flights. Existing rules, grades and falsifiers unchanged.

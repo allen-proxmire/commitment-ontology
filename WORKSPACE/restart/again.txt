@@ -1,0 +1,41 @@
+kind, price each, first flights, ready after settlement, record, longest single-slot restart, example, final balances
+reserve 0 18 (1.0206, 1.0206) 0.9588 0 - (1.0206, 1.0206) 0.9588
+fee 0 18 (1.0206, 1.0206) 0.9588 0 - (1.0206, 1.0206) 0.9588
+reserve 3 18 (1.0206, 1.0206) 0.9588 0 - (1.0206, 1.0206) 0.9588
+fee 3 18 (0.9906, 0.9906) 1.0188 0 - (0.9906, 0.9906) 1.0188
+reserve 4 17 (2.0476, 0.0476) 0.9048 1 A (1.0136, 1.0136) 0.9728
+fee 4 17 (2.0076, 0.0076) 0.9848 0 - (2.0076, 0.0076) 0.9848
+reserve 5 16 (1.0746, 1.0746) 0.8508 2 AB (1.0106, 1.0106) 0.9788
+fee 5 16 (1.0246, 1.0246) 0.9508 0 - (1.0246, 1.0246) 0.9508
+reserve 10 15 (0.1016, 2.1016) 0.7968 3 BBA (1.0076, 1.0076) 0.9848
+fee 10 15 (0.0016, 2.0016) 0.9968 0 - (0.0016, 2.0016) 0.9968
+reserve 25 9 (2.2636, 0.2636) 0.4728 8 AABBAABB (2.0196, 0.0196) 0.9608
+fee 25 9 (2.0136, 0.0136) 0.9728 0 - (2.0136, 0.0136) 0.9728
+reserve 50 2 (1.449, 1.449) 0.102 14 ABBAABBAABBAAB (1.025, 1.025) 0.95
+fee 50 2 (0.949, 0.949) 1.102 0 - (0.949, 0.949) 1.102
+restart reserve
+one_slot 14 14 ABBAABBAABBAAB (1.025, 1.025) 0.95
+positive_reaction 14 1 ABBAABBAABBAAB (1.0237, 1.0237) 0.9526
+after_processing 13 1 ABABABABABABA (0.007, 2.007) 0.986
+two_slots 16 16 ABBAABBAABBAABBA (1.01, 1.01) 0.98
+same_price 0 0 - (1.449, 1.449) 0.102
+idle time and restart crossings [(0, 14), (0.5, 14), (1, 14), (5, 13), (10, 11), (20, 8), (30, 4), (40, 1), (41.5, 1), (41.51, 0)]
+restart fee
+one_slot 0 0 - (0.949, 0.949) 1.102
+positive_reaction 0 0 - (0.949, 0.949) 1.102
+after_processing 0 0 - (0.949, 0.949) 1.102
+two_slots 0 0 - (0.949, 0.949) 1.102
+same_price 0 0 - (0.449, 0.449) 2.102
+idle time and restart crossings [(0, 0), (0.5, 0), (1, 0), (5, 0), (10, 0), (20, 0), (30, 0), (40, 0), (41.5, 0), (41.51, 0)]
+repost cents 41 one whole trip low 0.005
+repost cents 42 one whole trip low -0.005
+repost cents 43 one whole trip low -0.015
+repost cents 49 one whole trip low -0.075
+repost cents 50 one whole trip low -0.085
+successive exact restarts 1 14 ABBAABBAABBAAB ((1.025, 1.025), 0.95)
+successive exact restarts 2 0 - ((1.025, 1.025), 0.95)
+extra dismantling hypothesis: each holding releases .99 and pays .01
+reserve 0 ((2.439, 2.439), 0.122) 14 14 ((1.025, 1.025), 0.95)
+reserve 50 ((2.439, 2.439), 0.122) 2 2 ((1.388, 1.388), 0.224)
+fee 0 ((1.939, 1.939), 1.122) 2 2 ((0.885, 0.885), 1.23)
+fee 50 ((1.939, 1.939), 1.122) 2 2 ((0.388, 0.388), 2.224)
