@@ -1,0 +1,6 @@
+peak U, integrated draw, derivative error 0.05000000000000001 3.1387556 1.8e-08
+route e^U, optical e^2U at peak 1.0512711 1.1051709
+s, stock ratio, imposed spatial mass ratio, imposed optical mass ratio
+1.0 1.0 1.04875481 1.09849636
+2.0 1.0 1.05233947 1.10793257
+4.0 1.0 1.04757964 1.098732
