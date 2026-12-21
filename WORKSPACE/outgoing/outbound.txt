@@ -1,0 +1,46 @@
+rule marker third_departure length stop low_cash settlement record
+none 0 213 2 gap 14418 (14489, 14418) 1093
+landing 0 173 2 gap 14418 (14489, 14418) 1093
+timer 0 142 18 funds 253 (10153, 10082) 9765
+completion 0 142 18 funds 253 (10153, 10082) 9765
+progress 10 93 2 slots 14368 (14489, 14368) 1143
+progress 19 111 3 gap 4128 (24249, 4128) 1623
+progress 20 113 18 funds 232 (10153, 10032) 9815
+progress 25 123 18 funds 222 (10153, 10032) 9815
+progress 30 133 18 funds 212 (10153, 10032) 9815
+progress 34 141 18 funds 204 (10153, 10032) 9815
+progress 35 143 18 funds 202 (10153, 10032) 9815
+progress 36 145 18 funds 200 (10153, 10032) 9815
+progress 40 153 18 funds 192 (10153, 10032) 9815
+progress 49 171 18 funds 174 (10153, 10032) 9815
+progress 50 173 2 gap 14368 (14489, 14368) 1143
+all good markers [20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49]
+variable first processing only, then variable first outgoing travel only
+work timer 90 1 90 [((18, 'funds'), 90)]
+work completion 59 11 69 [((2, 'gap'), 21), ((3, 'gap'), 10), ((18, 'funds'), 59)]
+work progress 90 1 90 [((18, 'funds'), 90)]
+travel timer 59 71 129 [((2, 'gap'), 11), ((3, 'gap'), 11), ((18, 'funds'), 59)]
+travel completion 59 71 129 [((2, 'gap'), 11), ((3, 'gap'), 11), ((18, 'funds'), 59)]
+travel progress 81 60 140 [((18, 'funds'), 81)]
+travel 60 timer, progress (2, 'gap') (18, 'funds')
+travel 70 timer, progress (2, 'gap') (18, 'funds')
+travel 80 timer, progress (18, 'funds') (18, 'funds')
+travel 90 timer, progress (18, 'funds') (18, 'funds')
+travel 100 timer, progress (18, 'funds') (18, 'funds')
+travel 110 timer, progress (18, 'funds') (18, 'funds')
+travel 120 timer, progress (18, 'funds') (18, 'funds')
+travel 130 timer, progress (3, 'gap') (18, 'funds')
+travel 140 timer, progress (3, 'gap') (18, 'funds')
+first reply 71 max report fee for 18 252 default (18, 'funds', 202, (10153, 10032), 9815)
+first reply 90 max report fee for 18 214 default (18, 'funds', 164, (10134, 9994), 9872)
+first reply 100 max report fee for 18 194 default (18, 'funds', 144, (10124, 9974), 9902)
+capacity control: add an independent carrier on the report leg only
+20 91 111 peak 3
+25 96 121 peak 3
+29 100 129 peak 2
+35 106 141 peak 2
+49 120 169 peak 2
+stress first B flight .80..1.20, later .96..1.04, 615 cases per rule
+timer [((False, 'gap'), 44), ((True, 'funds'), 566), ((True, 'gap'), 5)]
+progress [((False, 'gap'), 5), ((True, 'funds'), 608), ((True, 'gap'), 2)]
+completion [((False, 'gap'), 44), ((True, 'funds'), 566), ((True, 'gap'), 5)]
