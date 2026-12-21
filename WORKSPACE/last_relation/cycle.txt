@@ -1,0 +1,30 @@
+source, payload(s), record, remaining ring [3993] 7 0
+ episodes, first, last, final P 555 (3993, 14, 11, 3966) (103, 2, 2, 100) 100
+source, payload(s), record, remaining star [3993] 7 0
+ episodes, first, last, final P 555 (3993, 14, 11, 3966) (103, 2, 2, 100) 100
+source, payload(s), record, remaining joined [3993] 7 0
+ episodes, first, last, final P 555 (3993, 14, 11, 3966) (103, 2, 2, 100) 100
+source, payload(s), record, remaining separate [1997, 1997] 6 0
+ episodes, first, last, final P 438 (1997, 6, 6, 1986) (102, 2, 2, 99) 99
+ episodes, first, last, final P 438 (1997, 6, 6, 1986) (102, 2, 2, 99) 99
+children, episodes, final, created-count histogram 2 555 100 [(2, 366), (6, 144), (12, 1), (14, 44)]
+first peak under expand-first, return-first, 12 random 14 6 11 14 12 11 10 11 11 11 12 10 13 14
+ episode, in, places created, out 1 3993 14 3966
+ episode, in, places created, out 45 2805 12 2782
+ episode, in, places created, out 46 2782 6 2771
+ episode, in, places created, out 190 1198 2 1195
+ episode, in, places created, out 555 103 2 100
+children, episodes, final, created-count histogram 3 550 99 [(2, 363), (8, 187)]
+first peak under expand-first, return-first, 12 random 8 5 8 8 8 8 7 7 6 8 8 8 8 8
+ episode, in, places created, out 1 3993 8 3978
+ episode, in, places created, out 188 1188 2 1185
+ episode, in, places created, out 550 102 2 99
+start, episodes, end 99 0 99
+start, episodes, end 100 0 100
+start, episodes, end 101 0 101
+start, episodes, end 102 1 99
+start, episodes, end 103 1 100
+start, episodes, end 104 1 101
+start, episodes, end 105 2 99
+start, episodes, end 3993 555 100
+zero charge, episodes checked, end 1000 4000

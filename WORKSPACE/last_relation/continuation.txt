@@ -1,0 +1,22 @@
+side, shared payment, first pair funded, grows beyond pair, second restart, largest episode, last P range
+4 False 12 0 0 2 0.99 0.99
+successive sizes [2] [2] [2] [2] [2] [2] [2] [2] [2] [2] [2] [2]
+side, shared payment, first pair funded, grows beyond pair, second restart, largest episode, last P range
+4 True 0 0 0 0 0.99 0.99
+successive sizes [] [] [] [] [] [] [] [] [] [] [] []
+side, shared payment, first pair funded, grows beyond pair, second restart, largest episode, last P range
+6 False 12 1 1 6 0.99 0.99
+successive sizes [2] [2] [2] [2] [6, 2] [2] [2] [2] [2] [2] [2] [2]
+side, shared payment, first pair funded, grows beyond pair, second restart, largest episode, last P range
+6 True 0 0 0 0 0.99 0.99
+successive sizes [] [] [] [] [] [] [] [] [] [] [] []
+side, shared payment, first pair funded, grows beyond pair, second restart, largest episode, last P range
+8 False 12 4 4 6 0.99 0.99
+successive sizes [6, 2] [2] [2] [2] [2] [6, 2] [6, 2] [6, 2] [2] [2] [2] [2]
+side, shared payment, first pair funded, grows beyond pair, second restart, largest episode, last P range
+8 True 0 0 0 0 0.99 0.99
+successive sizes [] [] [] [] [] [] [] [] [] [] [] []
+reference start, share cost, first created, remainder 39.93 False 14 1.12
+reference start, share cost, first created, remainder 39.93 True 14 0.99
+reference start, share cost, first created, remainder 40.0 False 14 1.56
+reference start, share cost, first created, remainder 40.0 True 14 0.99

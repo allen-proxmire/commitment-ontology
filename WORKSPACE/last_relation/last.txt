@@ -1,0 +1,16 @@
+hundredths per end | before spare | after expiry | enough for one fresh pair at 102
+50 0 99 False
+51 2 101 False
+55 10 109 True
+100 100 199 True
+500 900 999 True
+last pair before release P,R 100 900
+release only P,R 100 900
+release plus terminal cost P,R 99 901
+same totals permit opposite matching results, out of 201 possible totals: 50 range 100 149
+sites (P,R) (50, 50) (50, 50) both can pay True
+sites (P,R) (25, 75) (75, 25) both can pay False
+pairs | each after fee | joint amount if pooled | affordable seeds separately vs pooled
+1 99 99 0 0
+2 99 198 0 1
+256 99 25344 0 248

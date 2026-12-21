@@ -154,3 +154,5 @@ Work in progress, to be sorted into the results docs, open notes and record.
 - `maintenance/` asks [what must possibility do to sustain a relationship?](maintenance/MAINTENANCE.md) Tests reciprocal passage, permanent cost and link supply, wave response, fixed physical distances on refined webs, and two timing rules as stock relaxes. Existing rules, grades and falsifiers unchanged.
 
 - `renewal/` asks [whether local clocks can outlast the paths between them](renewal/RENEWAL.md). Reciprocal schedules, local clock counts, retirement of links, closed budgets and delayed returns. Existing rules, grades and falsifiers unchanged.
+
+- `last_relation/` asks [what remains when the last relationship ends](last_relation/LAST_RELATION.md). Same-event release, isolated places, local handoffs and trials of fresh web formation with and without ongoing costs. Existing rules, grades and falsifiers unchanged.
