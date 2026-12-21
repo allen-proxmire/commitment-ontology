@@ -188,3 +188,5 @@ Work in progress, to be sorted into the results docs, open notes and record.
 - `arrival_order/` asks [whether arriving traffic can supply the choices in P1](arrival_order/ARRIVAL_ORDER.md). Deterministic timing and local memory, whole transfers on an open web, tolerated gaps and traffic-triggered writes. Existing rules, grades and falsifiers unchanged.
 
 - `record_clock/` asks [how much history a relationship needs](record_clock/RECORD_CLOCK.md). Single-count tests for P1, repeat intervals and field costs, finite gap reserves and feedback from the last exchange. Existing rules, grades and falsifiers unchanged.
+
+- `mobile_counts/` asks [what travels with a commitment and what stays at a place](mobile_counts/MOBILE_COUNTS.md). Consecutive offers under movement, actual round trips and field costs, gradual reserve returns and reading a graph after direction marks disappear. Existing rules, grades and falsifiers unchanged.
