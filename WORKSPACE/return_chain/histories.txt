@@ -1,0 +1,25 @@
+n= 1 peak and ever [('nested', 1, 1), ('serial', 1, 1), ('repeat', 1, 1)]
+ordinary, and hypothetical full rail dephasing: bright, dark
+[0.89627876 0.        ] [0.44813938 0.44813938]
+n= 2 peak and ever [('nested', 2, 2), ('serial', 1, 2), ('repeat', 1, 1)]
+ordinary, and hypothetical full rail dephasing: bright, dark
+[0.83443051 0.        ] [0.41721525 0.41721525]
+n= 4 peak and ever [('nested', 4, 4), ('serial', 1, 4), ('repeat', 1, 1)]
+ordinary, and hypothetical full rail dephasing: bright, dark
+[0.75303769 0.        ] [0.37651885 0.37651885]
+n= 8 peak and ever [('nested', 8, 8), ('serial', 1, 8), ('repeat', 1, 1)]
+ordinary, and hypothetical full rail dephasing: bright, dark
+[0.65511368 0.        ] [0.32755684 0.32755684]
+n= 16 peak and ever [('nested', 16, 16), ('serial', 1, 16), ('repeat', 1, 1)]
+ordinary, and hypothetical full rail dephasing: bright, dark
+[0.54731601 0.        ] [0.273658 0.273658]
+n=8 imperfect erasure. Per-pair independent overlap r, rail visibility, bright, dark
+1 1 [0.65511368 0.        ]
+0.99 0.9227447 [0.62980817 0.0253055 ]
+0.95 0.6634204 [0.54486474 0.11024894]
+0.9 0.4304672 [0.46855932 0.18655436]
+0.5 0.0039062 [0.32883636 0.32627732]
+0 0 [0.32755684 0.32755684]
+nested visibility at sigma=.1 per completed pair 0.9231163463866358
+serial visibility at sigma=.1 per completed pair 0.9231163463866358
+repeat visibility at sigma=.1 per completed pair 0.5272924240430485

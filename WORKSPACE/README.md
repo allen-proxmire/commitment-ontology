@@ -136,3 +136,5 @@ Work in progress, to be sorted into the results docs, open notes and record.
 - `present_relations/` asks [what a detector must remember to count distinct quanta](present_relations/PRESENT_RELATIONS.md). Tests of a matched phase delay, equal-energy packets, reversible frequency conversion and two independently addressable detectors with a controlled optical return. Existing rules, grades and falsifiers unchanged.
 
 - `participation/` asks [what survives a second visit](participation/PARTICIPATION.md). Phase flips, passive exchange, finite-bandwidth return, shared recipients and frame dependence of simultaneous counts. Existing rules, grades and falsifiers unchanged.
+
+- `return_chain/` tests [what one returning photon can tell us](return_chain/RETURN_CHAIN.md). Passive propagation, a shared change with matched optical spectra, causal signals and reversible routes that distinguish proposed counting rules. Existing rules, grades and falsifiers unchanged.
