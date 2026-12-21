@@ -174,3 +174,5 @@ Work in progress, to be sorted into the results docs, open notes and record.
 - `isolated_link/` asks [what keeps a single relationship moving](isolated_link/ISOLATED_LINK.md). Free recoil, a trial tension law, local source balance, gapless reorganization and radar observations. Existing rules, grades and falsifiers unchanged.
 
 - `link_stress/` asks [whether a single relationship can hold itself together](link_stress/LINK_STRESS.md). Static stiffness and work, a bound for staggered returns at unequal ends, local supply failure and the cost of readable histories. Existing rules, grades and falsifiers unchanged.
+
+- `link_cycle/` asks [what carries a relationship past balance](link_cycle/LINK_CYCLE.md). Phase on one C6 bond, the symmetry of force, coupled stretch energy, variable pull, delayed whole-unit transfers and information in existing records. Existing rules, grades and falsifiers unchanged.
