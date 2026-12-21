@@ -1,0 +1,10 @@
+return lag, first drop, total loss, final degree, lowest P, final P
+1 None None 6 4.97 4.97
+32 None None 6 4.04 4.04
+66 None None 6 3.02 3.02
+67 67 None 5 2.995 3.325
+80 67 None 5 2.67 3.0
+100 67 None 4 2.24 3.0
+150 67 None 2 1.455 3.5
+300 67 297 0 0.5 5.0
+500 67 297 0 0.5 5.0

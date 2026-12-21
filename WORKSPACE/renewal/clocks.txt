@@ -1,0 +1,15 @@
+fed cost, Fcenter, center/mid/boundary counts in 100000, inflow 0.005 4.642089 92841 96354 100000 0.00464209
+fed cost, Fcenter, center/mid/boundary counts in 100000, inflow 0.01 4.350237 87004 93276 100000 0.00870047
+fed cost, Fcenter, center/mid/boundary counts in 100000, inflow 0.02 3.896448 77928 88277 100000 0.01558579
+hold cost 0 0 F at probes, terminal N, actual counts (last 1000), total record
+5.0 5.0 1.0 1.0 1000.0 1000.0 0.0
+mean times, two shares then roles then roles in local units 16.0 16.0 16.0 16.0 16.0 16.0
+hold cost 1 0 F at probes, terminal N, actual counts (last 1000), total record
+4.5 4.5 0.8181818 1.0 818.0 1000.0 0.0
+mean times, two shares then roles then roles in local units 19.753086 19.753086 21.728395 17.777778 17.777778 17.777778
+hold cost 1 1e-05 F at probes, terminal N, actual counts (last 1000), total record
+4.4491862 4.4528148 0.8164864 1.0 816.0 1000.0 3.13622
+mean times, two shares then roles then roles in local units 20.209766 20.171097 22.024062 17.964898 17.982346 17.964898
+hold cost 0 1e-05 F at probes, terminal N, actual counts (last 1000), total record
+4.9375288 4.9424713 1.0 1.0 1000.0 1000.0 3.84
+mean times, two shares then roles then roles in local units 16.410268 16.371811 16.203835 16.184838 16.203835 16.184838

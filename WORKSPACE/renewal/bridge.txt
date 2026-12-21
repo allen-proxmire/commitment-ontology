@@ -1,0 +1,13 @@
+transport priority cut cause mean_P counts_at_cut rounds_observed additional_counts
+0 999 43 bridge 3.72303 33 33 33 33 40 30 31 30 31
+0 -1 43 within 3.723106 33 33 33 33 40 30 31 30 31
+0.1 999 48 within 3.574242 38 37 38 37 40 30 31 30 31
+0.1 -1 48 within 3.574242 38 37 38 37 40 30 31 30 31
+1 999 50 bridge 3.514621 40 40 40 40 40 31 31 31 31
+1 -1 50 within 3.514697 40 40 40 40 40 31 31 31 31
+random priorities, full relaxation, 12 seeds each
+links separated survived40 cut_min_median_max min_extra_per_clock remaining_cross_links_cases
+1 12 12 50.0 50.0 156.0 22 6
+4 12 12 49.0 67.0 118.0 26 11
+16 12 12 32.0 49.0 156.0 22 12
+64 12 12 29.0 44.0 151.0 23 12

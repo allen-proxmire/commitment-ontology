@@ -152,3 +152,5 @@ Work in progress, to be sorted into the results docs, open notes and record.
 - `flow_curvature/` tests [whether matter changes the distance inferred from possibility flow](flow_curvature/FLOW_CURVATURE.md). Static stock response, spatial curvature and two centers, finite and growing irregular webs, directional light and gravity comparisons, and P4 versus link supply. Existing rules, grades and falsifiers unchanged.
 
 - `maintenance/` asks [what must possibility do to sustain a relationship?](maintenance/MAINTENANCE.md) Tests reciprocal passage, permanent cost and link supply, wave response, fixed physical distances on refined webs, and two timing rules as stock relaxes. Existing rules, grades and falsifiers unchanged.
+
+- `renewal/` asks [whether local clocks can outlast the paths between them](renewal/RENEWAL.md). Reciprocal schedules, local clock counts, retirement of links, closed budgets and delayed returns. Existing rules, grades and falsifiers unchanged.
