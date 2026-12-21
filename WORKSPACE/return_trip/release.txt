@@ -1,0 +1,47 @@
+n, required A and B, total, minimum early at equal start (ten-thousandths)
+1 10340 240 10580 0
+2 10540 10540 21080 0
+3 20840 10740 31580 0
+4 21040 20940 41980 0
+5 31240 20940 52180 6240
+6 31240 21540 52780 6240
+7 31840 21540 53380 6840
+8 31840 22140 53980 6840
+9 32440 22140 54580 7440
+10 32440 22740 55180 7440
+11 33040 22740 55780 8040
+12 33040 23340 56380 8040
+13 33640 23340 56980 8640
+14 33640 23940 57580 8640
+15 34240 23940 58180 9240
+16 34240 24540 58780 9240
+17 34840 24540 59380 None
+18 34840 25140 59980 None
+19 35440 25140 60580 None
+splits 4 0 80
+splits 4 9900 179
+splits 5 0 0
+splits 5 9900 173
+splits 10 0 0
+splits 10 9900 143
+splits 16 0 0
+splits 16 9900 107
+early cash, single, double, two independent openers (paid, uninterrupted)
+0 (4, 4) (18, 18) (18, 18)
+1000 (4, 4) (18, 18) (18, 18)
+2500 (4, 4) (18, 18) (18, 18)
+5000 (4, 4) (18, 18) (18, 18)
+7500 (10, 10) (18, 18) (18, 18)
+9900 (16, 16) (18, 18) (18, 18)
+restart after 0.10 idle, first sender B, no re-posting
+reserve retire 0 late 2 early 14 minimum advances for 2,3,4,10 0 6260 6260 8060
+reserve retire 1 late 2 early 14 minimum advances for 2,3,4,10 0 6260 6260 8060
+reserve retire 2 late 4 early 14 minimum advances for 2,3,4,10 0 0 0 8060
+reserve retire 3 late 4 early 14 minimum advances for 2,3,4,10 0 0 0 8060
+fee retire 0 late 0 early 0 minimum advances for 2,3,4,10 None None None None
+fee retire 1 late 0 early 0 minimum advances for 2,3,4,10 None None None None
+fee retire 2 late 1 early 2 minimum advances for 2,3,4,10 960 None None None
+fee retire 3 late 2 early 2 minimum advances for 2,3,4,10 0 None None None
+second reply at .01 through 1.00, 18 continuous iff .40 through 1.00
+reserve each 240 (18, 18)
+reserve each 241 (17, 17)

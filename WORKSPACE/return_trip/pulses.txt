@@ -1,0 +1,13 @@
+stage trials method full exact within_.02 exact_gained_vs_first_reference exact_lost
+two 3360 repair 2475 1757 1773 276 467
+two 3360 tag 2650 1906 1914 324 366
+two 3360 anomaly 2650 1948 1952 0 0
+two 3360 middle 2650 1764 1776 0 184
+same_turn 672 repair 507 309 317 69 130
+same_turn 672 tag 538 340 348 69 99
+same_turn 672 anomaly 538 370 374 0 0
+same_turn 672 middle 538 370 374 0 0
+reference 2688 repair 2232 2232 2232 868 97
+reference 2688 tag 2336 2336 2336 875 0
+reference 2688 anomaly 2336 1461 1465 0 0
+reference 2688 middle 2336 2150 2150 689 0

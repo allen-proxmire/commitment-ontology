@@ -1,0 +1,73 @@
+rule window reaction paid consecutive word last_landing
+none 0 0 1 1 A 1.0
+none 2 2 1 1 A 1.0
+none 39 0 1 1 A 1.0
+none 40 0 1 1 A 1.0
+none 40 2 1 1 A 1.0
+none 70 0 1 1 A 1.0
+land 0 0 4 4 ABAB 4.0
+land 2 2 4 1 ABAB 4.06
+land 39 0 4 4 ABAB 4.0
+land 40 0 4 4 ABAB 4.0
+land 40 2 4 1 ABAB 4.06
+land 70 0 4 4 ABAB 4.0
+clear 0 0 1 1 A 1.0
+clear 2 2 1 1 A 1.0
+clear 39 0 1 1 A 1.0
+clear 40 0 15 1 ABABABABABABABA 20.6
+clear 40 2 15 1 ABABABABABABABA 20.6
+clear 70 0 15 1 ABABABABABABABA 20.6
+double 0 0 2 2 AB 2.0
+double 2 2 2 1 AB 2.02
+double 39 0 2 2 AB 2.0
+double 40 0 18 18 ABBAABBAABBAABBAAB 13.2
+double 40 2 15 1 ABBABABABABABAB 18.82
+double 70 0 18 18 ABBAABBAABBAABBAAB 13.2
+two 0 0 2 2 AB 1.7
+two 2 2 2 2 AB 1.7
+two 39 0 2 2 AB 1.7
+two 40 0 18 18 ABBAABBAABBAABBAAB 12.9
+two 40 2 18 18 ABBAABBAABBAABBAAB 12.9
+two 70 0 18 18 ABBAABBAABBAABBAAB 12.9
+double funded start times [0.0, 1.0, 1.4, 2.4, 2.8, 3.8, 4.2, 5.2, 5.6, 6.6, 7.0, 8.0, 8.4, 9.4, 9.8, 10.8, 11.2, 12.2]
+last, next (240, (10140, 10140), 9720) (-100, (19900, -100), 10200)
+double locked each 0.0 18 18
+double locked each 0.01 18 18
+double locked each 0.05 16 16
+double locked each 0.1 14 14
+double locked each 0.25 9 9
+double locked each 0.5 2 2
+two funded start times [0.0, 0.7, 1.4, 2.1, 2.8, 3.5, 4.2, 4.9, 5.6, 6.3, 7.0, 7.7, 8.4, 9.1, 9.8, 10.5, 11.2, 11.9]
+last, next (270, (10170, 10170), 9660) (-100, (19900, -100), 10200)
+two locked each 0.0 18 18
+two locked each 0.01 18 18
+two locked each 0.05 16 16
+two locked each 0.1 14 14
+two locked each 0.25 9 9
+two locked each 0.5 2 2
+second launch delay after first landing, both responses require permission
+20 18 3 ABBAABBAABBAABBAAB 13.2
+39 18 3 ABBAABBAABBAABBAAB 13.2
+40 18 18 ABBAABBAABBAABBAAB 13.2
+41 18 18 ABBAABBAABBAABBAAB 13.2
+50 18 18 ABBAABBAABBAABBAAB 13.2
+60 18 18 ABBAABBAABBAABBAAB 13.2
+70 18 18 ABBAABBAABBAABBAAB 13.2
+80 18 18 ABBAABBAABBAABBAAB 13.2
+90 18 18 ABBAABBAABBAABBAAB 13.2
+99 18 18 ABBAABBAABBAABBAAB 13.2
+100 18 18 ABBAABBAABBAABBAAB 13.2
+101 18 2 ABBAABBAABBAABBAAB 13.2
+stress jitter window second_delay minimum_wait frequency(total uninterrupted)
+1 40 40 0 [(2, 149), (3, 169), (4, 65), (5, 52), (6, 20), (7, 13), (8, 6), (9, 8), (10, 4), (11, 8), (12, 2), (13, 1), (15, 1), (17, 1), (18, 1)]
+1 44 40 0 [(3, 169), (5, 69), (7, 31), (9, 33), (11, 24), (13, 11), (15, 17), (17, 11), (18, 135)]
+1 44 40 44 [(18, 500)]
+1 70 70 0 [(18, 500)]
+1 70 40 44 [(18, 500)]
+4 40 40 0 [(2, 214), (3, 190), (4, 48), (5, 28), (6, 11), (7, 5), (9, 2), (10, 2)]
+4 44 40 0 [(3, 230), (5, 69), (7, 31), (9, 17), (11, 17), (13, 11), (15, 8), (17, 8), (18, 109)]
+4 44 40 44 [(18, 500)]
+4 70 70 0 [(17, 1), (18, 499)]
+4 70 40 44 [(18, 500)]
+fixed .44 0 (18, 18, 'ABBAABBAABBAABBAAB', 13.52) (208, (10108, 10108), 9784)
+fixed .44 2 (18, 1, 'ABBAABBAABBAABBAAB', 13.54) (206, (10106, 10106), 9788)
