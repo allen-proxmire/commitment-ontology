@@ -1,0 +1,24 @@
+follower cutoff shared_observations 1 1 [(0,)]
+follower cutoff shared_observations 1 2 [(0, 1)]
+follower cutoff shared_observations 0 1 [(0,)]
+follower cutoff shared_observations 0 2 []
+p follower due_error two_ticks_error 0.01 1 0.005 5e-05
+p follower due_error two_ticks_error 0.01 0 0.005 0.0
+p follower due_error two_ticks_error 0.05 1 0.025 0.00125
+p follower due_error two_ticks_error 0.05 0 0.025 0.0
+p follower due_error two_ticks_error 0.1 1 0.05 0.005
+p follower due_error two_ticks_error 0.1 0 0.05 0.0
+p follower due_error two_ticks_error 0.25 1 0.125 0.03125
+p follower due_error two_ticks_error 0.25 0 0.125 0.0
+pending, one-way and echoed minimum balances 0 (108, 211) (219, 317)
+pending, one-way and echoed minimum balances 1 (108, 111) (219, 217)
+pending, one-way and echoed minimum balances 2 (106, 211) (119, 317)
+pending, one-way and echoed minimum balances 3 (106, 111) (119, 217)
+initial left right last_safe_start_one_way last_safe_start_echo
+200 200 -1 -1
+225 225 5 -1
+250 250 13 -1
+300 300 29 -1
+400 200 30 -1
+400 400 63 27
+500 500 97 60

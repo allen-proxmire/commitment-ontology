@@ -192,3 +192,5 @@ Work in progress, to be sorted into the results docs, open notes and record.
 - `mobile_counts/` asks [what travels with a commitment and what stays at a place](mobile_counts/MOBILE_COUNTS.md). Consecutive offers under movement, actual round trips and field costs, gradual reserve returns and reading a graph after direction marks disappear. Existing rules, grades and falsifiers unchanged.
 
 - `shared_passage/` asks [how much existing traffic can carry](shared_passage/SHARED_PASSAGE.md). Combined local record, rerouting occupied links, signals from missing trips, local reserve payouts and reading a graph through ordinary delays. Existing rules, grades and falsifiers unchanged.
+
+- `closed_pair/` asks [when a finite pair loses its choice to signal](closed_pair/CLOSED_PAIR.md). Joint funding of crossings and record, late arrivals, lifetime bounds at fixed mean flow, and reserve payouts based on current need. Existing rules, grades and falsifiers unchanged.
