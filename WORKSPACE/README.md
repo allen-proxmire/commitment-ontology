@@ -178,3 +178,5 @@ Work in progress, to be sorted into the results docs, open notes and record.
 - `link_cycle/` asks [what carries a relationship past balance](link_cycle/LINK_CYCLE.md). Phase on one C6 bond, the symmetry of force, coupled stretch energy, variable pull, delayed whole-unit transfers and information in existing records. Existing rules, grades and falsifiers unchanged.
 
 - `pair_exchange/` asks [when two patterns can pull on a relationship](pair_exchange/PAIR_EXCHANGE.md). Neutral pair dynamics, field spreading, conditional P1 flow and memory, one traveling reserve and anonymous network records. Existing rules, grades and falsifiers unchanged.
+
+- `network_feed/` asks [which relationships hold and what they can remember](network_feed/NETWORK_FEED.md). Electric flux on open and narrow networks, a counting argument for P1, paid handoffs and a three-hop read with equal local record totals. Existing rules, grades and falsifiers unchanged.

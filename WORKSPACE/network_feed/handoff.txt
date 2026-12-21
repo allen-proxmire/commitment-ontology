@@ -1,0 +1,38 @@
+start, hold, max slots with one departure, with extra, total packets, unspent, example (sender) (2.0, 2.0) 0 11 11 11 1.4530242 L R L R L R L R L R L
+start, hold, max slots with one departure, with extra, total packets, unspent, example (sender) (2.0, 2.0) 1 5 5 5 2.8422837 L R R L L
+start, hold, max slots with one departure, with extra, total packets, unspent, example (sender) (2.0, 2.0) 2 2 2 2 3.5369135 L R
+start, hold, max slots with one departure, with extra, total packets, unspent, example (sender) (2.0, 2.0) 3 2 2 2 3.5369135 L R
+start, hold, max slots with one departure, with extra, total packets, unspent, example (sender) (1.5, 2.5) 0 8 8 8 2.147654 L R L R L R L R
+start, hold, max slots with one departure, with extra, total packets, unspent, example (sender) (1.5, 2.5) 1 8 8 8 2.147654 L R R L L R R L
+start, hold, max slots with one departure, with extra, total packets, unspent, example (sender) (1.5, 2.5) 2 2 2 2 3.5369135 L R
+start, hold, max slots with one departure, with extra, total packets, unspent, example (sender) (1.5, 2.5) 3 2 2 2 3.5369135 L R
+start, hold, max slots with one departure, with extra, total packets, unspent, example (sender) (2.5, 1.5) 0 8 8 8 2.147654 L L R L R L R L
+start, hold, max slots with one departure, with extra, total packets, unspent, example (sender) (2.5, 1.5) 1 8 8 8 2.147654 L L R R L L R R
+start, hold, max slots with one departure, with extra, total packets, unspent, example (sender) (2.5, 1.5) 2 2 2 2 3.5369135 L L
+start, hold, max slots with one departure, with extra, total packets, unspent, example (sender) (2.5, 1.5) 3 2 2 2 3.5369135 L L
+start, hold, max slots with one departure, with extra, total packets, unspent, example (sender) (3.0, 3.0) 0 17 17 17 2.0637647 L L R L R L R L R L R L R L R L R
+start, hold, max slots with one departure, with extra, total packets, unspent, example (sender) (3.0, 3.0) 1 17 17 17 2.0637647 L L R R L L R R L L R R L L R R L
+start, hold, max slots with one departure, with extra, total packets, unspent, example (sender) (3.0, 3.0) 2 11 11 11 3.4530242 L L R R R L L L R R R
+start, hold, max slots with one departure, with extra, total packets, unspent, example (sender) (3.0, 3.0) 3 5 5 5 4.8422837 L L R R R
+start, hold, max slots with one departure, with extra, total packets, unspent, example (sender) (4.0, 4.0) 0 28 28 28 1.516789 L L L R L R L R L R L R L R L R R L R L R L R L R L R L
+start, hold, max slots with one departure, with extra, total packets, unspent, example (sender) (4.0, 4.0) 1 22 22 22 2.9060485 L L L R R L L R R L L R R L L R R R L L R R
+start, hold, max slots with one departure, with extra, total packets, unspent, example (sender) (4.0, 4.0) 2 17 17 17 4.0637647 L L L R R R L L L R R R L L L R R
+start, hold, max slots with one departure, with extra, total packets, unspent, example (sender) (4.0, 4.0) 3 17 17 17 4.0637647 L L L R R R R L L L L R R R R L L
+base one-slot hold, full trace
+slot, send left/right, usable left/right after, locked, record 1 1 0 0.938769 1.829688 1 0.231543
+slot, send left/right, usable left/right after, locked, record 2 0 1 0.887538 1.649376 1 0.463087
+slot, send left/right, usable left/right after, locked, record 3 0 1 1.836307 0.469063 1 0.69463
+slot, send left/right, usable left/right after, locked, record 4 1 0 1.775076 0.298751 1 0.926173
+slot, send left/right, usable left/right after, locked, record 5 1 0 0.713845 1.128439 1 1.157716
+equal start, endpoint activity, ray cost, turn cost, hold 0..3 durations
+True 0.0 0.0 [12, 6, 2, 2]
+True 0.02 0.0 [11, 5, 2, 2]
+True 0.02 0.01 [11, 5, 2, 2]
+True 0.02 0.05 [10, 5, 2, 2]
+False 0.02 0.01 [66, 66, 2, 2]
+minimum reusable whole units for unlimited duty ignoring draw 0 1
+minimum reusable whole units for unlimited duty ignoring draw 1 2
+minimum reusable whole units for unlimited duty ignoring draw 2 3
+minimum reusable whole units for unlimited duty ignoring draw 3 4
+minimum reusable whole units for unlimited duty ignoring draw 4 5
+extra cargo extended survival in 0 of 507 additional grid tests
