@@ -140,3 +140,5 @@ Work in progress, to be sorted into the results docs, open notes and record.
 - `return_chain/` tests [what one returning photon can tell us](return_chain/RETURN_CHAIN.md). Passive propagation, a shared change with matched optical spectra, causal signals and reversible routes that distinguish proposed counting rules. Existing rules, grades and falsifiers unchanged.
 
 - `reversal_record/` asks [what can remain after reversal](reversal_record/REVERSAL_RECORD.md). P6 retention and readable-record bounds, exact and partial restoration, recoil and finite memory, and two schedules with the same power spectrum but different peak participation. Existing rules, grades and falsifiers unchanged.
+
+- `stock_feedback/` asks [whether a disturbance can trigger commitment](stock_feedback/STOCK_FEEDBACK.md). Free amount versus fraction, an obstruction to delayed flow under P4, finite pulses, optical feedback and a later record-controlled probe. Existing rules, grades and falsifiers unchanged.

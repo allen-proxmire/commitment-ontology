@@ -1,0 +1,13 @@
+strength, prior visibility, later L for pure L, L for maximally mixed, decomposition error
+0.0 1 0.5 0.5 5.5511151231e-17
+0.25 0.96824583655 0.4999910239 0.5 8.3266726847e-17
+0.5 0.86602540378 0.49998204781 0.5 1.1102230246e-16
+0.9 0.43588989435 0.49996768605 0.5 8.3266726847e-17
+1.0 0 0.49996409561 0.5 5.5511151231e-17
+common clock factor tests, r=V/(hbar Gamma), rescaled weak rate / unscaled
+1.0 0.01 1.0
+0.9998563927642954 0.01 0.9998563927642954
+0.5 0.01 0.5
+0.05 0.01 0.049999999999999996
+delta=1 single-link static log drop=9.2306e-28 carrier shift scale per s=2.22913e-12
+delta=0.0001 single-link static log drop=9.2306e-30 carrier shift scale per s=2.22913e-14
