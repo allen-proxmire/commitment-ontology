@@ -1,0 +1,26 @@
+turn, time covered, flights, spent, word, departures 0.0 11.35284808 12 2.6480899 LRLRLRLRLRLR [ 0.        0.352848  1.352848  2.352848  3.352848  4.352848  5.352848
+  6.352848  7.352848  8.352848  9.352848 10.352848]
+turn, time covered, flights, spent, word, departures 0.001 6.61304575 7 1.5428147 RLLRRLL [0.       0.613046 1.613046 2.613046 3.613046 4.613046 5.613046]
+turn, time covered, flights, spent, word, departures 0.1 6.51404575 7 1.522862 RLLRRLL [0.       0.514046 1.514046 2.514046 3.514046 4.514046 5.514046]
+turn, time covered, flights, spent, word, departures 0.25 6.36404575 7 1.4926305 RLLRRLL [0.       0.364046 1.364046 2.364046 3.364046 4.364046 5.364046]
+turn, time covered, flights, spent, word, departures 0.5 6.11404575 7 1.4422447 RLLRRLL [0.       0.5      1.5      2.114046 3.114046 4.114046 5.114046]
+time, balances, unavailable, spent 0.0 1.99 0.98 1 0.03
+time, balances, unavailable, spent 0.5 0.9493845 0.8898439 2 0.1607716
+time, balances, unavailable, spent 1.5 0.8881534 0.7195317 2 0.3923149
+time, balances, unavailable, spent 2.0 0.8675379 1.6393756 1 0.4930865
+time, balances, unavailable, spent 2.114045754 0.8528357 0.6010927 2 0.5460717
+time, balances, unavailable, spent 3.0 0.8163068 1.4590634 1 0.7246298
+time, balances, unavailable, spent 3.114045754 0.8016046 0.4207805 2 0.7776149
+time, balances, unavailable, spent 3.614045754 1.7809891 0.3406244 1 0.8783865
+time, balances, unavailable, spent 4.114045754 0.7403735 0.2504683 2 1.0091582
+time, balances, unavailable, spent 4.614045754 1.719758 0.1703122 1 1.1099298
+time, balances, unavailable, spent 5.114045754 0.6791425 0.0801561 2 1.2407014
+time, balances, unavailable, spent 5.614045754 0.658527 1.0 1 1.341473
+time, balances, unavailable, spent 6.114045754 0.6379114 0.9198439 1 1.4422447
+turn, time covered, flights, spent, word, departures 0.75 5.92642404 6 1.3744308 LRRLLR [0.       0.926424 1.926424 2.926424 3.926424 4.926424]
+turn, time covered, flights, spent, word, departures 0.9 5.0 5 1.1577163 LRRLL [0. 1. 2. 3. 4.]
+turn, time covered, flights, spent, word, departures 0.99 5.0 5 1.1577163 LRRLL [0. 1. 2. 3. 4.]
+turn, time covered, flights, spent, word, departures 1.0 5.0 5 1.1577163 LRRLL [0. 1. 2. 3. 4.]
+turn, time covered, flights, spent, word, departures 1.001 2.0 2 0.4630865 LR [0. 1.]
+turn, time covered, flights, spent, word, departures 1.5 2.0 2 0.4630865 LR [0. 1.]
+turn, time covered, flights, spent, word, departures 2.0 2.0 2 0.4630865 LR [0. 1.]
