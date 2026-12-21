@@ -1,0 +1,72 @@
+capacity exact unit flight with per-trip prices
+touch ABABBAABBAABBAABB (1, 1) min_overlap 0.0
+coincidence ABABBAABBAABBAABB (2, 1) min_overlap 0.0
+stagger ABABBAABBAABBAABB (2, 2) min_overlap 0.3
+early_repeat ABABBAABBAABBAABB (3, 2) min_overlap 0.3
+policy credit elapsed extra_per_end rate n service final_clear record settled_cash min_cash max_occupancy
+observed False False 0 1 17 11.84 12.24 1.0 (2.0, 0.0) 0.0 (2, 2)
+observed False True 0 1 18 12.54 12.94 0.9588 (1.0206, 1.0206) 0.0306 (2, 2)
+observed True False 0 1 17 12.24 12.24 1.0 (2.0, 0.0) 0.0 (2, 2)
+observed True True 0 1 18 12.94 12.94 0.9588 (1.0206, 1.0206) 0.0306 (2, 2)
+touch False False 0 1 17 17.0 17.4 1.0 (2.0, 0.0) 0.0 (1, 1)
+touch False True 0 1 16 16.0 16.4 0.948 (1.026, 1.026) 0.036 (1, 1)
+touch True False 0 1 17 17.4 17.4 1.0 (2.0, 0.0) 0.0 (1, 1)
+touch True True 0 1 16 16.4 16.4 0.948 (1.026, 1.026) 0.036 (1, 1)
+wide False False 0 1 1 1.0 1.4 0.05 (1.47, 2.48) 1.47 (1, 1)
+wide False True 0 1 1 1.0 1.4 0.057999999999999996 (1.466, 2.476) 1.466 (1, 1)
+wide True False 0 1 17 23.8 23.8 1.0 (2.0, 0.0) 0.0 (1, 1)
+wide True True 0 1 15 21.0 21.0 1.0 (0.0, 2.0) 0.0 (1, 1)
+near False False 0 1 17 16.68 17.08 1.0 (2.0, 0.0) 0.0 (2, 2)
+near False True 0 1 16 15.7 16.1 0.9420000000000001 (1.0290000000000001, 1.0290000000000001) 0.039 (2, 2)
+near True False 0 1 17 17.08 17.08 1.0 (2.0, 0.0) 0.0 (2, 2)
+near True True 0 1 16 16.1 16.1 0.9420000000000001 (1.0290000000000001, 1.0290000000000001) 0.039 (2, 2)
+lane False False 0 1 17 11.84 12.24 1.0 (2.0, 0.0) 0.0 (2, 2)
+lane False True 0 1 18 12.54 12.94 0.9588 (1.0206, 1.0206) 0.0306 (2, 2)
+lane False False 1 1 16 11.14 11.54 0.96 (1.02, 1.02) 0.03 (2, 2)
+lane False True 1 1 18 12.54 12.94 0.9788 (1.0106, 1.0106) 0.0206 (2, 2)
+lane False False 2 1 16 11.14 11.54 0.98 (1.01, 1.01) 0.02 (2, 2)
+lane False True 2 1 18 12.54 12.94 0.9987999999999999 (1.0006, 1.0006) 0.0106 (2, 2)
+lane False False 3 1 16 11.14 11.54 1.0 (1.0, 1.0) 0.01 (2, 2)
+lane False True 3 1 18 12.54 12.94 1.0188 (0.9906, 0.9906) 0.0006 (2, 2)
+lane False False 4 1 16 11.14 11.54 1.02 (0.99, 0.99) 0.0 (2, 2)
+lane False True 4 1 17 11.84 12.24 0.9848 (2.0076, 0.0076) 0.0076 (2, 2)
+lane False False 5 1 15 10.44 10.84 0.98 (0.01, 2.01) 0.01 (2, 2)
+lane False True 5 1 16 11.14 11.54 0.9508 (1.0246, 1.0246) 0.0346 (2, 2)
+lane False False 10 1 14 9.74 10.14 1.02 (0.99, 0.99) 0.0 (2, 2)
+lane False True 10 1 15 10.44 10.84 0.9968 (0.0016, 2.0016) 0.0016 (2, 2)
+lane False False 20 1 10 6.94 7.34 0.98 (1.01, 1.01) 0.02 (2, 2)
+lane False True 20 1 11 7.64 8.04 0.9808 (0.0096, 2.0096000000000003) 0.0096 (2, 2)
+rate False True 0 0 26 18.14 18.54 1.02 (0.99, 0.99) 0.0 (2, 2)
+rate False True 0 1 18 12.54 12.94 0.9588 (1.0206, 1.0206) 0.0306 (2, 2)
+rate False True 0 2 14 9.74 10.14 0.9456 (1.0272, 1.0272) 0.0372 (2, 2)
+rate False True 0 3 12 8.34 8.74 0.9843999999999999 (1.0078, 1.0078) 0.0178 (2, 2)
+best within fixed spacing grid False (16.52, 97, (17, 16.52, 16.92, 0.9984000000000001, (2.0008, 0.0008), 0.0008, (2, 2)))
+best within fixed spacing grid True (21.0, 140, (15, 21.0, 21.0, 1.0, (0.0, 2.0), 0.0, (1, 1)))
+phase 0.4 18 12.24 12.64 0.9528 (1.0236, 1.0236) 0.0336 (2, 1)
+phase 0.5 18 12.34 12.74 0.9548000000000001 (1.0226, 1.0226) 0.0326 (2, 2)
+phase 0.6 18 12.44 12.84 0.9568000000000001 (1.0216, 1.0216) 0.0316 (2, 2)
+phase 0.7 18 12.54 12.94 0.9588 (1.0206, 1.0206) 0.0306 (2, 2)
+phase 0.8 18 12.64 13.04 0.9608 (1.0195999999999998, 1.0195999999999998) 0.0296 (2, 2)
+phase 0.9 18 12.74 13.14 0.9628 (1.0186, 1.0186) 0.0286 (2, 2)
+local rule proposal 16 min_cash 0.0846 settled_record 0.8508 settled_cash (1.0746, 1.0746)
+local rule proposal 17 min_cash 0.0476 settled_record 0.9048 settled_cash (2.0476, 0.047599999999999996)
+local rule proposal 18 min_cash 0.0306 settled_record 0.9588 settled_cash (1.0206, 1.0206)
+local rule proposal 19 min_cash -0.0064 settled_record 1.0128 settled_cash (-0.0064, 1.9936)
+local rule proposal 20 min_cash -0.0234 settled_record 1.0668 settled_cash (0.9666, 0.9666)
+nine each 0.56 samples 1004 min_cash 0.0312517 finish 12.33023 12.46983
+nine each 0.7 samples 1004 min_cash 0.029851700000000002 finish 12.47023 12.60983
+nine each 0.85 samples 1004 min_cash 0.0283517 finish 12.62023 12.75983
+opposed extremes 0.7 18 last overlap 0.1446
+opposed extremes 0.84 18 last overlap 0.0046
+opposed extremes 0.85 17 last overlap -0.0054
+overlap grid margin spacing delay_in_dispatches n peak word
+overlap 0.0 1.0 2 17 (1, 1) AABBBAABBAABBAABB
+overlap 0.01 0.99 2 17 (2, 2) AABBBAABBAABBAABB
+overlap 0.2 0.8 2 17 (2, 2) AABBBAABBAABBAABB
+overlap 0.29 0.71 2 17 (2, 2) AABBBAABBAABBAABB
+overlap 0.3 0.7 2 17 (2, 2) AABBBAABBAABBAABB
+overlap 0.31 0.69 3 5 (2, 2) AABBB
+overlap 0.4 0.6 3 5 (2, 2) AABBB
+overlap 0.5 0.5 3 5 (2, 2) AABBB
+overlap 0.51 0.49 3 5 (3, 3) AABBB
+overlap 0.6 0.4 4 4 (3, 2) AABB

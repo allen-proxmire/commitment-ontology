@@ -202,3 +202,5 @@ Work in progress, to be sorted into the results docs, open notes and record.
 - `during_hold/` asks [what can travel while the incoming unit stays](during_hold/DURING_HOLD.md). Renewal and its funding gap, timing by local events, matched flow histories and selective paid warnings. Existing rules, grades and falsifiers unchanged.
 
 - `first_exchange/` asks [how two places start a continuous exchange](first_exchange/FIRST_EXCHANGE.md). Finite renewal, first arrivals, local timing under strict motion and the cost of a shared flow memory. Existing rules, grades and falsifiers unchanged.
+
+- `opening/` asks [which place goes first](opening/OPENING.md). Identical local rules, start differences, simultaneous capacity, continuous activity costs and paired flow memories. Existing rules, grades and falsifiers unchanged.
