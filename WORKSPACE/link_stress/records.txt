@@ -1,0 +1,23 @@
+fixed n right encounters, separate marking budget varied. tags, possible prefixes, compatible histories per prefix, possible totals, largest ambiguity from total
+12 0 1 4096 13 924
+12 1 2 2048 13 924
+12 4 16 256 13 924
+12 12 4096 1 13 924
+same supply for marking and motion. cost, attempted prefix, time, hits, tags retained, unmarked tail, compatible histories, remaining F, readout cost
+0.0 4 12.2839814 12 0 12 4096 1.03261667 0.0
+0.0 all 12.2839814 12 0 12 4096 1.03261667 0.0
+0.01 4 12.1187774 12 4 8 256 1.03254655 0.04
+0.01 5 12.0775842 12 5 7 128 1.03255605 0.05
+0.01 6 12.0364257 12 6 6 64 1.03258321 0.06
+0.01 7 11.9952923 11 7 4 16 1.03263224 0.07
+0.01 8 11.9541123 11 8 3 8 1.03268634 0.08
+0.01 all 11.827638 11 11 0 1 1.03340084 0.11
+0.05 4 11.456267 11 4 7 128 1.03274905 0.2
+0.05 all 10.4190746 10 9 1 2 1.03322127 0.45
+0.1 4 10.6289483 10 4 6 64 1.03283488 0.4
+0.1 all 8.9564329 8 8 0 1 1.03675029 0.8
+0.2 4 8.9731858 8 4 4 16 1.03266291 0.8
+0.2 all 7.3040857 7 6 1 2 1.03549196 1.2
+schedules surviving 12 by number of paid tags [(0, 1), (1, 12), (2, 66), (3, 220), (4, 495), (5, 792), (6, 462)]
+best minimum stock with 6 and 7 tags 0.5042873282146508 0.4994458579583763
+largest change on refining step 4.5190595709954096e-10

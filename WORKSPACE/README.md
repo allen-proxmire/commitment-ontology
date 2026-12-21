@@ -172,3 +172,5 @@ Work in progress, to be sorted into the results docs, open notes and record.
 - `passage_clock/` asks [what passage can measure and what has to move](passage_clock/PASSAGE_CLOCK.md). Flow per passage, an engagement-controlled transfer with recoil and a retarded field, local route selection and statistics under different observation rules. Existing rules, grades and falsifiers unchanged.
 
 - `isolated_link/` asks [what keeps a single relationship moving](isolated_link/ISOLATED_LINK.md). Free recoil, a trial tension law, local source balance, gapless reorganization and radar observations. Existing rules, grades and falsifiers unchanged.
+
+- `link_stress/` asks [whether a single relationship can hold itself together](link_stress/LINK_STRESS.md). Static stiffness and work, a bound for staggered returns at unequal ends, local supply failure and the cost of readable histories. Existing rules, grades and falsifiers unchanged.
