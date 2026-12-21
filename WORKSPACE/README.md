@@ -198,3 +198,5 @@ Work in progress, to be sorted into the results docs, open notes and record.
 - `activity/` asks [what has to keep happening between two places](activity/ACTIVITY.md). Local activity bounds at fixed P1 flow, continuous coverage and exact release timing, paid announcements and reserve decisions with upkeep. Existing rules, grades and falsifiers unchanged.
 
 - `engagement/` asks [what can be observed while a traveler is held](engagement/ENGAGEMENT.md). Release uncertainty, staggered signals, local record and unexpected expenses. Existing rules, grades and falsifiers unchanged.
+
+- `during_hold/` asks [what can travel while the incoming unit stays](during_hold/DURING_HOLD.md). Renewal and its funding gap, timing by local events, matched flow histories and selective paid warnings. Existing rules, grades and falsifiers unchanged.
