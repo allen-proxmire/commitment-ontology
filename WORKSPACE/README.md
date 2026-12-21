@@ -176,3 +176,5 @@ Work in progress, to be sorted into the results docs, open notes and record.
 - `link_stress/` asks [whether a single relationship can hold itself together](link_stress/LINK_STRESS.md). Static stiffness and work, a bound for staggered returns at unequal ends, local supply failure and the cost of readable histories. Existing rules, grades and falsifiers unchanged.
 
 - `link_cycle/` asks [what carries a relationship past balance](link_cycle/LINK_CYCLE.md). Phase on one C6 bond, the symmetry of force, coupled stretch energy, variable pull, delayed whole-unit transfers and information in existing records. Existing rules, grades and falsifiers unchanged.
+
+- `pair_exchange/` asks [when two patterns can pull on a relationship](pair_exchange/PAIR_EXCHANGE.md). Neutral pair dynamics, field spreading, conditional P1 flow and memory, one traveling reserve and anonymous network records. Existing rules, grades and falsifiers unchanged.
