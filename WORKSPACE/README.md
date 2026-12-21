@@ -158,3 +158,5 @@ Work in progress, to be sorted into the results docs, open notes and record.
 - `last_relation/` asks [what remains when the last relationship ends](last_relation/LAST_RELATION.md). Same-event release, isolated places, local handoffs and trials of fresh web formation with and without ongoing costs. Existing rules, grades and falsifiers unchanged.
 
 - `place_persistence/` asks [whether a place can pass on its relationships before it disappears](place_persistence/PLACE_PERSISTENCE.md). Place and link costs, finite-rate transfer, the P1 constraint, timing of replacement, and P2 and C7 at the last contact. Existing rules, grades and falsifiers unchanged.
+
+- `retirement_tests/` asks [what CO predicts about the last relationship](retirement_tests/RETIREMENT_TESTS.md). Falling connectivity, mean and individual hops, constraints from reversibility, and timed probes versus retained amounts. Existing rules, grades and falsifiers unchanged.

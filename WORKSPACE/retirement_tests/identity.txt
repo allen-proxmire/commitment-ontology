@@ -1,0 +1,16 @@
+720 switch orders, both center labelings. Launch, arriving after 2, after 3
+-2 30 0
+-1 30 0
+0 25 5
+1 17 13
+2 13 17
+3 13 17
+4 17 13
+5 25 5
+6 30 0
+7 30 0
+8 30 0
+delay count in (6 launches x 30 routes) 70
+unchanged 4.79 4.79 J from center 0.0
+new 4.7 4.79 J from center -0.0189679
+same-old-stock-control 4.7 4.79 J from center -0.0189679
