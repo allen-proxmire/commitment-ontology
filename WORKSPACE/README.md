@@ -162,3 +162,5 @@ Work in progress, to be sorted into the results docs, open notes and record.
 - `retirement_tests/` asks [what CO predicts about the last relationship](retirement_tests/RETIREMENT_TESTS.md). Falling connectivity, mean and individual hops, constraints from reversibility, and timed probes versus retained amounts. Existing rules, grades and falsifiers unchanged.
 
 - `two_places/` asks [what one relationship predicts](two_places/TWO_PLACES.md). Individual hop rates under a sender rule, alternatives with the same net flow, four- and six-unit tests, reversible contact loss and limits on readable records. Existing rules, grades and falsifiers unchanged.
+
+- `last_unit/` asks [how much of a relationship survives in an average](last_unit/LAST_UNIT.md). Local information and three-place exchanges, exact equations for averages and their limits, motion at one unit per end, first clock ticks and readable record constraints. Existing rules, grades and falsifiers unchanged.
