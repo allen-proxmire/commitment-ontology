@@ -128,3 +128,5 @@ Work in progress, to be sorted into the results docs, open notes and record.
 - `count_echo/` asks [whether the count can be read after an echo](count_echo/COUNT_ECHO.md). Broad opening with retained radiation, count-resolved interference and missed photons, a driven charge response below the proposed edge, and a tangent Hamiltonian locality test. Existing rules, grades and falsifiers unchanged.
 
 - `channel_test/` asks [what a commitment can settle](channel_test/CHANNEL_TEST.md). Local and internal records, imperfect energy counters, a held-out echo comparison with sharp and smooth alternatives, and a low-frequency test of a discrete-time particle candidate. Existing rules, grades and falsifiers unchanged.
+
+- `relational_reversal/` asks [whether a network of relationships can force an irreversible event](relational_reversal/RELATIONAL_REVERSAL.md). Common recovery, internal and external captures, hidden records, shared recoil, and a fixed-threshold comparison of one opening feeding two cascades versus separate openings. Existing rules, grades and falsifiers unchanged.

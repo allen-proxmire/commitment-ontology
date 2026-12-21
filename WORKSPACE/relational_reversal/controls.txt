@@ -1,0 +1,24 @@
+terminal contrast gap, minimum input trace distance given common future
+0.8932413053479357 0.44662065267396783
+K, directed kicks 1 and 2 46 0.406 0.36799999999999994
+sigma, recoil factor near coincidence, quarter period, half period 2.0 0.3017513334375529 0.5485263282297312 0.997116166260315
+sigma, recoil factor near coincidence, quarter period, half period 4.0 0.008290806737782718 0.09052945605165738 0.988514468159074
+K, directed kicks 1 and 2 49 0.4235 0.4
+sigma, recoil factor near coincidence, quarter period, half period 2.0 0.25761102158787574 0.507273739995624 0.99889610973562
+sigma, recoil factor near coincidence, quarter period, half period 4.0 0.0044041059620507144 0.06621700340507351 0.995591745005573
+K, directed kicks 1 and 2 50 0.441 0.4
+sigma, recoil factor near coincidence, quarter period, half period 2.0 0.24303203817274618 0.49215478908914 0.9966436451938474
+sigma, recoil factor near coincidence, quarter period, half period 4.0 0.0034886236157398377 0.05866875363036201 0.9866420203688748
+K, directed kicks 1 and 2 54 0.47600000000000003 0.432
+sigma, recoil factor near coincidence, quarter period, half period 2.0 0.19225589651257904 0.43762189274544155 0.996135486526273
+sigma, recoil factor near coincidence, quarter period, half period 4.0 0.0013662138200935053 0.03667719891382186 0.9846313222567069
+K, directed kicks 1 and 2 60 0.5285 0.4799999999999999
+sigma, recoil factor near coincidence, quarter period, half period 2.0 0.1307923274916793 0.36080252228717197 0.9953065488269324
+sigma, recoil factor near coincidence, quarter period, half period 4.0 0.000292636890225391 0.016946431471087448 0.9813579531380127
+pure program overlap, max gap bound 0.0 2.0
+pure program overlap, max gap bound 0.6 1.6
+pure program overlap, max gap bound 0.9 0.8717797887081346
+pure program overlap, max gap bound 0.95 0.6244997998398399
+pure program overlap, max gap bound 0.99 0.2821347195933179
+pure program overlap, max gap bound 1.0 0.0
+max pure program overlap allowing model contrast gap 0.8947234168194543

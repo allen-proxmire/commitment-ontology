@@ -1,0 +1,16 @@
+branches 2 max common recovery error 2.7313553226555653e-15
+branches 7 max common recovery error 1.5711088948738057e-15
+branches 50 max common recovery error 2.2715005012856932e-15
+branches 100 max common recovery error 3.036844393816985e-15
+copies access to 0,1,2 bits 0.0 0.0 1.0
+joint access to 0,1,2 bits 2.2371143170757382e-17 0.9999999999999998 0.9999999999999999
+scalar loop phase, common port, separate-pair upper estimate 0.7853981633974483 0.7886751345947982 0.8047378541243649
+mixed radius, pair optimum, loop defect 0.0 1.0000000000000002 0.0
+mixed radius, pair optimum, loop defect 0.4 0.9591663046625434 0.10501714453966744
+mixed radius, pair optimum, loop defect 0.8 0.8246211251235316 0.5391026034915599
+mixed radius, pair optimum, loop defect 0.99 0.7141078349941272 1.044035300125308
+leakage, worst contrast for pure reference 0.001 0.998
+leakage, worst contrast for pure reference 0.01 0.98
+leakage, worst contrast for pure reference 0.1 0.8
+leakage, worst contrast for pure reference 0.5 0.0
+unchanged mixed marker, contrast before and after inverse 0.0 1.0

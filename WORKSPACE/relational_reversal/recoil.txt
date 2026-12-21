@@ -1,0 +1,16 @@
+m, sigma, fresh, common random, common aligned 8 2.0 0.9943785151451032 0.994406008632395 0.9559105905531683
+m, sigma, fresh, common random, common aligned 8 8.0 0.9137506853594721 0.9197335488634147 0.48604487824042336
+m, sigma, fresh, common random, common aligned 8 15.0 0.7282574532336302 0.7784248571535554 0.07915377225581333
+m, sigma, fresh, common random, common aligned 49 2.0 0.9732873241888564 0.9739627613209497 0.2683449225587369
+m, sigma, fresh, common random, common aligned 49 8.0 0.6484210074202232 0.7311338148659752 7.229264527332375e-10
+m, sigma, fresh, common random, common aligned 49 15.0 0.21805198015320665 0.4956543849341035 7.311437180658151e-33
+m, sigma, fresh, common random, common aligned 50 2.0 0.9729141705665206 0.973608547246215 0.25645929341067536
+m, sigma, fresh, common random, common aligned 50 8.0 0.6444548011667379 0.7287452782873102 3.501830024663975e-10
+m, sigma, fresh, common random, common aligned 50 15.0 0.21339893837598764 0.4930503968970151 5.718568497314632e-34
+m, sigma, fresh, common random, common aligned 60 2.0 0.9695012006549286 0.9703804855420136 0.15991009952469812
+m, sigma, fresh, common random, common aligned 60 8.0 0.6092192534544503 0.7079001580327207 1.8281603990218865e-13
+m, sigma, fresh, common random, common aligned 60 15.0 0.17512363297167535 0.47096079781365535 1.6520341230067752e-45
+fraction of known displacement left, aligned contrast at sigma=2 1.0 0.25645929341067536
+fraction of known displacement left, aligned contrast at sigma=2 0.1 0.986484315019621
+fraction of known displacement left, aligned contrast at sigma=2 0.01 0.9998639307255517
+fraction of known displacement left, aligned contrast at sigma=2 0.0 1.0
