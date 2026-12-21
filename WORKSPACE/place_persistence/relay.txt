@@ -1,0 +1,42 @@
+early rule cap rate policy | status attempted steps A B C record peak non-downhill sends
+False links 5 0.5 direct unfunded 451 0.5 5.0 0.0 4.5 5.0 450 450
+False links 5 1 direct unfunded 451 0.5 5.0 0.0 4.5 5.0 450 450
+False links 6 0.5 direct unfunded 351 0.5 6.0 0.0 3.5 6.0 350 350
+False links 6 1 direct unfunded 351 0.5 6.0 0.0 3.5 6.0 350 350
+False links 8 0.5 direct unfunded 151 0.5 8.0 0.0 1.5 8.0 150 150
+False links 8 1 direct unfunded 151 0.5 8.0 0.0 1.5 8.0 150 150
+False links 10 0.5 direct done 10 0.0 9.89 0.0 0.11 9.89 10 10
+False links 10 1 direct done 5 0.0 9.94 0.0 0.06 9.94 5 5
+False mixed 5 0.5 direct unfunded 130 0.5 4.985 0.0 4.515 5.0 129 129
+False mixed 5 1 direct unfunded 130 0.5 4.985 0.0 4.515 5.0 129 129
+False mixed 6 0.5 direct unfunded 101 0.5 6.0 0.0 3.5 6.0 100 100
+False mixed 6 1 direct unfunded 101 0.5 6.0 0.0 3.5 6.0 100 100
+False mixed 8 0.5 direct unfunded 44 0.5 7.995 0.0 1.505 8.0 43 43
+False mixed 8 1 direct unfunded 44 0.5 7.995 0.0 1.505 8.0 43 43
+False mixed 10 0.5 direct done 10 0.0 9.64 0.0 0.36 9.64 10 10
+False mixed 10 1 direct done 5 0.0 9.815 0.0 0.185 9.815 5 5
+True links 5 0.5 direct done 10 0.0 4.78 5.0 0.22 5.0 10 20
+True links 5 1 direct done 5 0.0 4.88 5.0 0.12 5.0 5 10
+True links 6 0.5 direct done 10 0.0 4.33 5.45 0.22 5.45 10 20
+True links 6 1 direct done 5 0.0 4.405 5.475 0.12 5.475 5 10
+True links 8 0.5 direct done 10 0.0 4.33 5.45 0.22 5.45 10 20
+True links 8 1 direct done 5 0.0 4.405 5.475 0.12 5.475 5 10
+True links 10 0.5 direct done 10 0.0 4.33 5.45 0.22 5.45 10 20
+True links 10 1 direct done 5 0.0 4.405 5.475 0.12 5.475 5 10
+True mixed 5 0.5 direct done 10 0.0 4.43 5.0 0.57 5.0 10 20
+True mixed 5 1 direct done 5 0.0 4.705 5.0 0.295 5.0 5 10
+True mixed 6 0.5 direct done 10 0.0 4.105 5.325 0.57 5.325 10 20
+True mixed 6 1 direct done 5 0.0 4.2925 5.4125 0.295 5.4125 5 10
+True mixed 8 0.5 direct done 10 0.0 4.105 5.325 0.57 5.325 10 20
+True mixed 8 1 direct done 5 0.0 4.2925 5.4125 0.295 5.4125 5 10
+True mixed 10 0.5 direct done 10 0.0 4.105 5.325 0.57 5.325 10 20
+True mixed 10 1 direct done 5 0.0 4.2925 5.4125 0.295 5.4125 5 10
+True links 5 1 downhill unfunded 250 0.755 1.0 3.255 4.99 5.0 0 7
+True links 5 1 log unfunded 313 1.0075 1.0045 1.738 6.25 5.0 0 329
+trace: state A B C R A-to-B B-to-C
+birth 5.0 4.49 0.5 0.01 0.0 0.5
+pass 3.995 4.48 1.495 0.03 1.0 1.0
+pass 2.99 4.47 2.49 0.05 1.0 1.0
+pass 1.985 4.46 3.485 0.07 1.0 1.0
+pass 0.98 4.45 4.48 0.09 1.0 1.0
+close 0.0 4.88 5.0 0.12 0.965 0.525

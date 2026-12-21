@@ -1,0 +1,19 @@
+rule rate single-link rounds affordable; earliest/latest successful start; success count
+  start round; P at each; two transfer durations combined; final total; endpoints; non-downhill sends
+links 1.0 900 0 687 688
+  0 5.0 10 9.76 4.76 5.0 10
+  687 1.565 4 3.01 1.525 1.485 2
+links 0.5 900 0 689 690
+  0 5.0 20 9.56 4.56 5.0 21
+  689 1.555 7 2.93 1.485 1.445 6
+mixed 1.0 257 0 192 193
+  0 5.0 10 9.41 4.41 5.0 10
+  192 1.64 4 3.02 1.55 1.47 2
+mixed 0.5 257 0 192 193
+  0 5.0 19 8.915 4.0725 4.8425 20
+  192 1.64 7 2.855 1.4725 1.3825 6
+successive direct replacements until no further move: rule rate count, first failed status, final balances
+links 1.0 86 no-birth 1.485 1.495
+links 0.5 53 no-birth 1.485 1.455
+mixed 1.0 37 unfunded 1.4725 1.5175
+mixed 0.5 21 no-birth 1.4725 1.5075

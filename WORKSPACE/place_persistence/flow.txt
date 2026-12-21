@@ -1,0 +1,11 @@
+fee rule, rate, allow special terminal release, result, steps, balances, record
+links 1.0 False floor-or-cap 317 1.131 1.388 1.131 6.35
+links 1.0 True floor-or-cap 317 1.131 1.388 1.131 6.35
+links 0.5 False floor-or-cap 317 1.131 1.388 1.131 6.35
+links 0.5 True floor-or-cap 317 1.131 1.388 1.131 6.35
+mixed 1.0 False floor-or-cap 125 1.0315 1.052 1.0315 6.885
+mixed 1.0 True floor-or-cap 125 1.0315 1.052 1.0315 6.885
+mixed 0.5 False floor-or-cap 125 1.0315 1.052 1.0315 6.885
+mixed 0.5 True floor-or-cap 125 1.0315 1.052 1.0315 6.885
+links minimum transfer shortfall with B>=1 0.485
+mixed minimum transfer shortfall with B>=1 0.4725
