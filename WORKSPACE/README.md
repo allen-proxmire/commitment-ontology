@@ -190,3 +190,5 @@ Work in progress, to be sorted into the results docs, open notes and record.
 - `record_clock/` asks [how much history a relationship needs](record_clock/RECORD_CLOCK.md). Single-count tests for P1, repeat intervals and field costs, finite gap reserves and feedback from the last exchange. Existing rules, grades and falsifiers unchanged.
 
 - `mobile_counts/` asks [what travels with a commitment and what stays at a place](mobile_counts/MOBILE_COUNTS.md). Consecutive offers under movement, actual round trips and field costs, gradual reserve returns and reading a graph after direction marks disappear. Existing rules, grades and falsifiers unchanged.
+
+- `shared_passage/` asks [how much existing traffic can carry](shared_passage/SHARED_PASSAGE.md). Combined local record, rerouting occupied links, signals from missing trips, local reserve payouts and reading a graph through ordinary delays. Existing rules, grades and falsifiers unchanged.

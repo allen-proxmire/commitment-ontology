@@ -1,0 +1,11 @@
+small line and word controls 640
+n arrival_tick echo_tick peak_side_stock skipped_crossings min_per_edge_per_tick saved_per_one
+1 1 3 1 8 1 0.06
+2 3 7 2 20 1 0.12
+4 7 15 4 56 1 0.24
+8 15 31 8 176 1 0.48
+16 31 63 16 608 1 0.96
+32 63 127 32 2240 1 1.92
+64 127 255 64 8576 1 3.84
+128 255 511 128 33536 1 7.68
+256 511 1023 256 132608 1 15.36
