@@ -142,3 +142,5 @@ Work in progress, to be sorted into the results docs, open notes and record.
 - `reversal_record/` asks [what can remain after reversal](reversal_record/REVERSAL_RECORD.md). P6 retention and readable-record bounds, exact and partial restoration, recoil and finite memory, and two schedules with the same power spectrum but different peak participation. Existing rules, grades and falsifiers unchanged.
 
 - `stock_feedback/` asks [whether a disturbance can trigger commitment](stock_feedback/STOCK_FEEDBACK.md). Free amount versus fraction, an obstruction to delayed flow under P4, finite pulses, optical feedback and a later record-controlled probe. Existing rules, grades and falsifiers unchanged.
+
+- `p4_dynamics/` asks [whether flow always points toward greater engagement](p4_dynamics/P4_DYNAMICS.md). P4 dependency audit, the recorded linear stencil, an axial reversal, signal support and a conservative spherical weak-field comparison. Existing rules, grades and falsifiers unchanged.
