@@ -1,0 +1,22 @@
+Ncore Nleaf floor first hit leafF requested_J meeting_rate
+0.98 0.99 3.5 0.1862006 2.1010204 0.5103398 0.2941429
+  capped hit time and blocked rate at floor 0.3505016 0.2941429
+0.98 0.99 3.0 1.9752526 2.6061224 0.1407488 0.3127347
+  capped hit time and blocked rate at floor 2.3665127 0.1407488
+0.99 0.98 3.5 0.1841468 2.0989899 0.5113067 0.2938586
+  capped hit time and blocked rate at floor 0.3471311 0.2938586
+0.99 0.98 3.0 1.9293895 2.5939394 0.1454346 0.3112727
+  capped hit time and blocked rate at floor 2.3231161 0.1454346
+0.72 0.4 3.5 0.2482173 2.0555556 0.5322168 0.2877778
+  capped hit time and blocked rate at floor 0.4823772 0.2877778
+0.72 0.4 3.0 2.0999612 2.3333333 0.2513144 0.28
+  capped hit time and blocked rate at floor 2.9350925 0.2513144
+clock example N=.8, P=5, d=6: F/P0, (F-3)/P0, (F-3)/(P0-3)
+0.8 0.2 0.5
+spurious current if the reserve is subtracted, equal F=4, degrees 6 and 2 -1.0986123
+initial spoke requested J, one-net-quantum capacity 0.5877866649021191 0.28800000000000003
+uniform paid rounds 66 3.02 1.98
+uniform paid rounds 67 2.99 2.01
+mean time to feed floor 111.11111111111111
+local budgets before and after remote refund [3. 5.] [2. 6.]
+A and B history counts [1 0] [0 1] equal totals True

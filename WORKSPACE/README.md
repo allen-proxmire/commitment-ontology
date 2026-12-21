@@ -150,3 +150,5 @@ Work in progress, to be sorted into the results docs, open notes and record.
 - `causal_relations/` asks [which distance a signal obeys](causal_relations/CAUSAL_RELATIONS.md). Opposed light packets, a projected P7f detector, C8 timing and P4 after release, distance from the P1 operator, and two propagation tests. Conditional comparisons only. Existing rules, grades and falsifiers unchanged.
 
 - `flow_curvature/` tests [whether matter changes the distance inferred from possibility flow](flow_curvature/FLOW_CURVATURE.md). Static stock response, spatial curvature and two centers, finite and growing irregular webs, directional light and gravity comparisons, and P4 versus link supply. Existing rules, grades and falsifiers unchanged.
+
+- `maintenance/` asks [what must possibility do to sustain a relationship?](maintenance/MAINTENANCE.md) Tests reciprocal passage, permanent cost and link supply, wave response, fixed physical distances on refined webs, and two timing rules as stock relaxes. Existing rules, grades and falsifiers unchanged.
