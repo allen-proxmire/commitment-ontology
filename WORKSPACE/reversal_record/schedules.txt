@@ -1,0 +1,8 @@
+start spacings [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 16, 17]
+schedule: peak, distinct, integrated mark count / square / cube (us)
+nested 4 4 64.0 176.0 544.0
+serial 1 4 16.0 16.0 16.0
+repeat 1 1 16.0 16.0 16.0
+A 3 6 216.0 344.0 624.0
+B 2 6 216.0 344.0 600.0
+ideal success probabilities for 8 and 12 conversions 0.7530376940000475 0.697411273568786
