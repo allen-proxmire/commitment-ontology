@@ -1,0 +1,20 @@
+modes (1, 3) mass 0.3 q omega rho J S [0.19634954 0.11528618 0.36725201 0.21585836 0.12687428]
+draw mean, amplitude, field amplitude 5.16905e-06 3.9530103e-06 0.00015715704
+reverse fraction measured, linear phase estimate 0.0050000 0.0045896
+tick, edge, normalized dU, normalized J 711 49 0.00745879 -0.0065145
+modes (0, 2) mass 0.3 q omega rho J S [0.19634954 0.06594665 0.319901   0.10759637 0.03618925]
+draw mean, amplitude, field amplitude 4.000337e-06 2.848722e-06 8.3584223e-05
+reverse fraction measured, linear phase estimate 0.0025000 0.0026215
+tick, edge, normalized dU, normalized J 716 0 0.00426283 -0.00423343
+modes (1, 5) mass 0.3 q omega rho J S [0.39269908 0.2746615  0.43445892 0.30487008 0.21393454]
+draw mean, amplitude, field amplitude 6.8633912e-06 5.1871476e-06 6.7125768e-05
+reverse fraction measured, linear phase estimate 0.0112500 0.0109171
+tick, edge, normalized dU, normalized J 421 54 -0.01738736 0.0169669
+modes (2, 4) mass 0.6 q omega rho J S [0.19634954 0.10395759 0.68745073 0.36439311 0.19315179]
+draw mean, amplitude, field amplitude 8.9321579e-06 7.0448201e-06 0.00025495161
+reverse fraction measured, linear phase estimate 0.0056250 0.0041394
+tick, edge, normalized dU, normalized J 407 7 0.00258893 -0.01058596
+no replacement, reverse fraction 0.005
+smaller input, stock 8 reverse fraction 0.00500000
+smaller input, stock 16 reverse fraction 0.00203125
+smaller input, stock 32 reverse fraction 0.00140625

@@ -1,0 +1,12 @@
+r, edge factorization residual 0.1 1.8e-15
+r, edge factorization residual 0.25 1.8e-15
+r, edge factorization residual 0.45 1.8e-15
+site (0, 0, 0) arrival 1 4pi*r*G=0.000000000
+site (1, 0, 0) arrival 1 4pi*r*G=1.081516433
+site (2, 1, 0) arrival 3 4pi*r*G=1.009651430
+site (3, 3, 3) arrival 6 4pi*r*G=0.993771817
+site (5, 0, 1) arrival 6 4pi*r*G=1.008444951
+site (8, 8, 8) arrival 14 4pi*r*G=0.999129890
+site (16, 0, 0) arrival 16 4pi*r*G=1.000987849
+site (32, 0, 0) arrival 32 4pi*r*G=1.000244831
+delayed Rxyxy at (8,8,8) first response 13

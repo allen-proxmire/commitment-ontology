@@ -144,3 +144,5 @@ Work in progress, to be sorted into the results docs, open notes and record.
 - `stock_feedback/` asks [whether a disturbance can trigger commitment](stock_feedback/STOCK_FEEDBACK.md). Free amount versus fraction, an obstruction to delayed flow under P4, finite pulses, optical feedback and a later record-controlled probe. Existing rules, grades and falsifiers unchanged.
 
 - `p4_dynamics/` asks [whether flow always points toward greater engagement](p4_dynamics/P4_DYNAMICS.md). P4 dependency audit, the recorded linear stencil, an axial reversal, signal support and a conservative spherical weak-field comparison. Existing rules, grades and falsifiers unchanged.
+
+- `p4_matter/` tests [P4 with matter and curvature](p4_matter/P4_MATTER.md). Free C6 waves, two-way clock comparison, diagonal tidal response, two ways to match static flow and field, and gravity checks under a weaker reading. Classical engagement sourcing and detector response remain open. Existing rules, grades and falsifiers unchanged.

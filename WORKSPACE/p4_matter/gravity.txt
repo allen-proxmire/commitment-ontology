@@ -1,0 +1,7 @@
+cube radius, total inward flux 1 1.0
+cube radius, total inward flux 3 1.0
+cube radius, total inward flux 6 1.0
+unequal stock decomposition max error 4.4e-16
+clock ratio at U=.001,.0002 0.9992003199146837
+gamma beta fall perihelion ratio 1.000000007 1.000000005 1.000000002 1.000000003
+bend*b/GM, delay/GM, finite-path benchmark 4.000000027 12.092854894 12.092854813
