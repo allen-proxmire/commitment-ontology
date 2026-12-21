@@ -184,3 +184,5 @@ Work in progress, to be sorted into the results docs, open notes and record.
 - `paid_routes/` asks [what happens when every relationship has to be fed](paid_routes/PAID_ROUTES.md). Shared and local budgets, timed passage histories, continuous handoffs and distributed memory. Existing rules, grades and falsifiers unchanged.
 
 - `live_passage/` asks [whether the same passage can keep a relationship alive and move possibility](live_passage/LIVE_PASSAGE.md). Replenished fields, live P1 flow with a two-flight promise, partial turnaround coverage and rewritable traffic patterns. Existing rules, grades and falsifiers unchanged.
+
+- `arrival_order/` asks [whether arriving traffic can supply the choices in P1](arrival_order/ARRIVAL_ORDER.md). Deterministic timing and local memory, whole transfers on an open web, tolerated gaps and traffic-triggered writes. Existing rules, grades and falsifiers unchanged.

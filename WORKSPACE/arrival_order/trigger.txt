@@ -1,0 +1,6 @@
+prior bit, corrected single flag failures, bad cases after both copies of one directed flag lost 0 2304 18
+two writes 00 01 10 11 704 384 384 576
+prior bit, corrected single flag failures, bad cases after both copies of one directed flag lost 1 2304 6
+two writes 00 01 10 11 704 384 384 576
+delays checked, wrong commands if a late first arrival is ignored 22528 3136
+cost per campaign, sweep, agreement, payload and read, logic, total 0.66 2.4 3.6 0.54 7.2
