@@ -1,0 +1,59 @@
+grid 501 70 2 0 [('aligned', 567), ('forced', 567), ('forced_outside', 567), ('opened', 80), ('opening', 421), ('stop', 80)]
+grid 501 70 2 100 [('aligned', 402), ('forced', 402), ('forced_outside', 402), ('opened', 80), ('opening', 421), ('stop', 80)]
+grid 501 70 4 0 [('aligned', 567), ('forced', 567), ('forced_outside', 567), ('opened', 80), ('opening', 421), ('stop', 80)]
+grid 501 70 4 100 [('aligned', 402), ('forced', 402), ('forced_outside', 402), ('opened', 80), ('opening', 421), ('stop', 80)]
+grid 501 100 2 0 [('aligned', 501), ('forced', 501), ('forced_outside', 501), ('opened', 80), ('opening', 421), ('stop', 80)]
+grid 501 100 2 100 [('aligned', 365), ('forced', 365), ('forced_outside', 365), ('opened', 80), ('opening', 421), ('stop', 80)]
+grid 784 70 2 0 [('aligned', 6669), ('choice', 17083), ('forced', 6669), ('forced_outside', 6669), ('horizon', 470), ('opened', 576), ('opening', 208), ('stop', 106), ('three', 0)]
+mean absolute deviation on choices, max |target| 0.0752162
+uniform 0.0222468
+richer 0.9777532
+poorer 1.0222468
+half_log 0.0111234
+log 0.0
+twice_log 0.0222468
+grid 784 70 2 100 [('aligned', 6374), ('choice', 15240), ('forced', 6374), ('forced_outside', 6374), ('horizon', 373), ('opened', 576), ('opening', 208), ('stop', 203), ('three', 0)]
+mean absolute deviation on choices, max |target| 0.0745084
+uniform 0.0217679
+richer 0.9782321
+poorer 1.0217679
+half_log 0.0108839
+log 0.0
+twice_log 0.0217679
+grid 784 70 4 0 [('aligned', 6046), ('choice', 17029), ('forced', 6046), ('forced_outside', 6046), ('horizon', 447), ('opened', 576), ('opening', 208), ('stop', 129), ('three', 16982)]
+mean absolute deviation on choices, max |target| 0.071716
+uniform 0.0213944
+richer 0.9670958
+poorer 1.0098846
+half_log 0.0106972
+log 0.0
+twice_log 0.0213944
+grid 784 70 4 100 [('aligned', 6336), ('choice', 15557), ('forced', 6336), ('forced_outside', 6336), ('horizon', 372), ('opened', 576), ('opening', 208), ('stop', 204), ('three', 15497)]
+mean absolute deviation on choices, max |target| 0.070935
+uniform 0.0207407
+richer 0.9665962
+poorer 1.0080776
+half_log 0.0103704
+log 0.0
+twice_log 0.0207407
+grid 784 100 2 0 [('aligned', 4090), ('choice', 12841), ('forced', 4090), ('forced_outside', 4090), ('horizon', 487), ('opened', 576), ('opening', 208), ('stop', 89), ('three', 12793)]
+mean absolute deviation on choices, max |target| 0.0717263
+uniform 0.0215417
+richer 0.9670106
+poorer 1.010094
+half_log 0.0107708
+log 0.0
+twice_log 0.0215417
+grid 784 100 2 100 [('aligned', 4418), ('choice', 12174), ('forced', 4418), ('forced_outside', 4418), ('horizon', 439), ('opened', 576), ('opening', 208), ('stop', 137), ('three', 12151)]
+mean absolute deviation on choices, max |target| 0.0705533
+uniform 0.0210313
+richer 0.9673045
+poorer 1.0093671
+half_log 0.0105156
+log 0.0
+twice_log 0.0210313
+fine grid 70 (31204, 21394) ABAB 10360 10350 funded [2]
+fine grid 70 (21404, 31194) BABA 10360 10350 funded [1]
+fine grid 100 (31234, 21384) ABAB 10260 10310 funded [1]
+fine grid 100 (21334, 31284) BABA 10260 10310 funded [2]
+strictly unequal pairs with opposite compulsory moves 435

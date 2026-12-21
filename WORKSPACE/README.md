@@ -208,3 +208,5 @@ Work in progress, to be sorted into the results docs, open notes and record.
 - `recovery/` asks [whether an exchange can correct its own timing](recovery/RECOVERY.md). Local pacing, first arrival differences, reserved or spent capacity, and flow at equal deadlines. Existing rules, grades and falsifiers unchanged.
 
 - `restart/` asks [whether the same places can start again](restart/RESTART.md). Post-break holdings, correction of a biased interval, opening with finite reaction time and flow memories on timed flights. Existing rules, grades and falsifiers unchanged.
+
+- `after_break/` asks [what survives the loss of a relationship](after_break/AFTER_BREAK.md). Local attempts to reconnect, the timing of a holding’s release, a one-bit correction and opposite compulsory trips at identical free balances. Existing rules, grades and falsifiers unchanged.
