@@ -1,0 +1,9 @@
+All pairs separated for 2 <= N <= L <= 8.
+N=50 L=50 pending supports=1125899906842623 minimum equivalent binary width=50
+N=50 L=54 pending supports=18014398509139443 minimum equivalent binary width=54
+N=50 L=64 pending supports=18446678869195836807 minimum equivalent binary width=64
+N=50 L=100 pending supports=583379627841332604080945354060 minimum equivalent binary width=99
+two sets of 27, overlap 0 union 54 would cross at 50 True
+two sets of 27, overlap 4 union 50 would cross at 50 True
+two sets of 27, overlap 5 union 49 would cross at 50 False
+two sets of 27, overlap 27 union 27 would cross at 50 False

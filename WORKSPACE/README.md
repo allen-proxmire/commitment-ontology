@@ -132,3 +132,5 @@ Work in progress, to be sorted into the results docs, open notes and record.
 - `relational_reversal/` asks [whether a network of relationships can force an irreversible event](relational_reversal/RELATIONAL_REVERSAL.md). Common recovery, internal and external captures, hidden records, shared recoil, and a fixed-threshold comparison of one opening feeding two cascades versus separate openings. Existing rules, grades and falsifiers unchanged.
 
 - `branch_memory/` tests [where a branching interaction can keep its beginning](branch_memory/BRANCH_MEMORY.md). Reciprocal local transfer, optical history, reversal and erasure, C3 and P6 limits, and controls for conditional selection. Existing rules, grades and falsifiers unchanged.
+
+- `present_relations/` asks [what a detector must remember to count distinct quanta](present_relations/PRESENT_RELATIONS.md). Tests of a matched phase delay, equal-energy packets, reversible frequency conversion and two independently addressable detectors with a controlled optical return. Existing rules, grades and falsifiers unchanged.

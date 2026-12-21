@@ -1,0 +1,14 @@
+Q, sum of draws in units of 2 delta hbar Q, single revisit, Q doubled at fixed Q calibration
+   1.000000 50.000 51.000 100.000
+   6.283185 50.000 51.000 100.000
+ 100.000000 50.000 51.000 100.000
+1000.000000 50.000 51.000 100.000
+adjacent counts, optimal single-read success for exponential residence model
+1 vs 2: 0.68393972
+5 vs 6: 0.58773368
+27 vs 28: 0.53826994
+49 vs 50: 0.52844746
+50 vs 51: 0.52816250
+100 vs 101: 0.51993050
+1000 vs 1001: 0.50630731
+relative per-line error for guaranteed 49 vs 50 separation must be below 0.010101010101010102
