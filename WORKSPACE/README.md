@@ -212,3 +212,5 @@ Work in progress, to be sorted into the results docs, open notes and record.
 - `after_break/` asks [what survives the loss of a relationship](after_break/AFTER_BREAK.md). Local attempts to reconnect, the timing of a holding’s release, a one-bit correction and opposite compulsory trips at identical free balances. Existing rules, grades and falsifiers unchanged.
 
 - `return_trip/` asks [whether an arrival can keep a relationship alive](return_trip/RETURN_TRIP.md). One opening, two local replies, the cost of waiting for release, disturbed timing and net flow over longer windows. Existing rules, grades and falsifiers unchanged.
+
+- `prepared/` asks [whether a prepared reply can keep contact alive](prepared/PREPARED.md). Early cues and readiness costs, two explanations for the same departures, uneven timing at a stable average and flow under controlled replenishment. Existing rules, grades and falsifiers unchanged.

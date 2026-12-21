@@ -1,0 +1,35 @@
+rule length stop first four departures causes settled balances
+clear 1 gap [0] [(-1, 'start')] (14660, (14660, 24691), 649)
+fast 2 gap [0, 71] [(-1, 'start'), (0, 'cue')] (14418, (14489, 14418), 1093)
+both 18 low [0, 71, 142, 213] [(-1, 'start'), (0, 'cue'), (0, 'clear'), (1, 'clear')] (253, (10153, 10082), 9765)
+sender 18 low [0, 71, 142, 213] [(-1, 'start'), (0, 'cue'), (-2, 'own'), (1, 'clear')] (253, (10153, 10082), 9765)
+first processing length, responses, third departure if continuous
+10 both 3 gap 112
+10 sender 18 low 142
+11 both 17 low 113
+11 sender 18 low 142
+20 both 18 low 122
+20 sender 18 low 142
+40 both 18 low 142
+40 sender 18 low 142
+60 both 18 low 162
+60 sender 18 low 142
+69 both 18 low 171
+69 sender 18 low 142
+70 both 2 gap -
+70 sender 18 low 142
+80 both 2 gap -
+80 sender 18 low 142
+both processing lengths reaching 18 12 69 58
+sender processing lengths reaching 18 1 90 90
+extra sender timer bill, length
+0 18
+50 18
+100 17
+150 17
+200 17
+250 17
+300 17
+350 17
+400 17
+500 17
