@@ -1,0 +1,13 @@
+local ring crossing signs [1, -1, 1, -1, 1, -1, 1, -1]
+constant flow ratio in duration units and time balance at 4 and 6 1.0 0.442114109 0.306037942
+scaled by total flow ratio in duration units and time balance at 4 and 6 0.5 0.442114109 0.306037942
+slower when concentrated flow ratio in duration units and time balance at 4 and 6 1.0 0.387999278 0.26687617
+sole trigger 1 1 chance of an immediate successor 0.0
+sole trigger 2 1 chance of an immediate successor 0.05
+sole trigger 2 2 chance of an immediate successor 0.1
+sole trigger 4 2 chance of an immediate successor 0.158333333
+upper bound after 20 single-trigger generations 9.5367431640625e-07
+M, ceiling on paid passages before touching protected reserves, delta=.01 2 0
+M, ceiling on paid passages before touching protected reserves, delta=.01 3 100
+M, ceiling on paid passages before touching protected reserves, delta=.01 4 200
+M, ceiling on paid passages before touching protected reserves, delta=.01 6 400

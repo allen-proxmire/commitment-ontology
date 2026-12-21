@@ -168,3 +168,5 @@ Work in progress, to be sorted into the results docs, open notes and record.
 - `flow_summaries/` asks [whether a flow law can summarize simpler exchanges](flow_summaries/FLOW_SUMMARIES.md). Local competition and rescaling, collective feed on a loop, exact and approximate averages, and a phase and source test for interference and static fields. Existing rules, grades and falsifiers unchanged.
 
 - `commitment_source/` asks [what a commitment can tell the field](commitment_source/COMMITMENT_SOURCE.md). Positive renewal rates, midpoint and timing checks, finite competition for P1, irregular circuits and extreme preparations with matching summaries. Existing rules, grades and falsifiers unchanged.
+
+- `passage_clock/` asks [what passage can measure and what has to move](passage_clock/PASSAGE_CLOCK.md). Flow per passage, an engagement-controlled transfer with recoil and a retarded field, local route selection and statistics under different observation rules. Existing rules, grades and falsifiers unchanged.

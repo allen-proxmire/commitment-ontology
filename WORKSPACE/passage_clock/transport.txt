@@ -1,0 +1,31 @@
+initial right share, selected side, moved, missing pair dipole if relabeled, helper compensation, vertices, E P D
+1/4 1 3/2 3 -3 8 51 0 -1
+1/4 -1 1/2 -1 1 8 51 0 -1
+1/2 1 1 2 -2 8 51 0 0
+1/2 -1 1 -2 2 8 51 0 0
+3/4 1 1/2 1 -1 8 51 0 1
+3/4 -1 3/2 -3 3 8 51 0 1
+turning plus double travel, P6 scalar draw / delta, normalized c=1
+-1 energy 51 travel 0.0 draw/delta 51.0
+2 energy 51 travel 0.1 draw/delta 51.1
+4 energy 51 travel 1.6217391304347826 draw/delta 52.62173913043478
+6 energy 51 travel 0.14173913043478262 draw/delta 51.141739130434786
+right minus left outcome, at x=1 y=1. times, delta h00/(2G), delta tidal/G
+0.0 0.0 0.0
+1.5 0.0 0.0
+2.0 0.0 0.0
+3.0 0.0 0.0
+3.9 0.0 0.0
+4.2 -0.66666667 -2.0
+4.8 -0.11111111 -2.0
+5.5 3.54621462 -2.06020485
+5.9 1.82758048 -2.06178452
+6.2 0.63370148 -4.06308389
+7.0 0.66868434 -4.06698383
+8.0 0.89585973 -4.09559932
+12.0 0.8121523 -4.10695874
+25.0 0.86108817 -4.10966778
+first distinct smooth response just after t=4. arrival of common news 1.4142135623730951
+local program probabilities and mean tidal reading for Z and X [0.5 0.5 0.5 0.5] [-21.92717403 -21.92717403]
+local program probabilities and mean tidal reading for Z and X [0.5 0.5 0.5 0.5] [-21.92717403 -21.92717403]
+instantaneous or delayed relabel only, symmetric example: energy residual at selected and other site 1 -1

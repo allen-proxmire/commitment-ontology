@@ -1,0 +1,26 @@
+labeled edges, orientation initializations 6 20
+separate closed classes 1048 time, in alternating pair, mean fraction empty [(0, 0.1, 0.0), (4, 0.0, 0.3), (10, 0.0, 0.3), (25, 0.0, 0.3), (50, 0.0, 0.3), (100, 0.0, 0.3)]
+lock closed classes 524 time, in alternating pair, mean fraction empty [(0, 0.1, 0.0), (4, 0.1, 0.3), (10, 0.1, 0.3), (25, 0.1, 0.3), (50, 0.1, 0.3), (100, 0.1, 0.3)]
+eventual success from 20 starts 0.1 mean over all 3136 states 0.00063776
+starts with any gapless path 2
+arrive without a gap, including perfect starts 0.1
+compete closed classes 68 time, in alternating pair, mean fraction empty [(0, 0.1, 0.0), (4, 0.1, 0.3), (10, 0.1, 0.3), (25, 0.1, 0.3), (50, 0.1, 0.3), (100, 0.1, 0.3)]
+eventual success from 20 starts 0.1 mean over all 3136 states 0.00063776
+starts with any gapless path 2
+arrive without a gap, including perfect starts 0.1
+blind closed classes 1 time, in alternating pair, mean fraction empty [(0, 0.1, 0.0), (4, 0.0017948, 0.3354387), (10, 0.0014309, 0.3347393), (25, 0.0013786, 0.3358404), (50, 0.001377, 0.3358297), (100, 0.001377, 0.3358295)]
+route closed classes 34 time, in alternating pair, mean fraction empty [(0, 0.1, 0.0), (4, 0.1460937, 0.2989583), (10, 0.2024279, 0.2827817), (25, 0.2927229, 0.2592033), (50, 0.361219, 0.2413552), (100, 0.3949319, 0.2325706)]
+eventual success from 20 starts 0.4 mean over all 3136 states 0.02040816
+starts with any gapless path 2
+arrive without a gap, including perfect starts 0.1
+wait closed classes 1 time, in alternating pair, mean fraction empty [(0, 0.1, 0.0), (4, 0.1075794, 0.276988), (10, 0.1130823, 0.2965509), (25, 0.1244781, 0.2954618), (50, 0.1428173, 0.2893163), (100, 0.1783445, 0.2773251)]
+eventual success from 20 starts 1.0 mean over all 3136 states 1.0
+mean steps to target, mean cumulative empty link intervals 1056.7510982 2137.4525235
+starts with any gapless path 2
+arrive without a gap, including perfect starts 0.1
+both closed classes 1 time, in alternating pair, mean fraction empty [(0, 0.1, 0.0), (4, 0.1170373, 0.2984311), (10, 0.126582, 0.2929592), (25, 0.147417, 0.2866485), (50, 0.180952, 0.2753622), (100, 0.2441171, 0.2541261)]
+eventual success from 20 starts 1.0 mean over all 3136 states 1.0
+mean steps to target, mean cumulative empty link intervals 553.3886166 1114.0955935
+starts with any gapless path 2
+arrive without a gap, including perfect starts 0.1
+with independent exponential crossings after lock, six present, all covered fraction 0.015432098765432098
