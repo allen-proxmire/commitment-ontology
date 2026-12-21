@@ -134,3 +134,5 @@ Work in progress, to be sorted into the results docs, open notes and record.
 - `branch_memory/` tests [where a branching interaction can keep its beginning](branch_memory/BRANCH_MEMORY.md). Reciprocal local transfer, optical history, reversal and erasure, C3 and P6 limits, and controls for conditional selection. Existing rules, grades and falsifiers unchanged.
 
 - `present_relations/` asks [what a detector must remember to count distinct quanta](present_relations/PRESENT_RELATIONS.md). Tests of a matched phase delay, equal-energy packets, reversible frequency conversion and two independently addressable detectors with a controlled optical return. Existing rules, grades and falsifiers unchanged.
+
+- `participation/` asks [what survives a second visit](participation/PARTICIPATION.md). Phase flips, passive exchange, finite-bandwidth return, shared recipients and frame dependence of simultaneous counts. Existing rules, grades and falsifiers unchanged.
