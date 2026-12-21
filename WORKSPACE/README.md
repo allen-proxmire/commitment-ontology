@@ -204,3 +204,5 @@ Work in progress, to be sorted into the results docs, open notes and record.
 - `first_exchange/` asks [how two places start a continuous exchange](first_exchange/FIRST_EXCHANGE.md). Finite renewal, first arrivals, local timing under strict motion and the cost of a shared flow memory. Existing rules, grades and falsifiers unchanged.
 
 - `opening/` asks [which place goes first](opening/OPENING.md). Identical local rules, start differences, simultaneous capacity, continuous activity costs and paired flow memories. Existing rules, grades and falsifiers unchanged.
+
+- `recovery/` asks [whether an exchange can correct its own timing](recovery/RECOVERY.md). Local pacing, first arrival differences, reserved or spent capacity, and flow at equal deadlines. Existing rules, grades and falsifiers unchanged.
