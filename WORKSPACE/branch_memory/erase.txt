@@ -1,0 +1,21 @@
+collected-mode Gram error 3.0801359589364307e-13
+input, eraser probabilities 0 [0.5 0.5]
+path contrast when returned, plus selected, or opposite program 0.0 0.4999999999999998 0.9999999999999998
+input, eraser probabilities 1 [0.5 0.5]
+path contrast when returned, plus selected, or opposite program 0.9999999999999998 0.4999999999999998 0.0
+eta, optimal classification, contrast gap with noninverting response 0.0 0.5 0.0
+eta, optimal classification, contrast gap with noninverting response 0.5 0.75 0.5
+eta, optimal classification, contrast gap with noninverting response 0.9 0.95 0.9
+eta, optimal classification, contrast gap with noninverting response 0.99 0.995 0.99
+eta, optimal classification, contrast gap with noninverting response 1.0 1.0 1.0
+paths, maximum pure overlap for dephase vs untouched 2 0.7071067811865475
+paths, maximum pure overlap for dephase vs untouched 3 0.5773502691896258
+paths, maximum pure overlap for dephase vs untouched 4 0.5
+paths, maximum pure overlap for dephase vs untouched 8 0.35355339059327373
+plus/minus arrival probability max difference 0.0
+counts, rule, trigger via basis/rotated ensembles (54, 27) effect 0.5 0.5
+counts, rule, trigger via basis/rotated ensembles (54, 27) any 0.5 1.0
+counts, rule, trigger via basis/rotated ensembles (54, 27) mean 0.5 0.0
+counts, rule, trigger via basis/rotated ensembles (54, 47) effect 0.5 0.5
+counts, rule, trigger via basis/rotated ensembles (54, 47) any 0.5 1.0
+counts, rule, trigger via basis/rotated ensembles (54, 47) mean 0.5 1.0

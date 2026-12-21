@@ -130,3 +130,5 @@ Work in progress, to be sorted into the results docs, open notes and record.
 - `channel_test/` asks [what a commitment can settle](channel_test/CHANNEL_TEST.md). Local and internal records, imperfect energy counters, a held-out echo comparison with sharp and smooth alternatives, and a low-frequency test of a discrete-time particle candidate. Existing rules, grades and falsifiers unchanged.
 
 - `relational_reversal/` asks [whether a network of relationships can force an irreversible event](relational_reversal/RELATIONAL_REVERSAL.md). Common recovery, internal and external captures, hidden records, shared recoil, and a fixed-threshold comparison of one opening feeding two cascades versus separate openings. Existing rules, grades and falsifiers unchanged.
+
+- `branch_memory/` tests [where a branching interaction can keep its beginning](branch_memory/BRANCH_MEMORY.md). Reciprocal local transfer, optical history, reversal and erasure, C3 and P6 limits, and controls for conditional selection. Existing rules, grades and falsifiers unchanged.
