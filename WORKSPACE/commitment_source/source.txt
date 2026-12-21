@@ -1,0 +1,29 @@
+diagonal, cross and symmetric probe responses to a unit sink 0.24825678007616137 0.009129135050153147 0.023195056484576287 0.007523629918326913 0.002540698554468055
+feedback, nominal strength, actual single / split, relative split excess percent, far probe gap
+False 0.001 0.001 0.001 0 0
+False 0.01 0.01 0.01 0 0
+False 0.05 0.05 0.05 0 0
+False 0.2 0.2 0.2 0 0
+False 0.5 0.5 0.5 0 0
+True 0.001 0.0009997518356 0.0009998713319 0.01195259154 3.03603958e-10
+True 0.01 0.009975266363 0.00998715549 0.1191860632 3.020668847e-08
+True 0.05 0.04939066496 0.04968133788 0.5885179163 7.385122481e-07
+True 0.2 0.1907497661 0.1950423643 2.250381912 1.090619813e-05
+True 0.5 0.4474342148 0.4706162923 5.181114153 5.889867062e-05
+two independent nominal sources, ratio to naive superposition 0.998341426412203
+before meeting, output probabilities [0.5 0.5] [1. 0.]
+before meeting, output probabilities [0.5 0.5] [0. 1.]
+two-draw X minus Z midpoint gap False 0.0 relative percent 0.0
+side variance ratio X/Z 0.5
+two-draw X minus Z midpoint gap True 4.9783529249620984e-05 relative percent 1.125190956232751
+side variance ratio X/Z 0.5002269573603116
+path bias and surviving contrast 0.0 1.0
+conditional midpoint, side gap between outcomes, max X-Z discrepancy 0.004524019 0.0 0.0
+path bias and surviving contrast 0.5 0.866025404
+conditional midpoint, side gap between outcomes, max X-Z discrepancy 0.004499153 0.006653653 0.0
+path bias and surviving contrast 0.8 0.6
+conditional midpoint, side gap between outcomes, max X-Z discrepancy 0.004460328 0.010649157 0.0
+path bias and surviving contrast 1.0 0.0
+conditional midpoint, side gap between outcomes, max X-Z discrepancy 0.004424452 0.013315274 0.0
+closed, first change two links away, draw, supply, mean F loss, max difference from open solution False 3 22.917947369 22.9615532188 -1.98479e-05 0.0
+closed, first change two links away, draw, supply, mean F loss, max difference from open solution True 3 22.8044453577 -0.0 0.0103798113 0.0125352407

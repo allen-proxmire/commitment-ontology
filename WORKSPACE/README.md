@@ -166,3 +166,5 @@ Work in progress, to be sorted into the results docs, open notes and record.
 - `last_unit/` asks [how much of a relationship survives in an average](last_unit/LAST_UNIT.md). Local information and three-place exchanges, exact equations for averages and their limits, motion at one unit per end, first clock ticks and readable record constraints. Existing rules, grades and falsifiers unchanged.
 
 - `flow_summaries/` asks [whether a flow law can summarize simpler exchanges](flow_summaries/FLOW_SUMMARIES.md). Local competition and rescaling, collective feed on a loop, exact and approximate averages, and a phase and source test for interference and static fields. Existing rules, grades and falsifiers unchanged.
+
+- `commitment_source/` asks [what a commitment can tell the field](commitment_source/COMMITMENT_SOURCE.md). Positive renewal rates, midpoint and timing checks, finite competition for P1, irregular circuits and extreme preparations with matching summaries. Existing rules, grades and falsifiers unchanged.
