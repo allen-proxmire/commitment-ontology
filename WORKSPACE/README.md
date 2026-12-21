@@ -126,3 +126,5 @@ Work in progress, to be sorted into the results docs, open notes and record.
 - `selection_charge/` examines [which possibilities couple and what the record reveals](selection_charge/SELECTION_CHARGE.md). Unfiltered soft modes, resonant collectors, photon counts and directional evidence, a finite charge repair obstruction, and staggered mass and speed checks. Existing rules, grades and falsifiers unchanged.
 
 - `count_echo/` asks [whether the count can be read after an echo](count_echo/COUNT_ECHO.md). Broad opening with retained radiation, count-resolved interference and missed photons, a driven charge response below the proposed edge, and a tangent Hamiltonian locality test. Existing rules, grades and falsifiers unchanged.
+
+- `channel_test/` asks [what a commitment can settle](channel_test/CHANNEL_TEST.md). Local and internal records, imperfect energy counters, a held-out echo comparison with sharp and smooth alternatives, and a low-frequency test of a discrete-time particle candidate. Existing rules, grades and falsifiers unchanged.

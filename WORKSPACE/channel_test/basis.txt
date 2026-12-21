@@ -1,0 +1,19 @@
+independent traceless Hermitian operators commuting with all tested labels
+equal rates 3
+two local records 1
+collective records 1
+local and mixing 0
+tilt deg, local flip, X and Z retained 0 0.0 0.0 1.0
+tilt deg, local flip, X and Z retained 15 0.03349364905389033 0.06698729810778065 0.9330127018922192
+tilt deg, local flip, X and Z retained 30 0.12499999999999997 0.24999999999999994 0.7500000000000002
+tilt deg, local flip, X and Z retained 45 0.24999999999999994 0.4999999999999999 0.5
+tilt deg, local flip, X and Z retained 90 0.5 1.0 -5.551115123125783e-17
+unread marker overlap 1.0 Bloch diagonal [1. 1. 1.]
+unread marker overlap 0.874672514 Bloch diagonal [0.87467251 0.87467251 1.        ]
+unread marker overlap 0.29773776 Bloch diagonal [0.29773776 0.29773776 1.        ]
+unread marker overlap 0.0 Bloch diagonal [0. 0. 1.]
+after inverse marker interaction, unitary and selected X 1.0 0.0
+readout bias, square-root X, tagged X 0.0 1.0000000000000002 0.0
+readout bias, square-root X, tagged X 0.5 0.8660254037844386 0.0
+readout bias, square-root X, tagged X 0.9 0.4358898943540673 0.0
+readout bias, square-root X, tagged X 1.0 0.0 0.0
