@@ -1,0 +1,27 @@
+sender equal fraction, mean single clock, decay minus, plus, ratio 0.442114109 0.643421421 1.098612289 2.48490665 2.261859507
+uniform equal fraction, mean single clock, decay minus, plus, ratio 0.333333333 0.638888889 1.098612289 3.295836866 3.0
+mobile equal fraction, mean single clock, decay minus, plus, ratio 0.5 0.645833333 1.098612289 2.197224577 2.0
+1000 0.0 limits uniform/sender/mobile [(0, 386), (387, 470), (471, 1000)] error probabilities sender/uniform/mobile 0.035723 0.0002097 0.0310116
+1000 0.1 limits uniform/sender/mobile [(0, 409), (410, 476), (477, 1000)] error probabilities sender/uniform/mobile 0.0762672 0.0026139 0.068584
+2000 0.0 limits uniform/sender/mobile [(0, 773), (774, 941), (942, 2000)] error probabilities sender/uniform/mobile 0.005022 3e-07 0.0044374
+2000 0.1 limits uniform/sender/mobile [(0, 819), (820, 953), (954, 2000)] error probabilities sender/uniform/mobile 0.0192943 3.59e-05 0.0187705
+4000 0.0 limits uniform/sender/mobile [(0, 1547), (1548, 1883), (1884, 4000)] error probabilities sender/uniform/mobile 0.0001281 0.0 0.0001143
+4000 0.1 limits uniform/sender/mobile [(0, 1638), (1639, 1907), (1908, 4000)] error probabilities sender/uniform/mobile 0.001631 0.0 0.0017191
+challenge M, same generator, central split probabilities 2 True 1.0 1.0
+challenge M, same generator, central split probabilities 3 True 0.5 0.5
+challenge M, same generator, central split probabilities 4 True 0.442114109 0.442114109
+challenge M, same generator, central split probabilities 6 False 0.306037942 0.337065405
+M=6 sender balanced probability 0.306037942
+M=6 uniform balanced probability 0.2
+M=6 mobile balanced probability 0.375
+relative gain 1.0 apparent ratio 2.2618595
+relative gain 1.05 apparent ratio 2.2272633
+relative gain 1.2 apparent ratio 1.9082374
+six free units, start 4 to 2. Model, forward, reverse, first toward balance, net, gross
+sender 1.386294361 0.693147181 0.666666667 0.693147181 2.079441542
+uniform 2.302585093 1.609437912 0.58859191 0.693147181 3.912023005
+mobile 1.095506659 0.402359478 0.731378213 0.693147181 1.497866137
+individual 99% central acceptance ranges, 2000 trials and 10% known flip rate
+sender 850 965
+uniform 678 789
+mobile 942 1058

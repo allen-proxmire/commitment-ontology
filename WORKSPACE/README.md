@@ -160,3 +160,5 @@ Work in progress, to be sorted into the results docs, open notes and record.
 - `place_persistence/` asks [whether a place can pass on its relationships before it disappears](place_persistence/PLACE_PERSISTENCE.md). Place and link costs, finite-rate transfer, the P1 constraint, timing of replacement, and P2 and C7 at the last contact. Existing rules, grades and falsifiers unchanged.
 
 - `retirement_tests/` asks [what CO predicts about the last relationship](retirement_tests/RETIREMENT_TESTS.md). Falling connectivity, mean and individual hops, constraints from reversibility, and timed probes versus retained amounts. Existing rules, grades and falsifiers unchanged.
+
+- `two_places/` asks [what one relationship predicts](two_places/TWO_PLACES.md). Individual hop rates under a sender rule, alternatives with the same net flow, four- and six-unit tests, reversible contact loss and limits on readable records. Existing rules, grades and falsifiers unchanged.
