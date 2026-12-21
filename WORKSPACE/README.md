@@ -196,3 +196,5 @@ Work in progress, to be sorted into the results docs, open notes and record.
 - `closed_pair/` asks [when a finite pair loses its choice to signal](closed_pair/CLOSED_PAIR.md). Joint funding of crossings and record, late arrivals, lifetime bounds at fixed mean flow, and reserve payouts based on current need. Existing rules, grades and falsifiers unchanged.
 
 - `activity/` asks [what has to keep happening between two places](activity/ACTIVITY.md). Local activity bounds at fixed P1 flow, continuous coverage and exact release timing, paid announcements and reserve decisions with upkeep. Existing rules, grades and falsifiers unchanged.
+
+- `engagement/` asks [what can be observed while a traveler is held](engagement/ENGAGEMENT.md). Release uncertainty, staggered signals, local record and unexpected expenses. Existing rules, grades and falsifiers unchanged.
