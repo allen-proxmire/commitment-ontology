@@ -238,3 +238,5 @@ Work in progress, to be sorted into the results docs, open notes and record.
 - `clock_and_record/` assesses [what the relationship experiments establish for CO](clock_and_record/STATUS.md) and [tests clock timing, fixed record increments, matched service demands and local boundary repair](clock_and_record/TESTS.md). Existing rules, grades and falsifiers unchanged.
 
 - `commitment_cycle/` tests [one resting cycle against clock and supply requirements](commitment_cycle/CYCLE.md), including a limit on fixed probes, changes of pool size, and the error of a smooth approximation to whole-unit transport. Existing rules, grades and falsifiers unchanged.
+
+- `local_beat/` tests [local clock progress and the nominal beat](local_beat/LOCAL_BEAT.md), including a limit on additive contacts, a moving-wave inference of the rest scale, and comparisons of binding and record rules. Existing rules, grades and falsifiers unchanged.
