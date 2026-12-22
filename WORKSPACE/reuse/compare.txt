@@ -1,0 +1,38 @@
+threshold, incorrect or undecided, trials 213/2 56 112
+threshold, incorrect or undecided, trials 853/8 42 112
+threshold, incorrect or undecided, trials 427/4 28 112
+threshold, incorrect or undecided, trials 855/8 14 112
+threshold, incorrect or undecided, trials 107 0 112
+threshold, incorrect or undecided, trials 857/8 0 112
+threshold, incorrect or undecided, trials 429/4 0 112
+threshold, incorrect or undecided, trials 859/8 0 112
+threshold, incorrect or undecided, trials 215/2 0 112
+threshold, incorrect or undecided, trials 861/8 0 112
+threshold, incorrect or undecided, trials 431/4 0 112
+threshold, incorrect or undecided, trials 863/8 0 112
+threshold, incorrect or undecided, trials 108 0 112
+threshold, incorrect or undecided, trials 865/8 0 112
+threshold, incorrect or undecided, trials 433/4 0 112
+threshold, incorrect or undecided, trials 867/8 0 112
+threshold, incorrect or undecided, trials 217/2 0 112
+threshold, incorrect or undecided, trials 869/8 0 112
+threshold, incorrect or undecided, trials 435/4 0 112
+threshold, incorrect or undecided, trials 871/8 0 112
+threshold, incorrect or undecided, trials 109 0 112
+threshold, incorrect or undecided, trials 873/8 14 112
+threshold, incorrect or undecided, trials 437/4 28 112
+threshold, incorrect or undecided, trials 875/8 42 112
+threshold, incorrect or undecided, trials 219/2 56 112
+nominal streams passed 1792
+threshold, correct, signals 107 1024 1024
+threshold, correct, signals 1071/10 1024 1024
+threshold, correct, signals 1079/10 1024 1024
+threshold, correct, signals 108 1024 1024
+threshold, correct, signals 1081/10 1024 1024
+threshold, correct, signals 1089/10 1024 1024
+threshold, correct, signals 109 1024 1024
+actual delay, old x, new x, inferred delay 3 2 3 1
+actual delay, old x, new x, inferred delay 4 2 6 2
+actual delay, old x, new x, inferred delay 5 2 2 None
+previous-reading pairs requiring distinct initial markers 21
+inverted boundary states 14

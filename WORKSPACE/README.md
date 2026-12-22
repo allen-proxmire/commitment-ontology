@@ -282,3 +282,5 @@ Work in progress, to be sorted into the results docs, open notes and record.
 - `passing_memory/` tests [whether one particle can keep a clue that another has lost](passing_memory/PASSING_MEMORY.md). Includes separate sites, limits on identification, the dimension required for sustained ratio flow, a deterministic rate construction and interference controls. Existing rules, grades and falsifiers unchanged.
 
 - `moving_clue/` follows [a one-beat difference along a chain of particles](moving_clue/MOVING_CLUE.md). Tests link-only memory, uncertain delays, finite routing counters, competition between clocks and reversible transport. Existing rules, grades and falsifiers unchanged.
+
+- `reuse/` tests [whether the same relationship can carry a new clue without a reset](reuse/REUSE.md). Tracks old messages, local timing comparisons, the effect of fluctuating supply on clock rates and the difference between lost access and engagement. Existing rules, grades and falsifiers unchanged.
