@@ -246,3 +246,5 @@ Work in progress, to be sorted into the results docs, open notes and record.
 - `binding_response/` tests [what holds a clock together](binding_response/BINDING.md) using electromagnetic binding, spatial record statistics, transport of a prepared clock and a leading finite-spacing comparison. Existing rules, grades and falsifiers unchanged.
 
 - `shared_grid/` tests [a clock, its electric field and a later observer](shared_grid/SHARED_GRID.md) on a common cubic grid, including single-link motion, finite light phases and a restriction on reading independent renewal debits. Existing rules, grades and falsifiers unchanged.
+
+- `record_access/` asks [what a later system can learn from a renewal](record_access/RECORD_ACCESS.md), with local conservation, a second chain's eligibility, joint outcomes after engagement, refill memory and weaker binding tests. Existing rules, grades and falsifiers unchanged.
