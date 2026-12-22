@@ -220,3 +220,5 @@ Work in progress, to be sorted into the results docs, open notes and record.
 - `three_shadows/` asks [how much one moving unit can do](three_shadows/THREE_SHADOWS.md). Meetings without a mark, limits on early contact, another round trip and local scheduling through travel duration. Existing rules, grades and falsifiers unchanged.
 
 - `one_start/` asks [whether one supplied departure is enough](one_start/ONE_START.md). Five-unit budgets, meetings after first contact, local counts that give logarithmic flow and the effects of real travel and clock errors. Existing rules, grades and falsifiers unchanged.
+
+- `same_rule/` tests [one rule for the first and later passages](same_rule/SAME_RULE.md), paid retries, correlated travel errors, whole-unit ordering and the last usable return. A [separate paper comparison](same_rule/PAPERS.md) checks Craig's mirror pairing and discusses the de Sitter stability test. Existing rules, grades and falsifiers unchanged.

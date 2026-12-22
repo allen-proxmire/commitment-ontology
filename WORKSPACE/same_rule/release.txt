@@ -1,0 +1,15 @@
+unlock fixed1208 react+2 earliest A B bare_price_possible
+1206 True True 1206 None True
+1208 True True 1208 None True
+1209 False True 1209 None True
+1234 False True 1234 None True
+1235 False False 1235 None True
+1236 False False 1236 None True
+1237 False False None None False
+1306 False False None None False
+101 release times x 101 proposed starts x two endpoints at readiness threshold
+unlock at clearance, delay 0.30 or delay 0.31, same total free plus locked
+1206 794 494 11188
+1208 792 492 11184
+1234 766 466 11132
+1236 764 364 11028
