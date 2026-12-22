@@ -1,0 +1,37 @@
+d, sinks, reverse, cap, time, productive, peak |debt|, clips, hops 1 1 False None 32 [7] 3 0 37
+d, sinks, reverse, cap, time, productive, peak |debt|, clips, hops 1 1 False None 96 [13] 3 0 197
+d, sinks, reverse, cap, time, productive, peak |debt|, clips, hops 1 1 False None 256 [21] 3 0 890
+d, sinks, reverse, cap, time, productive, peak |debt|, clips, hops 1 1 False None 512 [29] 3 0 2581
+d, sinks, reverse, cap, time, productive, peak |debt|, clips, hops 2 1 False None 32 [12] 9 0 32
+d, sinks, reverse, cap, time, productive, peak |debt|, clips, hops 2 1 False None 96 [29] 9 0 255
+d, sinks, reverse, cap, time, productive, peak |debt|, clips, hops 2 1 False None 256 [69] 9 0 1692
+d, sinks, reverse, cap, time, productive, peak |debt|, clips, hops 2 1 False None 512 [124] 9 0 6436
+d, sinks, reverse, cap, time, productive, peak |debt|, clips, hops 3 1 False None 32 [7] 15 0 12
+d, sinks, reverse, cap, time, productive, peak |debt|, clips, hops 3 1 False None 96 [37] 15 0 186
+d, sinks, reverse, cap, time, productive, peak |debt|, clips, hops 3 1 False None 256 [97] 15 0 1368
+d, sinks, reverse, cap, time, productive, peak |debt|, clips, hops 3 1 False None 512 [193] 15 0 5393
+d, sinks, reverse, cap, time, productive, peak |debt|, clips, hops 3 1 False 10 32 [7] 10 39 12
+d, sinks, reverse, cap, time, productive, peak |debt|, clips, hops 3 1 False 10 96 [34] 10 466 182
+d, sinks, reverse, cap, time, productive, peak |debt|, clips, hops 3 1 False 10 256 [91] 10 2903 1346
+d, sinks, reverse, cap, time, productive, peak |debt|, clips, hops 3 1 False 10 512 [184] 10 11098 5454
+d, sinks, reverse, cap, time, productive, peak |debt|, clips, hops 3 1 False 15 32 [7] 15 0 12
+d, sinks, reverse, cap, time, productive, peak |debt|, clips, hops 3 1 False 15 96 [37] 15 0 186
+d, sinks, reverse, cap, time, productive, peak |debt|, clips, hops 3 1 False 15 256 [97] 15 0 1368
+d, sinks, reverse, cap, time, productive, peak |debt|, clips, hops 3 1 False 15 512 [193] 15 0 5393
+d, sinks, reverse, cap, time, productive, peak |debt|, clips, hops 3 1 False 31 32 [7] 15 0 12
+d, sinks, reverse, cap, time, productive, peak |debt|, clips, hops 3 1 False 31 96 [37] 15 0 186
+d, sinks, reverse, cap, time, productive, peak |debt|, clips, hops 3 1 False 31 256 [97] 15 0 1368
+d, sinks, reverse, cap, time, productive, peak |debt|, clips, hops 3 1 False 31 512 [193] 15 0 5393
+d, sinks, reverse, cap, time, productive, peak |debt|, clips, hops 3 1 True None 32 [7] 15 0 12
+d, sinks, reverse, cap, time, productive, peak |debt|, clips, hops 3 1 True None 96 [37] 15 0 186
+d, sinks, reverse, cap, time, productive, peak |debt|, clips, hops 3 1 True None 256 [97] 15 0 1368
+d, sinks, reverse, cap, time, productive, peak |debt|, clips, hops 3 1 True None 512 [193] 15 0 5393
+d, sinks, reverse, cap, time, productive, peak |debt|, clips, hops 3 2 False None 32 [6, 6] 14 0 20
+d, sinks, reverse, cap, time, productive, peak |debt|, clips, hops 3 2 False None 96 [27, 27] 14 0 297
+d, sinks, reverse, cap, time, productive, peak |debt|, clips, hops 3 2 False None 256 [75, 75] 14 0 2187
+d, sinks, reverse, cap, time, productive, peak |debt|, clips, hops 3 2 False None 32 [7, 7] 15 0 24
+d, sinks, reverse, cap, time, productive, peak |debt|, clips, hops 3 2 False None 96 [33, 32] 15 0 347
+d, sinks, reverse, cap, time, productive, peak |debt|, clips, hops 3 2 False None 256 [87, 88] 15 0 2560
+d, sinks, reverse, cap, time, productive, peak |debt|, clips, hops 3 2 False None 32 [7, 7] 15 0 24
+d, sinks, reverse, cap, time, productive, peak |debt|, clips, hops 3 2 False None 96 [37, 37] 15 0 379
+d, sinks, reverse, cap, time, productive, peak |debt|, clips, hops 3 2 False None 256 [95, 94] 15 0 2769

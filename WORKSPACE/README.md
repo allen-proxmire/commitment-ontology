@@ -280,3 +280,5 @@ Work in progress, to be sorted into the results docs, open notes and record.
 - `whole_supply/` examines [indefinite renewal from whole shipments](whole_supply/WHOLE_SUPPLY.md). Separates eventual delivery from a positive long-run rate, tracks temporary timing memory and compares reusable link stock with permanent maintenance costs. Existing rules, grades and falsifiers unchanged.
 
 - `passing_memory/` tests [whether one particle can keep a clue that another has lost](passing_memory/PASSING_MEMORY.md). Includes separate sites, limits on identification, the dimension required for sustained ratio flow, a deterministic rate construction and interference controls. Existing rules, grades and falsifiers unchanged.
+
+- `moving_clue/` follows [a one-beat difference along a chain of particles](moving_clue/MOVING_CLUE.md). Tests link-only memory, uncertain delays, finite routing counters, competition between clocks and reversible transport. Existing rules, grades and falsifiers unchanged.

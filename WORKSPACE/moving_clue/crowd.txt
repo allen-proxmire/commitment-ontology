@@ -1,0 +1,12 @@
+one renewals per 100 beats at L=11, multiplicities [(23.980461, 1)] total 23.980461 L=36 mean 7.327363
+pair1 renewals per 100 beats at L=11, multiplicities [(17.888693, 2)] total 35.777386 L=36 mean 5.46599
+pair2 renewals per 100 beats at L=11, multiplicities [(20.501317, 2)] total 41.002635 L=36 mean 6.264291
+pair4 renewals per 100 beats at L=11, multiplicities [(22.198406, 2)] total 44.396812 L=36 mean 6.782846
+line5 renewals per 100 beats at L=11, multiplicities [(10.964516, 1), (11.237146, 2), (15.799946, 2)] total 65.038699 L=36 mean 3.974587
+cross renewals per 100 beats at L=11, multiplicities [(0.0, 1), (11.73658, 6)] total 70.419477 L=36 mean 3.073866
+cube27 renewals per 100 beats at L=11, multiplicities [(0.0, 1), (1.891101, 6), (4.140431, 12), (6.717419, 8)] total 114.771122 L=36 mean 1.29885
+random matching, dimensions, clock-array dimension, renewals per site per 100 beats 3 0 23.9804607
+random matching, dimensions, clock-array dimension, renewals per site per 100 beats 3 1 0.0
+random matching, dimensions, clock-array dimension, renewals per site per 100 beats 3 2 0.0
+random matching, dimensions, clock-array dimension, renewals per site per 100 beats 4 1 17.5856712
+random matching, dimensions, clock-array dimension, renewals per site per 100 beats 5 2 13.8834246
