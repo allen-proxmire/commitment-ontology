@@ -288,3 +288,5 @@ Work in progress, to be sorted into the results docs, open notes and record.
 - `own_reading/` asks [whether renewal itself can remember a neighbour](own_reading/OWN_READING.md). Tests memory without an extra receiver register, competing causes, active clock rates and what a radiative detector can reveal about the source. Existing rules, grades and falsifiers unchanged.
 
 - `return_test/` asks [what a particle can learn by giving possibility back](return_test/RETURN_TEST.md). Separates local carry from relative timing, tests feedback under competition, compares continuous refill models and calculates an electromagnetic response from a charged link. Existing rules, grades and falsifiers unchanged.
+
+- `return_memory/` tests [whether return timing can carry an earlier clue](return_memory/RETURN_MEMORY.md). Includes autonomous competition, exact timing optimization, five clock speeds on one network and a reversible supply–charge–light energy budget. Existing rules, grades and falsifiers unchanged.
