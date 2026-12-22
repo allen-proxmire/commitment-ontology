@@ -1,0 +1,35 @@
+period 1 aligned scores (4, 6) exact phases [] unknown phase scores (4, 6) of 8 unblocked aligned (4, 6)
+period 2 aligned scores (6, 6) exact phases [] unknown phase scores (8, 12) of 16 unblocked aligned (5, 7)
+period 3 aligned scores (7, 8) exact phases [0] unknown phase scores (13, 18) of 24 unblocked aligned (5, 6)
+period 4 aligned scores (6, 6) exact phases [3] unknown phase scores (19, 24) of 32 unblocked aligned (5, 6)
+period 5 aligned scores (5, 6) exact phases [2] unknown phase scores (25, 30) of 40 unblocked aligned (5, 6)
+period 6 aligned scores (6, 6) exact phases [3] unknown phase scores (31, 36) of 48 unblocked aligned (5, 6)
+period 7 aligned scores (5, 6) exact phases [2] unknown phase scores (37, 42) of 56 unblocked aligned (5, 6)
+period 8 aligned scores (6, 6) exact phases [7] unknown phase scores (43, 48) of 64 unblocked aligned (6, 6)
+period 11 aligned scores (7, 8) exact phases [0] unknown phase scores (61, 66) of 88 unblocked aligned (6, 6)
+period 16 aligned scores (6, 6) exact phases [15] unknown phase scores (91, 96) of 128 unblocked aligned (6, 6)
+period 32 aligned scores (6, 6) exact phases [31] unknown phase scores (187, 192) of 256 unblocked aligned (6, 6)
+period 33 aligned scores (7, 8) exact phases [0] unknown phase scores (193, 198) of 264 unblocked aligned (6, 6)
+period 34 aligned scores (6, 6) exact phases [1] unknown phase scores (199, 204) of 272 unblocked aligned (6, 8)
+period 64 aligned scores (6, 6) exact phases [31] unknown phase scores (379, 384) of 512 unblocked aligned (6, 6)
+unoccupied beats, occupied beats, wait to next visit 32 2 1
+unoccupied beats, occupied beats, wait to next visit 33 1 0
+unoccupied beats, occupied beats, wait to next visit 34 1 2
+first and stalls, first residual, wait, second residual A 0 0 4 1 5
+first and stalls, first residual, wait, second residual A 0 1 4 1 1
+first and stalls, first residual, wait, second residual A 1 0 0 0 5
+first and stalls, first residual, wait, second residual A 1 1 0 0 1
+first and stalls, first residual, wait, second residual C 0 0 0 0 2
+first and stalls, first residual, wait, second residual C 0 1 0 0 5
+first and stalls, first residual, wait, second residual C 1 0 3 2 4
+first and stalls, first residual, wait, second residual C 1 1 3 2 0
+independent fixed lag, source and flag 0 (4, 6)
+independent fixed lag, source and flag 1 (4, 6)
+independent fixed lag, source and flag 2 (5, 6)
+independent fixed lag, source and flag 3 (6, 6)
+independent fixed lag, source and flag 4 (6, 6)
+independent fixed lag, source and flag 5 (6, 6)
+independent fixed lag, source and flag 6 (6, 6)
+independent fixed lag, source and flag 7 (6, 6)
+independent fixed lag, source and flag 8 (6, 6)
+independent fixed lag, source and flag 9 (6, 6)

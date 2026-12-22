@@ -1,0 +1,6 @@
+delay difference 1 start 0 pool 0.500000000 direct 0.500000000 joint 0.960228028 phase 0.500000000 phase_and_pool 0.960228028
+delay difference 1 start 1 pool 0.500000000 direct 0.500000000 joint 0.979950621 phase 0.500000000 phase_and_pool 0.979950621
+delay difference 1 start 2 pool 0.500000000 direct 0.500000000 joint 0.509861296 phase 0.500000000 phase_and_pool 0.509861296
+delay difference 0 start 0 pool 0.500000000 direct 0.500000000 joint 0.500000000 phase 0.500000000 phase_and_pool 0.500000000
+delay difference 0 start 1 pool 0.500000000 direct 0.500000000 joint 0.500000000 phase 0.500000000 phase_and_pool 0.500000000
+delay difference 0 start 2 pool 0.500000000 direct 0.500000000 joint 0.500000000 phase 0.500000000 phase_and_pool 0.500000000

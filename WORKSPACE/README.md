@@ -290,3 +290,5 @@ Work in progress, to be sorted into the results docs, open notes and record.
 - `return_test/` asks [what a particle can learn by giving possibility back](return_test/RETURN_TEST.md). Separates local carry from relative timing, tests feedback under competition, compares continuous refill models and calculates an electromagnetic response from a charged link. Existing rules, grades and falsifiers unchanged.
 
 - `return_memory/` tests [whether return timing can carry an earlier clue](return_memory/RETURN_MEMORY.md). Includes autonomous competition, exact timing optimization, five clock speeds on one network and a reversible supply–charge–light energy budget. Existing rules, grades and falsifiers unchanged.
+
+- `circulation/` asks [what a relationship can remember](circulation/CIRCULATION.md). Tests return visits without reading clock progress, repeated competition, the effect of a known start, blocked time at greater distance and kinetic energy transfer. Existing rules, grades and falsifiers unchanged.
