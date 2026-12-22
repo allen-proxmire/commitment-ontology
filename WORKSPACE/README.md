@@ -244,3 +244,5 @@ Work in progress, to be sorted into the results docs, open notes and record.
 - `local_comparison/` asks [what two neighboring clocks can measure](local_comparison/COMPARISON.md), testing two binding laws, the one-radian threshold, limited simultaneous participation and widths of the clocks themselves. Existing rules, grades and falsifiers unchanged.
 
 - `binding_response/` tests [what holds a clock together](binding_response/BINDING.md) using electromagnetic binding, spatial record statistics, transport of a prepared clock and a leading finite-spacing comparison. Existing rules, grades and falsifiers unchanged.
+
+- `shared_grid/` tests [a clock, its electric field and a later observer](shared_grid/SHARED_GRID.md) on a common cubic grid, including single-link motion, finite light phases and a restriction on reading independent renewal debits. Existing rules, grades and falsifiers unchanged.
