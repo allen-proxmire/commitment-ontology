@@ -286,3 +286,5 @@ Work in progress, to be sorted into the results docs, open notes and record.
 - `reuse/` tests [whether the same relationship can carry a new clue without a reset](reuse/REUSE.md). Tracks old messages, local timing comparisons, the effect of fluctuating supply on clock rates and the difference between lost access and engagement. Existing rules, grades and falsifiers unchanged.
 
 - `own_reading/` asks [whether renewal itself can remember a neighbour](own_reading/OWN_READING.md). Tests memory without an extra receiver register, competing causes, active clock rates and what a radiative detector can reveal about the source. Existing rules, grades and falsifiers unchanged.
+
+- `return_test/` asks [what a particle can learn by giving possibility back](return_test/RETURN_TEST.md). Separates local carry from relative timing, tests feedback under competition, compares continuous refill models and calculates an electromagnetic response from a charged link. Existing rules, grades and falsifiers unchanged.

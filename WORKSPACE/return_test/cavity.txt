@@ -1,0 +1,4 @@
+left right pulse work, initial bare photon number, change at comparison time 0.42857142857 0.42857142857 -0.0 7.36301e-06 -0.0
+left right pulse work, initial bare photon number, change at comparison time 1.0 0.42857142857 0.01546556449 7.36301e-06 0.11476493797
+left right pulse work, initial bare photon number, change at comparison time 0.42857142857 1.0 0.01546556449 7.36301e-06 0.11476493797
+left right pulse work, initial bare photon number, change at comparison time 1.0 1.0 0.01517501376 7.36301e-06 3.27222e-06
