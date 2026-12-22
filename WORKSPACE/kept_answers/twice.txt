@@ -1,0 +1,22 @@
+store
+found 0 radius 0.43148408 max error < 1e-9, one-winner range [0.312501494, 0.590207634]
+schedule, individual P win, P wins twice range (10, 11) 0.8158549395 [0.687816516, 0.6996154109]
+same control: requests, count TV, best equal prior guess
+1 0.0 0.5
+2 0.02359779 0.511798895
+4 0.06902786 0.53451393
+8 0.1408509299 0.5704254649
+16 0.2142865106 0.6071432553
+32 0.2494443938 0.6247221969
+retained one-or-both flag, all tested count effects scalar within 1e-10
+joint
+found 88 radius 0.49999553 max error < 1e-9, one-winner range [0.45, 0.45]
+schedule, individual P win, P wins twice range (10, 12) 0.775 [0.6266359786, 0.6556513923]
+same control: requests, count TV, best equal prior guess
+1 0.0 0.5
+2 0.0580308275 0.5290154138
+4 0.1463237482 0.5731618741
+8 0.2640621616 0.6320310808
+16 0.3458599256 0.6729299628
+32 0.4140420375 0.7070210188
+retained one-or-both flag, all tested count effects scalar within 1e-10
