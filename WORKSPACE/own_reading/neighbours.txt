@@ -1,0 +1,18 @@
+winner, extra wait, arrivals, payments, immediate, residuals A 0 (33, 68, 102) (34, 68, 102) (0, 1, 1) (4, 2, 0)
+winner, extra wait, arrivals, payments, immediate, residuals A 1 (34, 68, 103) (34, 69, 103) (1, 0, 1) (0, 5, 3)
+winner, extra wait, arrivals, payments, immediate, residuals C 0 (34, 68, 103) (34, 69, 103) (1, 0, 1) (0, 5, 3)
+winner, extra wait, arrivals, payments, immediate, residuals C 1 (35, 69, 103) (35, 69, 104) (1, 1, 0) (3, 1, 6)
+extra wait probability, optimal full or first residual, first probe alone, second alone 0.0 1.0 1.0 0.5
+extra wait probability, optimal full or first residual, first probe alone, second alone 0.1 0.95 0.9 0.55
+extra wait probability, optimal full or first residual, first probe alone, second alone 0.2 0.9 0.8 0.6
+extra wait probability, optimal full or first residual, first probe alone, second alone 0.3 0.85 0.7 0.65
+extra wait probability, optimal full or first residual, first probe alone, second alone 0.4 0.8 0.6 0.7
+extra wait probability, optimal full or first residual, first probe alone, second alone 0.5 0.75 0.5 0.75
+extra wait probability, optimal full or first residual, first probe alone, second alone 0.6 0.8 0.6 0.8
+extra wait probability, optimal full or first residual, first probe alone, second alone 0.7 0.85 0.7 0.85
+extra wait probability, optimal full or first residual, first probe alone, second alone 0.8 0.9 0.8 0.9
+extra wait probability, optimal full or first residual, first probe alone, second alone 0.9 0.95 0.9 0.95
+extra wait probability, optimal full or first residual, first probe alone, second alone 1.0 1.0 1.0 1.0
+probe offset, first probe answers A/C -1 [0, 0]
+probe offset, first probe answers A/C 0 [1, 0]
+probe offset, first probe answers A/C 1 [1, 1]

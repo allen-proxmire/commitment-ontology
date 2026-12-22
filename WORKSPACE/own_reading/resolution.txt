@@ -1,0 +1,8 @@
+subdivisions, first completion times, leftovers, next elapsed times from each completion 1 34 34 4 0 34 35
+subdivisions, first completion times, leftovers, next elapsed times from each completion 2 67/2 34 1/2 0 69/2 69/2
+subdivisions, first completion times, leftovers, next elapsed times from each completion 4 67/2 34 1/2 0 137/4 69/2
+subdivisions, first completion times, leftovers, next elapsed times from each completion 7 234/7 34 0 0 240/7 240/7
+subdivisions, first completion times, leftovers, next elapsed times from each completion 8 67/2 34 1/2 0 137/4 275/8
+subdivisions, first completion times, leftovers, next elapsed times from each completion 64 535/16 34 1/16 0 1097/32 2195/64
+subdivisions, first completion times, leftovers, next elapsed times from each completion 1024 34231/1024 34 1/1024 0 35109/1024 35109/1024
+subdivisions, first completion times, leftovers, next elapsed times from each completion None 234/7 34 0 0 240/7 240/7

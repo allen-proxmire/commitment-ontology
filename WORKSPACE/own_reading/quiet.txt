@@ -1,0 +1,12 @@
+starts, route, immediate answers, ends 4 0 1 0 0 6 2
+starts, route, immediate answers, ends 4 0 2 1 0 2 5
+starts, route, immediate answers, ends 6 2 1 1 0 1 4
+starts, route, immediate answers, ends 6 2 2 1 1 4 0
+quiet pairs, exact rational tests within sufficient band 0 196
+quiet pairs, exact rational tests within sufficient band 1 128
+quiet pairs, exact rational tests within sufficient band 2 86
+quiet pairs, exact rational tests within sufficient band 10 24
+centered start, threshold shift, matching payments before first split, beat and short-first flag -1/100 (49, 1699, True)
+centered start, threshold shift, matching payments before first split, beat and short-first flag 1/100 (50, 1734, True)
+centered start, threshold shift, matching payments before first split, beat and short-first flag -1/1000 (499, 16999, True)
+centered start, threshold shift, matching payments before first split, beat and short-first flag 1/1000 (500, 17034, True)

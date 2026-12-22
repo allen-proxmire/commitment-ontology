@@ -284,3 +284,5 @@ Work in progress, to be sorted into the results docs, open notes and record.
 - `moving_clue/` follows [a one-beat difference along a chain of particles](moving_clue/MOVING_CLUE.md). Tests link-only memory, uncertain delays, finite routing counters, competition between clocks and reversible transport. Existing rules, grades and falsifiers unchanged.
 
 - `reuse/` tests [whether the same relationship can carry a new clue without a reset](reuse/REUSE.md). Tracks old messages, local timing comparisons, the effect of fluctuating supply on clock rates and the difference between lost access and engagement. Existing rules, grades and falsifiers unchanged.
+
+- `own_reading/` asks [whether renewal itself can remember a neighbour](own_reading/OWN_READING.md). Tests memory without an extra receiver register, competing causes, active clock rates and what a radiative detector can reveal about the source. Existing rules, grades and falsifiers unchanged.
