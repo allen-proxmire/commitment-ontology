@@ -216,3 +216,5 @@ Work in progress, to be sorted into the results docs, open notes and record.
 - `prepared/` asks [whether a prepared reply can keep contact alive](prepared/PREPARED.md). Early cues and readiness costs, two explanations for the same departures, uneven timing at a stable average and flow under controlled replenishment. Existing rules, grades and falsifiers unchanged.
 
 - `outgoing/` asks [whether motion can sustain its own continuation](outgoing/OUTGOING.md). Withdrawal deadlines, meetings between travelers, paid return signals, local timing comparisons and the conditions for logarithmic flow per elapsed time. Existing rules, grades and falsifiers unchanged.
+
+- `three_shadows/` asks [how much one moving unit can do](three_shadows/THREE_SHADOWS.md). Meetings without a mark, limits on early contact, another round trip and local scheduling through travel duration. Existing rules, grades and falsifiers unchanged.

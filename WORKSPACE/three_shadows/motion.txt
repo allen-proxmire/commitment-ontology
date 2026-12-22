@@ -1,0 +1,18 @@
+fire duration exchange 55 100 False meeting and B A arrivals [0.775, 1.0, 1.55]
+first bids [0.0, 0.55, 1.02, 1.97, 2.44] (18, 'funds', 0.0269, [1.0169, 1.0114], 0.9717)
+fire duration exchange 55 100 True meeting and B A arrivals [0.775, 1.0, 1.55]
+first bids [0.0, 0.55, 1.02, 1.97, 2.44] (18, 'funds', 0.0269, [1.0169, 1.0114], 0.9717)
+fire duration exchange 55 125 False meeting and B A arrivals [0.8, 1.0, 1.8]
+first bids [0.0, 0.55, 1.02, 2.22, 2.62] (3, 'gap', 0.4185, [2.424, 0.4185], 0.1575)
+fire duration exchange 55 125 True meeting and B A arrivals [0.8, 1.05, 1.6]
+first bids [0.0, 0.55, 1.07, 2.02, 2.49] (18, 'funds', 0.0264, [1.0164, 1.0109], 0.9727)
+fire duration exchange 71 125 False meeting and B A arrivals [0.871111, 1.0, 1.96]
+first bids [0.0, 0.71, 1.02, 2.38, 2.78] (3, 'gap', 0.4153, [2.4224, 0.4153], 0.1623)
+fire duration exchange 71 125 True meeting and B A arrivals [0.871111, 1.032222, 1.742222]
+first bids [0.0, 0.71, 1.052222, 2.162222, 2.562222] (3, 'gap', 0.4174778, [2.4245778, 0.4174778], 0.1579444)
+at least 18 (pass, exchange) [((False, False), 861), ((False, True), 610), ((True, True), 210)]
+added cost per end 0 18
+added cost per end 100 18
+added cost per end 200 18
+added cost per end 300 17
+added cost per end 400 17

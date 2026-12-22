@@ -1,0 +1,24 @@
+signal speed, first radius with timely launch, first radius with 18 trips
+1 None None
+3/2 6 None
+2 4 84
+3 3 63
+4 3 56
+8 3 48
+instant 2 42
+speed 4, tentative, authorize, send 40 54 56
+receiver only at 1.20, silent (24760, 0, 0, 240, 0)
+local veto time 40 (24760, 0, 0, 240, 0)
+local veto time 53 (24760, 0, 0, 240, 0)
+local veto time 54 (24760, 0, 0, 240, 0)
+local veto time 55 (14624, 0, 10000, 376, 0)
+local veto time None (14624, 0, 10000, 376, 0)
+extra irreversible cost 0 record difference 0
+extra irreversible cost 1 record difference 1
+extra irreversible cost 10 record difference 10
+extra irreversible cost 100 record difference 100
+delivered (18, 'funds')
+speed and last remote veto emission 1 -46
+speed and last remote veto emission 2 4
+speed and last remote veto emission 4 29
+speed and last remote veto emission 8 41

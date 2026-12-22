@@ -1,0 +1,25 @@
+mode x y counts elapsed observed limit record
+constant 2 2 [10000, 10000] 17199.86 0.0 0.0 1344.0056
+linear 2 2 [10000, 10000] 17199.86 0.0 0.0 1344.0056
+log 2 2 [10000, 10000] 17199.86 0.0 0.0 1344.0056
+constant 4 2 [10000, 10000] 17199.86 0.0 0.0 1344.0056
+linear 4 2 [10042, 9958] 17128.46 0.00490412 0.00484496 1342.5776
+log 4 2 [10226, 9774] 16811.22 0.02688681 0.02686617 1336.2384
+constant 8 4 [10000, 10000] 17199.86 0.0 0.0 1344.0056
+linear 8 4 [10082, 9918] 16917.62 0.00969403 0.00968992 1338.3664
+log 8 4 [10216, 9784] 16084.9 0.02685749 0.02686617 1321.7116
+constant 16 8 [10000, 10000] 17199.86 0.0 0.0 1344.0056
+linear 16 8 [10160, 9840] 16511.62 0.01938029 0.01937984 1330.246
+log 16 8 [10207, 9793] 15418.5 0.02685086 0.02686617 1308.3836
+constant 32 2 [10000, 10000] 17199.86 0.0 0.0 1344.0056
+linear 32 2 [10588, 9412] 16187.94 0.07264667 0.07267442 1323.7728
+log 32 2 [10846, 9154] 15744.7 0.10746473 0.10746468 1314.908
+constant 2 32 [10000, 10000] 17199.86 0.0 0.0 1344.0056
+linear 2 32 [9412, 10588] 16187.94 -0.07264667 -0.07267442 1323.7728
+log 2 32 [9154, 10846] 15744.7 -0.10746473 -0.10746468 1314.908
+grid 81 1000 starts worst error 0.0022898
+arrival reading error up to 0.0099 [('finished', 200)]
+arrival reading error up to 0.0101 [('finished', 83), ('gap', 3), ('insufficient reaction time', 79), ('wrong interval', 35)]
+arrival reading error up to 0.0105 [('insufficient reaction time', 173), ('wrong interval', 27)]
+arrival reading error up to 0.012 [('insufficient reaction time', 200)]
+erased timing contrast, 81 pairs [('insufficient reaction time', 73), ('stalled', 7), ('unpredicted event', 1)]
