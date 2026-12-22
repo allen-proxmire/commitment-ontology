@@ -1,0 +1,52 @@
+{'opening': None} (0, 'quiet', [0, 0], {}, (35200, 14800), (0, 0), 0) []
+{'deposit': 0, 'outgoing': False} (1, 'gap', [1, 0], {'seed': 1}, (24860, 14560), (0, 0), 580) [(0, 0, 100)]
+{'hold': True, 'deposit': 0, 'outgoing': False, 'stock': (250, 250)} (1, 'gap', [1, 0], {'seed': 1}, (4660, 24660), (0, 0), 680) [(0, 0, 100)]
+{'deposit': 0} (2, 'gap', [2, 0], {'seed': 1, 'out': 1}, (14618, 24318), (0, 0), 1064) [(0, 0, 100), (42, 0, 142)]
+{'outgoing': False} (1, 'gap', [1, 0], {'seed': 1}, (24860, 14560), (0, 0), 580) [(0, 0, 100)]
+{'signal': 'old'} (1, 'gap', [1, 0], {'seed': 1}, (24860, 14560), (0, 0), 580) [(0, 0, 100)]
+{'gate': 10540} (2, 'slots', [2, 0], {'seed': 1, 'out': 1}, (14618, 24318), (0, 0), 1064) [(0, 0, 100), (42, 0, 142)]
+{} (18, 'funds', [10, 8], {'seed': 1, 'out': 1, 'in': 2, 'old': 14}, (382, 19982), (0, 0), 9636) [(0, 0, 100), (42, 0, 142), (142, 1, 242), (184, 1, 284), (284, 0, 384), (326, 0, 426)]
+{'fee': 10} (18, 'funds', [10, 8], {'seed': 1, 'out': 1, 'in': 2, 'old': 14}, (292, 19892), (0, 0), 9816) [(0, 0, 100), (42, 0, 142), (142, 1, 242), (184, 1, 284), (284, 0, 384), (326, 0, 426)]
+{'stock': (250, 250)} (1, 'gap', [1, 0], {'seed': 1}, (14660, 24760), (0, 0), 580) [(0, 0, 100)]
+{'boundary': 'costs', 'limit': 20000} (20000, 'finished', [10000, 10000], {'seed': 1, 'out': 1, 'in': 2, 'old': 19996}, (25200, 4800), (5419940, 5419940), 10839880) [(0, 0, 100), (42, 0, 142), (142, 1, 242), (184, 1, 284), (284, 0, 384), (326, 0, 426)]
+{'boundary': 'reset', 'limit': 20000} (2, 'slots', [2, 0], {'seed': 1, 'out': 1}, (35060, 24360), (20442, 42), 1064) [(0, 0, 100), (42, 0, 142)]
+fee work best splits unpaid 0 40 18 [351, 352, 353, 354] 12
+fee work best splits unpaid 0 70 18 [351, 352, 353, 354] 11
+fee work best splits unpaid 0 80 18 [351, 352, 353, 354] 10
+fee work best splits unpaid 10 40 18 [352, 353] 12
+fee work best splits unpaid 10 70 18 [352, 353] 11
+fee work best splits unpaid 10 80 18 [352, 353] 11
+fee work best splits unpaid 100 40 15 [348, 349, 350] 11
+fee work best splits unpaid 100 70 15 [348, 349, 350, 351, 352] 12
+fee work best splits unpaid 100 80 15 [348, 349, 350, 351, 352] 11
+work jitter 18+ stops 40 0 200 [('funds', 200)]
+work jitter 18+ stops 40 1 60 [('funds', 56), ('gap', 144)]
+work jitter 18+ stops 40 5 41 [('funds', 37), ('gap', 162), ('unpaid', 1)]
+work jitter 18+ stops 41 0 200 [('funds', 200)]
+work jitter 18+ stops 41 1 89 [('funds', 86), ('gap', 114)]
+work jitter 18+ stops 41 5 51 [('funds', 46), ('gap', 153), ('unpaid', 1)]
+work jitter 18+ stops 50 0 200 [('funds', 200)]
+work jitter 18+ stops 50 1 200 [('funds', 200)]
+work jitter 18+ stops 50 5 128 [('funds', 128), ('gap', 68), ('unpaid', 4)]
+work jitter 18+ stops 70 0 200 [('funds', 200)]
+work jitter 18+ stops 70 1 200 [('funds', 200)]
+work jitter 18+ stops 70 5 190 [('funds', 187), ('gap', 12), ('unpaid', 1)]
+work jitter 18+ stops 80 0 200 [('funds', 200)]
+work jitter 18+ stops 80 1 200 [('funds', 200)]
+work jitter 18+ stops 80 5 180 [('funds', 180), ('gap', 20)]
+work jitter 18+ stops 98 0 200 [('funds', 200)]
+work jitter 18+ stops 98 1 50 [('funds', 50), ('gap', 150)]
+work jitter 18+ stops 98 5 40 [('funds', 40), ('gap', 160)]
+cross check {} (18, 'funds', [10, 8], {'seed': 1, 'out': 1, 'in': 2, 'old': 14}, (382, 19982), (0, 0), 9636) {'seed': 0, 'out': 0, 'in': 0, 'old': 14}
+cross check {'cross_only': True} (1, 'gap', [1, 0], {'seed': 1}, (24860, 14560), (0, 0), 580) {'seed': 0}
+cross check {'lock': 0, 'deposit': 0, 'completion': True} (18, 'funds', [10, 8], {'seed': 1, 'out': 1, 'in': 2, 'old': 14}, (382, 19982), (0, 0), 9636) {'seed': 0, 'out': 0, 'in': 0, 'old': 14}
+cross check {'deposit': 1, 'lock': 1} (18, 'funds', [10, 8], {'seed': 1, 'out': 1, 'in': 2, 'old': 14}, (382, 19982), (0, 0), 9636) {'seed': 0, 'out': 0, 'in': 0, 'old': 14}
+cross check {'lock': 15000, 'deposit': 5000, 'cross_only': True} (2, 'funds', [2, 0], {'seed': 1, 'out': 1}, (14618, 24318), (0, 0), 1064) {'seed': 0, 'out': 1}
+retain closed 5000 (18, 'gap', [10, 8], {'seed': 1, 'out': 1, 'in': 2, 'old': 14}, (382, 19982), (0, 0), 9636) {'seed': 0, 'out': 1, 'in': 2, 'old': 14}
+retain closed 10000 (18, 'gap', [10, 8], {'seed': 1, 'out': 1, 'in': 2, 'old': 14}, (382, 19982), (0, 0), 9636) {'seed': 0, 'out': 1, 'in': 2, 'old': 14}
+retain closed 10540 (18, 'gap', [10, 8], {'seed': 1, 'out': 1, 'in': 2, 'old': 14}, (382, 19982), (0, 0), 9636) {'seed': 0, 'out': 1, 'in': 2, 'old': 14}
+retain closed 10600 (1, 'gap', [1, 0], {'seed': 1}, (24860, 14560), (0, 0), 580) {'seed': 0}
+retain costs 5000 (1000, 'finished', [500, 500], {'seed': 1, 'out': 1, 'in': 2, 'old': 996}, (25200, 4800), (270940, 270940), 541880) {'seed': 0, 'out': 1, 'in': 2, 'old': 996}
+retain costs 10000 (1000, 'finished', [500, 500], {'seed': 1, 'out': 1, 'in': 2, 'old': 996}, (25200, 4800), (270940, 270940), 541880) {'seed': 0, 'out': 1, 'in': 2, 'old': 996}
+retain costs 10540 (1, 'gap', [1, 0], {'seed': 1}, (25200, 14800), (340, 240), 580) {'seed': 0}
+retain costs 10600 (1, 'gap', [1, 0], {'seed': 1}, (25200, 14800), (340, 240), 580) {'seed': 0}

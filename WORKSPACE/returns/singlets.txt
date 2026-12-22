@@ -1,0 +1,21 @@
+singlet B-L, old pair, new mixing 1 2 0
+light chi linear and cubic, 15 then 16 [(-5, -125), (0, 0)]
+b r delta 0.5 0.5 1 corner nullity and next energy [(2, 0.5), (0, 0.5), (0, 1.4459833), (0, 2.4288989)]
+b r delta 0 0.5 1 corner nullity and next energy [(6, 1.0), (0, 0.618034), (0, 1.5615528), (0, 2.5413813)]
+b r delta 0.5 0 1 corner nullity and next energy [(2, 0.5), (2, 0.5), (2, 0.5), (2, 0.5)]
+b r delta 0.5 0.5 0 corner nullity and next energy [(4, 0.5), (0, 0.7807764), (0, 1.7655644), (0, 2.7603986)]
+uniform grid b r delta second branch min 0.5 0.5 1 0.5
+uniform grid b r delta second branch min 0.25 0.5 1 0.25
+uniform grid b r delta second branch min 1 0.5 1 1.0
+uniform grid b r delta second branch min 0.5 0.25 1 0.5
+uniform grid b r delta second branch min 0.5 0.5 0.2 0.2
+angle/pi, zero count, energy #33, first nonzero at folded origin
+0 32 0.5 0.5
+0.25 32 0.45152675 0.45152675
+0.5 32 0.33028277 0.33028277
+0.75 32 0.17235718 0.17235718
+0.9 32 0.06967677 0.06967677
+0.99 32 0.00698118 0.00698118
+1 64 0.0 0.5
+27 parameter triples at both endpoints passed
+field plus links rotated, zero count and #33 32 0.5
