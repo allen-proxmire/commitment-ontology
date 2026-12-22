@@ -278,3 +278,5 @@ Work in progress, to be sorted into the results docs, open notes and record.
 - `autonomous_supply/` asks [whether a clock can keep going without scheduled refills](autonomous_supply/AUTONOMOUS_SUPPLY.md). Tests closed networks, the reach of paid hops, an infinite smooth supply, memory in an unfinished tick, synchrony and mean clock rates. Existing rules, grades and falsifiers unchanged.
 
 - `whole_supply/` examines [indefinite renewal from whole shipments](whole_supply/WHOLE_SUPPLY.md). Separates eventual delivery from a positive long-run rate, tracks temporary timing memory and compares reusable link stock with permanent maintenance costs. Existing rules, grades and falsifiers unchanged.
+
+- `passing_memory/` tests [whether one particle can keep a clue that another has lost](passing_memory/PASSING_MEMORY.md). Includes separate sites, limits on identification, the dimension required for sustained ratio flow, a deterministic rate construction and interference controls. Existing rules, grades and falsifiers unchanged.

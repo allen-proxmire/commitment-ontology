@@ -1,0 +1,17 @@
+debt coefficient 64
+round,productive,renewals,truncated Green,maximum absolute edge error 8 6 12 2.2096796 1.0
+round,productive,renewals,truncated Green,maximum absolute edge error 16 10 20 2.3746145 1.0
+round,productive,renewals,truncated Green,maximum absolute edge error 32 21 42 2.4920701 2.0
+round,productive,renewals,truncated Green,maximum absolute edge error 64 37 74 2.5758762 3.0
+round,productive,renewals,truncated Green,maximum absolute edge error 96 55 110 2.6131868 4.0
+productive rounds 101110111011100001111110000111111000011101110000111001110011100001111110000001111110000011111100
+whole shipments 2730
+debt coefficient 1024
+round,productive,renewals,truncated Green,maximum absolute edge error 8 3 6 2.2096796 0.7272727
+round,productive,renewals,truncated Green,maximum absolute edge error 16 7 14 2.3746145 1.0
+round,productive,renewals,truncated Green,maximum absolute edge error 32 13 26 2.4920701 1.0
+round,productive,renewals,truncated Green,maximum absolute edge error 64 31 62 2.5758762 2.0
+round,productive,renewals,truncated Green,maximum absolute edge error 96 44 88 2.6131868 2.0
+productive rounds 100000111111000000001111110000001111110000001111110000000111111000000101111100000010110111000001
+whole shipments 2060
+direct kernel checks passed through time 9

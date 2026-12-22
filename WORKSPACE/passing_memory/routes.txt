@@ -1,0 +1,6 @@
+axis weights, productive fraction, renewals/100 beats (1, 1, 1) 0.35970691 23.98046
+axis weights, productive fraction, renewals/100 beats (1, 1, 0.5) 0.34909509 23.27301
+axis weights, productive fraction, renewals/100 beats (1, 1, 0.1) 0.28744082 19.16272
+axis weights, productive fraction, renewals/100 beats (1, 1, 0.01) 0.2116577 14.11051
+axis weights, productive fraction, renewals/100 beats (1, 0.01, 0.01) 0.08348996 5.566
+line, rounds, units, inward net on 2->1, sum of high-low differences 1000 1000 500 1
