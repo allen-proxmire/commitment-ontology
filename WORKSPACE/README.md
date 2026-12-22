@@ -224,3 +224,5 @@ Work in progress, to be sorted into the results docs, open notes and record.
 - `same_rule/` tests [one rule for the first and later passages](same_rule/SAME_RULE.md), paid retries, correlated travel errors, whole-unit ordering and the last usable return. A [separate paper comparison](same_rule/PAPERS.md) checks Craig's mirror pairing and discusses the de Sitter stability test. Existing rules, grades and falsifiers unchanged.
 
 - `returns/` tests [which returns make a trip affordable](returns/RETURNS.md), how identical single-traveler histories can coexist with different group orders, and directional flow with paid routing. A [separate singlet check](returns/MIRRORS.md) varies pairing orientation and links. Existing rules, grades and falsifiers unchanged.
+
+- `traveling_cues/` asks [whether encounter order can reverse transport](traveling_cues/TRAVELING_CUES.md) with the same average agreement and a paid local carrier. Also tests temporary reuse before a deadline and [gradual mirror-field turns](traveling_cues/MIRROR_TURNS.md). Existing rules, grades and falsifiers unchanged.
