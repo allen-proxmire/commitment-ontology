@@ -1,0 +1,6 @@
+arrival times 8.45 8.5688506449
+sharp mixture completion gap at time 8.5 for an ideal time flag 0.5
+N, deadline, early/late completion, sharp mixture gap, probabilistic gap 10 1008.50942649957 0.41703459832 0.41688590424 7.434704e-05 0
+N, deadline, early/late completion, sharp mixture gap, probabilistic gap 50 5008.50942555787 0.4625167806 0.46244983796 3.347132e-05 0
+N, deadline, early/late completion, sharp mixture gap, probabilistic gap 100 10008.50942544016 0.47346148904 0.47341411399 2.368753e-05 0
+no qualifying channel or wholly drive-supplied chain: no C8 completion by this route

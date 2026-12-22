@@ -1,0 +1,9 @@
+previous contrast 0.035810615
+none outcomes, recovered contrast and worst pure input fidelity 1 1.0 1.0
+B2 only outcomes, recovered contrast and worst pure input fidelity 2 0.998113526 0.999056763
+all payments outcomes, recovered contrast and worst pure input fidelity 20 0.965787071 0.982893536
+all payment prefixes checked at 15 layers for both input columns
+angle, probability B2 before and after 81 0.7615935945 0.7615935945
+angle, probability B2 before and after 82 0.7619460066 0.7619460066
+all payments and requests outcomes, recovered contrast and worst pure input fidelity 23 0.964434 0.982217
+full original label outcomes, recovered contrast and worst pure input fidelity 1250 0.850373154 0.925186577

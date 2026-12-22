@@ -1,0 +1,18 @@
+beat, past schedules, total distinct (past, prediction) pairs, maximum extra labels with past supplied
+0 1 1 1
+1 1 2 2
+2 1 3 3
+3 1 6 6
+4 1 9 9
+5 1 16 16
+6 1 23 23
+7 1 38 38
+8 2 45 39
+9 3 47 33
+10 4 42 22
+11 5 37 12
+12 6 31 9
+13 9 29 6
+14 16 23 3
+15 20 20 1
+peak extra labels and bits 39 6

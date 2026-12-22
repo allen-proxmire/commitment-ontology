@@ -262,3 +262,5 @@ Work in progress, to be sorted into the results docs, open notes and record.
 - `paid_echo/` tests [a finite controller and a second clock](paid_echo/PAID_ECHO.md), energy exchange, a sharp renewal decision against quantum readout, probabilistic timing and the cost of supplying unequal clocks. Existing rules, grades and falsifiers unchanged.
 
 - `before_engagement/` tests [what another particle can learn before engagement](before_engagement/BEFORE_ENGAGEMENT.md), a temporary return to shared supply, a delayed detector, and a two-renewal memory with interference. Existing rules, grades and falsifiers unchanged.
+
+- `anonymous_returns/` asks [whether returned possibility can keep its source anonymous](anonymous_returns/ANONYMOUS_RETURNS.md). Tests background returns, three competing clocks, recovery of interference, and the timing of engagement. Existing rules, grades and falsifiers unchanged.

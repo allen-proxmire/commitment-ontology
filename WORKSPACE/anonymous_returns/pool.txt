@@ -1,0 +1,25 @@
+K extra fair returns, early total variation, optimal accuracy, fixed uniform-carry request gap
+0 1.0 1.0 0.263504611
+1 0.5 0.75 0.202224469
+2 0.5 0.75 0.158287763
+3 0.375 0.6875 0.126188641
+4 0.375 0.6875 0.102306816
+8 0.2734375 0.63671875 0.050800403
+16 0.196380615 0.598190308 0.019347495
+64 0.099346754 0.549673377 0.001722042
+100 0.079589237 0.539794619 0.000737689
+1000 0.025225018 0.512612509 7.935e-06
+Independent delay cap measured in payment gaps, best possible maximum one-time signal
+0 1
+1/2 1
+1 1/2
+3/2 1/2
+2 1/3
+3 1/4
+9 1/10
+99 1/100
+Exponential delay mean in gaps, earliest distinguishing probability
+1 0.632120559
+10 0.095162582
+100 0.009950166
+paired opposite slots: identical one early and one late, two initial whole holds, one unit retained

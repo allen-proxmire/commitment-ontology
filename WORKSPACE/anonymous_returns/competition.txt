@@ -1,0 +1,30 @@
+maturity, angle, B and C payments, L arrival 0 81 (3.0909090909,) (8.2,) 8.5688506449
+[(8.2, 'beat-C', (1.15, 0.85), (5, 1, 0), -0.6977191281), (8.2, 'pay-CL', (0.65, 0.85), (5, 1, 1), -0.6977191281), (8.2727272727, 'beat-A', (0.65, 0.85), (5, 1, 1), -0.7367393444), (8.3, 'feed-R', (0.65, 1.85), (5, 1, 1), -0.7513719254), (8.4188506449, 'send-R', (0.65, 0.85), (5, 1, 1), 0.0), (8.5688506449, 'arrive-L', (1.65, 0.85), (5, 1, 1), -0.080479196), (8.6, 'end', (1.65, 0.85), (5, 1, 1), -0.0391568217)]
+maturity, angle, B and C payments, L arrival 0 82 (3.0909090909,) (7.7,) 8.45
+[(8.2, 'beat-C', (0.65, 0.85), (5, 1, 1), -1.0), (8.2727272727, 'beat-A', (0.65, 0.85), (5, 1, 1), -1.0), (8.3, 'feed-R', (0.65, 1.85), (5, 1, 1), -1.0), (8.3, 'send-R', (0.65, 0.85), (5, 1, 1), 0.0), (8.45, 'arrive-L', (1.65, 0.85), (5, 1, 1), -0.080479196), (8.6, 'end', (1.65, 0.85), (5, 1, 1), 0.1185090692)]
+maturity, angle, B and C payments, L arrival 0 171 (3.0909090909,) (7.7,) 8.45
+maturity, angle, B and C payments, L arrival 0 172 (3.0909090909,) (7.7,) 8.45
+maturity, angle, B and C payments, L arrival 6.363636363636363 81 (3.0909090909,) (8.2,) 8.5688506449
+maturity, angle, B and C payments, L arrival 6.363636363636363 82 (3.0909090909,) (8.2,) 8.5688506449
+maturity, angle, B and C payments, L arrival 6.363636363636363 171 (3.0909090909,) (8.2,) 8.5688506449
+maturity, angle, B and C payments, L arrival 6.363636363636363 172 (3.0909090909,) (8.2,) 8.5688506449
+analytic late arrival 8.568850644850682
+zero initial progress, entry and period 2.0 2.0 [((8.0,), 8.4597565702, (5, 1, 1)), ((7.7,), 8.45, (5, 1, 1))]
+zero initial progress, entry and period 4.0 1.0 [((8.0,), 8.4597565702, (5, 1, 1)), ((7.7,), 8.45, (5, 1, 1))]
+scan at B5, 100 slots in each of 3 equal adjacent intervals, 100 carries each
+side, maturity, (interval, different B or C count): cases 0 0 [((-1, False), 1300), ((-1, True), 8700), ((0, False), 1300), ((0, True), 8700), ((1, False), 3900), ((1, True), 6100)]
+side, maturity, (interval, different B or C count): cases 0 6.36364 [((-1, False), 10000), ((0, False), 10000), ((1, False), 10000)]
+side, maturity, (interval, different B or C count): cases 1 0 [((-1, True), 10000), ((0, True), 10000), ((1, True), 10000)]
+side, maturity, (interval, different B or C count): cases 1 6.36364 [((-1, False), 10000), ((0, False), 10000), ((1, False), 10000)]
+common release test with a later refill on R
+tail from A11, angle, A7, final counts, sends after 12 inclusive None 81 12.0909090909 (10, 2, 1) 6
+tail from A11, angle, A7, final counts, sends after 12 inclusive None 82 11.4545454545 (9, 3, 1) 2
+tail from A11, angle, A7, final counts, sends after 12 inclusive 81 81 12.0909090909 (10, 2, 1) 6
+tail from A11, angle, A7, final counts, sends after 12 inclusive 81 82 11.4545454545 (9, 3, 1) 2
+tail from A11, angle, A7, final counts, sends after 12 inclusive 82 81 11.4545454545 (9, 3, 1) 2
+tail from A11, angle, A7, final counts, sends after 12 inclusive 82 82 11.4545454545 (9, 3, 1) 2
+initial offset 0 A4 and A7, counts 6.3636363636 12.0909090909 (10, 2, 1)
+initial offset 0.003 A4 and A7, counts 5.7272727273 12.0909090909 (10, 2, 1)
+initial offset 0.005 A4 and A7, counts 5.7272727273 11.4545454545 (9, 3, 1)
+tie order, arrival times (0, 1, 2) [8.5688506449, 8.45]
+tie order, arrival times (2, 0, 1) [8.5688506449, 8.45]
