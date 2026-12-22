@@ -236,3 +236,5 @@ Work in progress, to be sorted into the results docs, open notes and record.
 - `return_capacity/` derives [the working stock needed for a timed memory](return_capacity/RETURN_CAPACITY.md), lets earlier exchanges generate the next arrivals, compares a two-place register and tests [whether exchanging mirror populations preserves localization](return_capacity/BALANCE.md). Existing rules, grades and falsifiers unchanged.
 
 - `clock_and_record/` assesses [what the relationship experiments establish for CO](clock_and_record/STATUS.md) and [tests clock timing, fixed record increments, matched service demands and local boundary repair](clock_and_record/TESTS.md). Existing rules, grades and falsifiers unchanged.
+
+- `commitment_cycle/` tests [one resting cycle against clock and supply requirements](commitment_cycle/CYCLE.md), including a limit on fixed probes, changes of pool size, and the error of a smooth approximation to whole-unit transport. Existing rules, grades and falsifiers unchanged.
