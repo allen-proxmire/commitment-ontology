@@ -264,3 +264,5 @@ Work in progress, to be sorted into the results docs, open notes and record.
 - `before_engagement/` tests [what another particle can learn before engagement](before_engagement/BEFORE_ENGAGEMENT.md), a temporary return to shared supply, a delayed detector, and a two-renewal memory with interference. Existing rules, grades and falsifiers unchanged.
 
 - `anonymous_returns/` asks [whether returned possibility can keep its source anonymous](anonymous_returns/ANONYMOUS_RETURNS.md). Tests background returns, three competing clocks, recovery of interference, and the timing of engagement. Existing rules, grades and falsifiers unchanged.
+
+- `shared_returns/` tests [what a particle can learn by waiting its turn](shared_returns/SHARED_RETURNS.md). Covers spontaneous coordination, the cost of a relationship, limits on site-local recovery, and a possible detector coupling. Existing rules, grades and falsifiers unchanged.
