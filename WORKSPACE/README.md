@@ -226,3 +226,5 @@ Work in progress, to be sorted into the results docs, open notes and record.
 - `returns/` tests [which returns make a trip affordable](returns/RETURNS.md), how identical single-traveler histories can coexist with different group orders, and directional flow with paid routing. A [separate singlet check](returns/MIRRORS.md) varies pairing orientation and links. Existing rules, grades and falsifiers unchanged.
 
 - `traveling_cues/` asks [whether encounter order can reverse transport](traveling_cues/TRAVELING_CUES.md) with the same average agreement and a paid local carrier. Also tests temporary reuse before a deadline and [gradual mirror-field turns](traveling_cues/MIRROR_TURNS.md). Existing rules, grades and falsifiers unchanged.
+
+- `inherited_order/` tests [what persists when the order carries forward](inherited_order/INHERITED_ORDER.md), feedback between encounters, competing handoffs at three places and [localized mirror states at two boundaries](inherited_order/BOUNDARIES.md). Existing rules, grades and falsifiers unchanged.

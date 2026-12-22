@@ -1,0 +1,36 @@
+record 584.9048
+modes reset ('outside', 'middle') True
+128 mean SD -0.0284258 0.0552201
+1024 mean SD -0.0148433 0.0179245
+8192 mean SD -0.0173219 0.0066736
+observed 128 trip block sign changes 1134 2489 0.455605
+example first 12 signed counts [8, -4, -4, 0, -4, 2, 2, 0, -2, 0, 2, -2]
+record 584.9048
+modes reset ('outside', 'middle') False
+128 mean SD 0.0082526 0.0575353
+1024 mean SD 0.0014901 0.0169477
+8192 mean SD 0.0010387 0.0064714
+observed 128 trip block sign changes 1285 2507 0.512565
+example first 12 signed counts [-4, 4, 2, -6, 6, 6, 2, 2, 0, 0, 0, 4]
+record 584.9048
+modes reset ('match', 'match') False
+128 mean SD 0.0013754 0.0508379
+1024 mean SD -0.0002866 0.0164098
+8192 mean SD 0.0001218 0.0063001
+observed 128 trip block sign changes 1264 2504 0.504792
+example first 12 signed counts [-4, 8, 0, -4, 2, 8, 0, 8, -4, -4, 2, 2]
+shuffled 128 trip block sign changes 1247 2496 0.499599
+record 584.9048
+modes reset ('fresh', 'fresh') False
+128 mean SD 0.0073357 0.049799
+1024 mean SD -0.0005158 0.0176795
+8192 mean SD -0.0001719 0.0065019
+observed 128 trip block sign changes 1275 2545 0.500982
+example first 12 signed counts [-4, 2, -4, -2, 4, 2, 4, 0, 4, -6, 8, 2]
+record 584.9048
+modes reset ('match', 'fresh') False
+128 mean SD 0.0004585 0.0532308
+1024 mean SD -0.0053871 0.0171366
+8192 mean SD -0.0048642 0.0066752
+observed 128 trip block sign changes 1291 2554 0.505482
+example first 12 signed counts [-4, 4, -6, -6, 10, 10, 0, 4, 0, -6, -2, 2]
