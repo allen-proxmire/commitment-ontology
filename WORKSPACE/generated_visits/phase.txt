@@ -1,0 +1,17 @@
+beat, signed P1 drive at A sample, sampled L-R difference, width, fixed L minus fixed R earned, counts
+1 0.401341391 0.048173424 0.048173424 0.048173424 0 0
+2 0.401341391 0.048173424 0.096346849 0.096346849 1 1
+3 -0.3206853 -0.039584364 0.135931213 0.056762484 1 1
+4 -0.3206853 -0.039584364 0.175515577 0.01717812 2 2
+5 -0.536527973 -0.065520066 0.241035643 -0.048341945 2 2
+6 -0.536527973 -0.065520066 0.306555708 -0.113862011 3 3
+7 -3.469202111 -0.329024677 0.635580385 -0.442886688 3 3
+8 -3.469202111 -0.329024677 0.964605062 -0.771911364 3 4
+conditional continuous clock phases up to beat six, using f as local rate multiplier
+fixed L and R, continuous [2.8573601069693755, 3.157949539981336] difference -0.3005894330119605
+fixed L and R, beat sums [3.102929248607177, 3.216791259344451]
+same three payments and 3 arrivals
+free ring six nominal intervals, rest phase magnitude, k=pi phase magnitude, relative
+6.0 9.818181818181818 3.8181818181818183
+interval spent with nonzero signed drive, accumulated absolute and signed drive through six
+3.8181818182 5.17217441483028 -1.8012734883844779

@@ -1,0 +1,49 @@
+1 post-beat free per end 2 remainder 2/3 count per clock 0
+2 post-beat free per end 3/2 remainder 1/3 count per clock 1
+3 post-beat free per end 3/2 remainder 14/15 count per clock 1
+4 post-beat free per end 1 remainder 8/15 count per clock 2
+5 post-beat free per end 3/2 remainder 1/5 count per clock 3
+6 post-beat free per end 3/2 remainder 4/5 count per clock 3
+7 post-beat free per end 1 remainder 2/5 count per clock 4
+8 post-beat free per end 3/2 remainder 1/15 count per clock 5
+9 post-beat free per end 3/2 remainder 2/3 count per clock 5
+10 post-beat free per end 1 remainder 4/15 count per clock 6
+11 post-beat free per end 2 remainder 14/15 count per clock 6
+12 post-beat free per end 3/2 remainder 3/5 count per clock 7
+13 post-beat free per end 1 remainder 1/5 count per clock 8
+14 post-beat free per end 2 remainder 13/15 count per clock 8
+15 post-beat free per end 3/2 remainder 8/15 count per clock 9
+16 post-beat free per end 1 remainder 2/15 count per clock 10
+17 post-beat free per end 2 remainder 4/5 count per clock 10
+18 post-beat free per end 3/2 remainder 7/15 count per clock 11
+19 post-beat free per end 1 remainder 1/15 count per clock 12
+20 post-beat free per end 2 remainder 11/15 count per clock 12
+21 post-beat free per end 3/2 remainder 2/5 count per clock 13
+22 post-beat free per end 1 remainder 0 count per clock 14
+end after final refill 2 0 14 permanent record added 14 inflow 14
+2200 beats, pattern L (1400, 1400) 1398.0 (700.0, 700.0)
+2200 beats, pattern R (1400, 1400) 1398.0 (700.0, 700.0)
+2200 beats, pattern LR (1400, 1400) 1398.0 (700.0, 700.0)
+2200 beats, pattern RLLR (1400, 1400) 1398.0 (700.0, 700.0)
+220 beats, case, input, counts, internal arrivals, first A payment disagreement with all-L
+equal L (140, 140) 0 None
+equal R (140, 140) 0 None
+equal LR (140, 140) 0 None
+equal RL (140, 140) 0 None
+B 0.1 percent slower L (140, 138) 24 None
+B 0.1 percent slower R (140, 138) 23 58
+B 0.1 percent slower LR (140, 138) 25 58
+B 0.1 percent slower RL (140, 137) 31 58
+original B L (182, 74) 9 None
+original B R (183, 74) 8 2
+original B LR (183, 74) 6 4
+original B RL (183, 74) 12 2
+left extra .01 L (140, 140) 2 None
+left extra .01 R (140, 140) 0 35
+left extra .01 LR (140, 139) 4 35
+left extra .01 RL (140, 140) 0 35
+first missed left supply, runs after a single removal, count or zero-stock boundary
+L (139, 139)
+R zero free stock at t=4.758669947 send-R; logarithmic update undefined
+LR (140, 138)
+RL zero free stock at t=4.758669947 send-R; logarithmic update undefined
