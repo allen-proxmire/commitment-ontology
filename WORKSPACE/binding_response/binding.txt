@@ -1,0 +1,35 @@
+dx 0.08 flat angular gap and ground rms 0.371152258 1.744832499
+N W Z | rate width light-product | max error 0.9 1.111111111 1.0 0.898338631 1.001280875 0.999432545 0.00166
+N W Z | rate width light-product | max error 0.9 1.111111111 0.9 1.10667024 0.902491803 1.109734244 0.00444
+N W Z | rate width light-product | max error 0.95 1.13 1.0 0.947939927 1.001504277 0.999332517 0.00206
+N W Z | rate width light-product | max error 0.99 1.01010101 1.0 0.989837581 1.000114003 0.999949925 0.000162
+dx 0.04 flat angular gap and ground rms 0.373737701 1.736313188
+N W Z | rate width light-product | max error 0.9 1.111111111 1.0 0.89942554 1.000457309 0.999818729 0.000574
+N W Z | rate width light-product | max error 0.9 1.111111111 0.9 1.109565159 0.90089576 1.110669496 0.00155
+N W Z | rate width light-product | max error 0.95 1.13 1.0 0.949286934 1.000537642 0.999786643 0.000713
+N W Z | rate width light-product | max error 0.99 1.01010101 1.0 0.989944157 1.000040468 0.999984058 5.58e-05
+dx 0.02 flat angular gap and ground rms 0.374606428 1.733396917
+N W Z | rate width light-product | max error 0.9 1.111111111 1.0 0.899813715 1.000151393 0.999944379 0.000186
+N W Z | rate width light-product | max error 0.9 1.111111111 0.9 1.110607327 0.900298105 1.110975191 0.000504
+N W Z | rate width light-product | max error 0.95 1.13 1.0 0.949768593 1.000178132 0.999934502 0.000231
+N W Z | rate width light-product | max error 0.99 1.01010101 1.0 0.989981965 1.000013338 0.999995121 1.8e-05
+dx 0.01 flat angular gap and ground rms 0.37488175 1.732459147
+N W Z | rate width light-product | max error 0.9 1.111111111 1.0 0.899942398 1.000047461 0.999983456 5.76e-05
+N W Z | rate width light-product | max error 0.9 1.111111111 0.9 1.110954785 0.900093814 1.111070588 0.000156
+N W Z | rate width light-product | max error 0.95 1.13 1.0 0.949928406 1.000055877 0.999980511 7.16e-05
+N W Z | rate width light-product | max error 0.99 1.01010101 1.0 0.989994439 1.000004168 0.999998551 5.56e-06
+dx 0.005 flat angular gap and ground rms 0.374965429 1.732171046
+N W Z | rate width light-product | max error 0.9 1.111111111 1.0 0.899982797 1.00001431 0.999995196 1.72e-05
+N W Z | rate width light-product | max error 0.9 1.111111111 0.9 1.111064306 0.900028365 1.111099323 4.68e-05
+N W Z | rate width light-product | max error 0.95 1.13 1.0 0.94997861 1.000016855 0.999994339 2.14e-05
+N W Z | rate width light-product | max error 0.99 1.01010101 1.0 0.989998343 1.000001254 0.99999958 1.66e-06
+dx 0.0025 flat angular gap and ground rms 0.374990099 1.73208543
+N W Z | rate width light-product | max error 0.9 1.111111111 1.0 0.899994993 1.000004194 0.999998631 5.01e-06
+N W Z | rate width light-product | max error 0.9 1.111111111 0.9 1.111097463 0.90000833 1.111107747 1.36e-05
+N W Z | rate width light-product | max error 0.95 1.13 1.0 0.949993773 1.000004941 0.999998386 6.23e-06
+N W Z | rate width light-product | max error 0.99 1.01010101 1.0 0.989999518 1.000000367 0.99999988 4.82e-07
+Z 1.0 relative box and Gauss errors 1.14e-10 2.96e-05
+Z 0.9 relative box and Gauss errors 6.53e-11 3.57e-05
+Z speed coupling ratio 1.0 0.81 1.0
+Z speed coupling ratio 0.9 0.8099999999999999 1.1111111111111112
+Z speed coupling ratio 1.1 0.81 0.9090909090909091

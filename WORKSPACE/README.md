@@ -242,3 +242,5 @@ Work in progress, to be sorted into the results docs, open notes and record.
 - `local_beat/` tests [local clock progress and the nominal beat](local_beat/LOCAL_BEAT.md), including a limit on additive contacts, a moving-wave inference of the rest scale, and comparisons of binding and record rules. Existing rules, grades and falsifiers unchanged.
 
 - `local_comparison/` asks [what two neighboring clocks can measure](local_comparison/COMPARISON.md), testing two binding laws, the one-radian threshold, limited simultaneous participation and widths of the clocks themselves. Existing rules, grades and falsifiers unchanged.
+
+- `binding_response/` tests [what holds a clock together](binding_response/BINDING.md) using electromagnetic binding, spatial record statistics, transport of a prepared clock and a leading finite-spacing comparison. Existing rules, grades and falsifiers unchanged.
