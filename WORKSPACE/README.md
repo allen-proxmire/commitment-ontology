@@ -258,3 +258,5 @@ Work in progress, to be sorted into the results docs, open notes and record.
 - `generated_visits/` tests [whether motion supplies paired visits](generated_visits/GENERATED_VISITS.md), the count shared by unrestricted routes, dynamic supplier choices, the effect of unfinished progress and an externally replenished cycle. Existing rules, grades and falsifiers unchanged.
 
 - `phase_memory/` asks [whether phase can carry unfinished progress](phase_memory/PHASE_MEMORY.md), including a shared clock, memory bounds, interference and unequal clocks with internal shipments. Existing rules, grades and falsifiers unchanged.
+
+- `paid_echo/` tests [a finite controller and a second clock](paid_echo/PAID_ECHO.md), energy exchange, a sharp renewal decision against quantum readout, probabilistic timing and the cost of supplying unequal clocks. Existing rules, grades and falsifiers unchanged.

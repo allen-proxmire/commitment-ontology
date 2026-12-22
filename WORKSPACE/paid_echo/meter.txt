@@ -1,0 +1,39 @@
+gates (1, 4) range at beats 6-11 before fourth debit
+6 3.084439712 3.235280796
+7 3.24883203 3.66078272
+8 3.422305093 4.077203899
+9 3.626714179 4.462689055
+10 3.872234419 4.807063057
+11 4.164086525 5.105105193
+observable vs replay: all 180 integer angles matched through fourth renewal
+probe 0.5 phase / strength, contrast 3.1301680948 0.9992194769
+probe 0.1 phase / strength, contrast 3.1301851746 0.9999687697
+probe 0.01 phase / strength, contrast 3.1301858789 0.9999996877
+probe 0.001 phase / strength, contrast 3.130185886 0.9999999969
+slope 0.0 equal mixtures, P(8..11) [0.5, 0.0, 0.0, 0.5] contrast of 45 degree input 1.0
+slope 0.25 equal mixtures, P(8..11) [0.4374386, 0.0737368, 0.0737368, 0.4150878] contrast of 45 degree input 0.9735539
+slope 0.5 equal mixtures, P(8..11) [0.3748772, 0.1474736, 0.1474736, 0.3301756] contrast of 45 degree input 0.928637
+81 P(by 9) 0.49899443
+82 P(by 9) 0.506256743
+gates (2, 5) range at beats 6-11 before fourth debit
+6 3.074211313 3.245509195
+7 3.225866598 3.683748152
+8 3.396737691 4.102771301
+9 3.602333666 4.487069568
+10 3.852003497 4.827293979
+11 4.150383258 5.11880846
+observable vs replay: all 180 integer angles matched through fourth renewal
+probe 0.5 phase / strength, contrast 3.10483093 0.9993431609
+probe 0.1 phase / strength, contrast 3.1048501542 0.9999737173
+probe 0.01 phase / strength, contrast 3.104850947 0.9999997372
+probe 0.001 phase / strength, contrast 3.1048509549 0.9999999974
+slope 0.0 equal mixtures, P(8..11) [0.5, 0.0, 0.0, 0.5] contrast of 45 degree input 1.0
+slope 0.25 equal mixtures, P(8..11) [0.4374386, 0.0737368, 0.0737368, 0.4150878] contrast of 45 degree input 0.9736336
+slope 0.5 equal mixtures, P(8..11) [0.3748772, 0.1474736, 0.1474736, 0.3301756] contrast of 45 degree input 0.9286498
+81 P(by 9) 0.493642189
+82 P(by 9) 0.501313588
+halt A after four, keep its next reservation
+fourth A, B progress on 5, total B 8 1.216783128 2
+fourth A, B progress on 5, total B 9 1.216783128 2
+fourth A, B progress on 5, total B 10 0.953278517 1
+fourth A, B progress on 5, total B 11 0.953278517 1

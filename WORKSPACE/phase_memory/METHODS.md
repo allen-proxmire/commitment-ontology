@@ -122,7 +122,7 @@ $$
 0.1+\frac{1+C-0.1k\log 2}{k\log 3}+0.15<1.
 $$
 
-Both inequalities hold for $k=1.5,2,3$. On nonshipping beats the stocks equalize before dispatch. With zero initial credit the first cycle ends at $-C$ after refill. All subsequent cycles return to that value. The state relevant to the next cycle repeats, modulo absolute time and counters that do not affect these choices. The solver stops at the last beat just before the last input. At 2,100 beats it records 949 received, 950 spent and one less free unit than at the start.
+Both inequalities hold for $k=1.5,2,3$. On nonshipping beats the stocks equalize before dispatch. The first cycle reaches $-C$ at beat 21 before refill. During the final 0.1 the balances are $(2,1)$, so the credit after refill is $-C+0.1k\log 2=-0.05k\log 2$. Subsequent cycles return to that value. See the [boundary check](../paid_echo/audit.txt). The state relevant to the next cycle repeats, modulo absolute time and counters that do not affect these choices. The solver stops at the last beat just before the last input. At 2,100 beats it records 949 received, 950 spent and one less free unit than at the start.
 
 ### Why whole external deliveries obstruct this case
 
