@@ -1,0 +1,26 @@
+p, first two sites, B payment, third dispatch, payment earlier
+1.0 LL 3.135914 2.98591442 False
+0.0 RR 2.625089 3.22358389 True
+0.5 LL 3.17117 3.02117036 False
+0.5 LL 3.17117 3.02117036 False
+0.5 LR 2.578846 3.38138399 True
+0.5 LR 2.578846 3.38138399 True
+0.5 RL 2.614247 3.11678545 True
+0.5 RL 2.614247 3.11678545 True
+0.5 RR 2.636601 3.27447947 True
+0.5 RR 2.636601 3.27447947 True
+payment before third dispatch, localized and superposition mixtures 0.5 0.75
+B dormant, t=2.95, A sites, free, records, phase A, credit
+LL [0.75, 1.75] [1.0, 0.0] 0.69081535 -0.81909251
+LR [1.25, 1.25] [0.5, 0.5] 0.37160952 0.22987153
+RL [1.25, 1.25] [0.5, 0.5] 0.37160952 -0.22987153
+RR [1.75, 0.75] [0.0, 1.0] 0.69081535 0.81909251
+B dormant, reset credit after second A payment, sites, third A payment, next dispatch
+False LLL 3.34878165 3.70671919
+False LRL 3.66979273 4.47233113
+False RLL 3.66979273 4.17233113
+False RRL 3.71457786 4.36711626
+True LLL 3.34878165 3.80012922
+True LRL 3.66979273 4.32233113
+True RLL 3.66979273 4.32233113
+True RRL 3.77089364 4.42343203

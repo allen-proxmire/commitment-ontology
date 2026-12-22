@@ -248,3 +248,5 @@ Work in progress, to be sorted into the results docs, open notes and record.
 - `shared_grid/` tests [a clock, its electric field and a later observer](shared_grid/SHARED_GRID.md) on a common cubic grid, including single-link motion, finite light phases and a restriction on reading independent renewal debits. Existing rules, grades and falsifiers unchanged.
 
 - `record_access/` asks [what a later system can learn from a renewal](record_access/RECORD_ACCESS.md), with local conservation, a second chain's eligibility, joint outcomes after engagement, refill memory and weaker binding tests. Existing rules, grades and falsifiers unchanged.
+
+- `live_pair/` tests [two chains with supply always active](live_pair/LIVE_PAIR.md), configuration costs, a funded relationship reserve and what a later system can distinguish. Existing rules, grades and falsifiers unchanged.

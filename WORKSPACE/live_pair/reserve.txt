@@ -1,0 +1,21 @@
+initial upkeep | B first times (L,R,superposed rate then common rate) | common counts A,B, free, reserve, record, in flight
+1.75 0.0 3.0588482 - - - 3 0 1.5 0.5 1.5 0
+1.75 0.125 3.0588482 - - - 2 0 1.5 0.75 1.25 0
+1.75 0.25 3.0588482 - - - 2 0 1.5 0.5 1.5 0
+2.25 0.0 2.6048788 2.6300475 2.6174628 2.6174628 4 1 1.0 1.0 2.5 0
+2.25 0.125 2.6048788 2.6300475 2.6174628 2.6174628 4 1 1.0 0.5 3.0 0
+2.25 0.25 2.6048788 2.6300475 2.6174628 2.6174628 3 1 1.0 0.75 2.75 0
+2.75 0.0 2.3161924 2.3161924 2.3161924 2.3161924 5 2 1.5 0.5 3.5 0
+2.75 0.125 2.3161924 2.3161924 2.3161924 2.3161924 4 2 1.5 0.5 3.5 0
+2.75 0.25 2.3161924 2.3161924 2.3161924 2.3161924 4 1 1.0 1.0 3.5 0
+identical classical histories, fixed common rule 108
+terminal examples: initial, result (0=L), funded, free and permanent entries
+1.75 0 (False, (0.9545454545454546, 1.2954545454545454), (0.7954545454545454, 0.4545454545454546))
+1.75 1 (True, (0.9545454545454546, 0.7954545454545454), (0.7954545454545454, 0.9545454545454546))
+2.75 0 (True, (0.5941558441558441, 0.9058441558441559), (3.155844155844156, 0.8441558441558441))
+2.75 1 (False, (1.094155844155844, 0.9058441558441559), (2.655844155844156, 0.8441558441558441))
+partitions allowing both retrospective placements 1 0
+partitions allowing both retrospective placements 2 0
+partitions allowing both retrospective placements 4 0
+partitions allowing both retrospective placements 16 0
+partitions allowing both retrospective placements 64 0
