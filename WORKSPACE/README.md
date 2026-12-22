@@ -230,3 +230,5 @@ Work in progress, to be sorted into the results docs, open notes and record.
 - `inherited_order/` tests [what persists when the order carries forward](inherited_order/INHERITED_ORDER.md), feedback between encounters, competing handoffs at three places and [localized mirror states at two boundaries](inherited_order/BOUNDARIES.md). Existing rules, grades and falsifiers unchanged.
 
 - `retained_information/` tests [what the next event can read](retained_information/RETAINED_INFORMATION.md), the price of preserving a distinction, local warnings and final releases at three places, and [whether localized states follow moving boundaries](retained_information/MOVING.md). Existing rules, grades and falsifiers unchanged.
+
+- `memory_and_survival/` tests [when memory can preserve another relationship](memory_and_survival/MEMORY_AND_SURVIVAL.md), proves a minimum coordination count for a ring, and tests late releases under timing changes and [mirror boundaries with feedback](memory_and_survival/ROTORS.md). Existing rules, grades and falsifiers unchanged.
