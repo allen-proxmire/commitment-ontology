@@ -250,3 +250,5 @@ Work in progress, to be sorted into the results docs, open notes and record.
 - `record_access/` asks [what a later system can learn from a renewal](record_access/RECORD_ACCESS.md), with local conservation, a second chain's eligibility, joint outcomes after engagement, refill memory and weaker binding tests. Existing rules, grades and falsifiers unchanged.
 
 - `live_pair/` tests [two chains with supply always active](live_pair/LIVE_PAIR.md), configuration costs, a funded relationship reserve and what a later system can distinguish. Existing rules, grades and falsifiers unchanged.
+
+- `recombine/` asks [whether paid renewals can still interfere](recombine/RECOMBINE.md), with two mirrored routes, a single-count test, retained order and a second clock as a possible path marker. Existing rules, grades and falsifiers unchanged.

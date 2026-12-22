@@ -1,0 +1,20 @@
+joint two-port sweep. phase 0, pi/2, pi, visibility
+step 1 A budget overlap 0.0
+step 2 send budget overlap 0.0
+step 3 arrive budget overlap 0.0
+step 4 send budget overlap 0.0
+step 5 arrive budget overlap 0.0
+step 6 A budget overlap 1.0
+totals only 1.0 0.5 0.0 1.0
+stored order 0.5 0.5 0.5 0.0
+order uncomputed 1.0 0.5 0.0 1.0
+another copy survives 0.5 0.5 0.5 0.0
+delay .15, assumed B progress width and output
+0.01 0.9995705504 0.5 0.0004294496 0.9991411009
+0.001 0.9588306929 0.5 0.0411693071 0.9176613858
+0.0005 0.854568242 0.5 0.145431758 0.7091364841
+0.0001 0.500092729 0.5 0.499907271 0.0001854581
+conditional output after measuring order log in complementary basis
+0.0 1.0 0.0 pooled 0.5
+1.570796 0.5 0.5 pooled 0.5
+3.141593 0.0 1.0 pooled 0.5
