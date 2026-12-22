@@ -1,0 +1,7 @@
+free share, C2, fixed network route, fixed proper route, fixed network times share, ticks per return needed relative to flat
+1.0 1.0 1.0 1.0 1.0 1.0
+0.999 0.999 0.998001 0.999 0.997002999 1.001001001001001
+0.99 0.99 0.9801 0.99 0.970299 1.0101010101010102
+0.95 0.95 0.9025 0.95 0.857375 1.0526315789473684
+0.9 0.9 0.81 0.9 0.729 1.1111111111111112
+300 checks of ratios and first-order coefficients

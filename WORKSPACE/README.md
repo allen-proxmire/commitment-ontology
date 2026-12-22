@@ -234,3 +234,5 @@ Work in progress, to be sorted into the results docs, open notes and record.
 - `memory_and_survival/` tests [when memory can preserve another relationship](memory_and_survival/MEMORY_AND_SURVIVAL.md), proves a minimum coordination count for a ring, and tests late releases under timing changes and [mirror boundaries with feedback](memory_and_survival/ROTORS.md). Existing rules, grades and falsifiers unchanged.
 
 - `return_capacity/` derives [the working stock needed for a timed memory](return_capacity/RETURN_CAPACITY.md), lets earlier exchanges generate the next arrivals, compares a two-place register and tests [whether exchanging mirror populations preserves localization](return_capacity/BALANCE.md). Existing rules, grades and falsifiers unchanged.
+
+- `clock_and_record/` assesses [what the relationship experiments establish for CO](clock_and_record/STATUS.md) and [tests clock timing, fixed record increments, matched service demands and local boundary repair](clock_and_record/TESTS.md). Existing rules, grades and falsifiers unchanged.
