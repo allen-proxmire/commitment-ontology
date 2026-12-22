@@ -1,0 +1,48 @@
+bits, ambiguous bins for static read at six, correctly predicted schedules / 16384 (round each share)
+1 1 11620
+2 2 8448
+3 3 8402
+4 4 14128
+5 2 15648
+6 1 15570
+7 0 15638
+8 0 16376
+9 0 16378
+10 0 16378
+11 0 16380
+12 0 16384
+7-level class code, inverse Fourier readout, worst success 0.9999999999999993
+beat, state count, conditioned on L or R 7 10 6 5
+beat, state count, conditioned on L or R 8 9 9 4
+beat, state count, conditioned on L or R 9 7 7 3
+beat, state count, conditioned on L or R 10 5 5 2
+beat, state count, conditioned on L or R 11 3 3 1
+beat, state count, conditioned on L or R 12 2 2 0
+beat, state count, conditioned on L or R 13 1 1 0
+closest distinct classes, x, y, gap, minimum harmonic span at one rad per unit 133/1551 333467/3534729 920/107113 366
+uniform phase ladder, radians per unit, D, hardest pair overlap, pairwise optimal success
+1.0 2 0.999990779 0.502147258
+1.0 7 0.999852462 0.508588559
+1.0 16 0.999216356 0.519790612
+1.0 64 0.987460092 0.578934414
+1.0 128 0.950396705 0.655520178
+1.0 256 0.810385563 0.792948477
+1.0 512 0.368021232 0.964908693
+1.0 1024 0.217224448 0.988060841
+6.283185 2 0.999635972 0.513490027
+6.283185 7 0.994185088 0.553842388
+6.283185 16 0.969340265 0.622861152
+6.283185 64 0.572086636 0.910096599
+6.283185 128 0.130072149 0.995752266
+6.283185 256 0.097833302 0.997601408
+6.283185 512 0.070907757 0.998741439
+6.283185 1024 0.021714671 0.999882104
+pairwise success target, contrast ceiling
+1.0 0.0
+0.999 0.063213923
+0.99 0.198997487
+0.95 0.435889894
+0.9 0.6
+0.75 0.866025404
+0.5 1.0
+sufficient exact Fourier dimension at 2pi per unit, not a minimum 3008054379

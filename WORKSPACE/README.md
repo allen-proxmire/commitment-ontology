@@ -256,3 +256,5 @@ Work in progress, to be sorted into the results docs, open notes and record.
 - `common_count/` tests [one count at unequal local rates](common_count/COMMON_COUNT.md), including discrete beats, advance funding, order memory, interference and a second clock that can detect a later reservation. Existing rules, grades and falsifiers unchanged.
 
 - `generated_visits/` tests [whether motion supplies paired visits](generated_visits/GENERATED_VISITS.md), the count shared by unrestricted routes, dynamic supplier choices, the effect of unfinished progress and an externally replenished cycle. Existing rules, grades and falsifiers unchanged.
+
+- `phase_memory/` asks [whether phase can carry unfinished progress](phase_memory/PHASE_MEMORY.md), including a shared clock, memory bounds, interference and unequal clocks with internal shipments. Existing rules, grades and falsifiers unchanged.

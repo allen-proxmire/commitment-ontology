@@ -1,0 +1,7 @@
+carry range, threshold range [0.166467913, 0.205404836, 0.155082, 0.6651295159]
+levels, neighboring splits, residual below 1e-12 2 1 True
+levels, neighboring splits, residual below 1e-12 7 6 True
+levels, neighboring splits, residual below 1e-12 64 63 True
+levels, neighboring splits, residual below 1e-12 257 256 True
+no future pulse, carry, minimum cutoff, total through eight 0.166467913 0.155082 4.011385913
+no future pulse, carry, minimum cutoff, total through eight 0.205404836 0.155082 4.050322836

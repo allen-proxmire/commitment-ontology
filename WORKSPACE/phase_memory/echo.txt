@@ -1,0 +1,19 @@
+starting angle, reversed steps 0.916297857297023 3
+pulses 1 4 P(L) through eight [0.108908, 0.37059, 0.682934, 0.923662, 0.682934, 0.37059, 0.108908, 0.000329]
+carry at six, total at eight, fourth payment beat 0.107267308 3.990244564 9
+pulses 2 5 P(L) through eight [0.108908, 0.000329, 0.108908, 0.37059, 0.682934, 0.37059, 0.108908, 0.000329]
+carry at six, total at eight, fourth payment beat 0.13404597 4.017023226 8
+input offsets in tenths of degree from -10 to 10, splits 21
+all spinor propagators equal within 1e-13 from six onward, supplies identical through seven
+B carries after B beat four 0.594141618 0.594141618
+starting angle, reversed steps 0.0 5
+pulses 0 5 P(L) through eight [0.902131, 0.646837, 0.334061, 0.086245, 0.000404, 0.086245, 0.334061, 0.646837]
+carry at six, total at eight, fourth payment beat 0.269095571 3.86527482 9
+pulses 1 6 P(L) through eight [0.902131, 1.0, 0.902131, 0.646837, 0.334061, 0.086245, 0.334061, 0.646837]
+carry at six, total at eight, fourth payment beat 0.219570043 3.815749292 10
+all spinor propagators equal within 1e-13 from six onward, supplies identical through seven
+B carries after B beat four 0.594141618 0.330637007
+B progress before funding 1.129025339
+two new units at L at 7.7, counts through A beat thirteen (5, 2) (3.0909090909, 7.7272727273)
+B progress before funding 0.953278517
+two new units at L at 7.7, counts through A beat thirteen (5, 1) (3.0909090909,)
