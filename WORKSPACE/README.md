@@ -218,3 +218,5 @@ Work in progress, to be sorted into the results docs, open notes and record.
 - `outgoing/` asks [whether motion can sustain its own continuation](outgoing/OUTGOING.md). Withdrawal deadlines, meetings between travelers, paid return signals, local timing comparisons and the conditions for logarithmic flow per elapsed time. Existing rules, grades and falsifiers unchanged.
 
 - `three_shadows/` asks [how much one moving unit can do](three_shadows/THREE_SHADOWS.md). Meetings without a mark, limits on early contact, another round trip and local scheduling through travel duration. Existing rules, grades and falsifiers unchanged.
+
+- `one_start/` asks [whether one supplied departure is enough](one_start/ONE_START.md). Five-unit budgets, meetings after first contact, local counts that give logarithmic flow and the effects of real travel and clock errors. Existing rules, grades and falsifiers unchanged.

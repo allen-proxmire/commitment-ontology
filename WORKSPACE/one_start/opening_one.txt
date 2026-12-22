@@ -1,0 +1,44 @@
+1 gap A [0] (14660, 24760) 580
+after 18 sends, time, free A, free B, pending, record 1278 422 10222 1 9356
+after 18 sends, time, free A, free B, pending, record 1308 392 10092 1 9516
+after 18 sends, time, free A, free B, pending, record 1348 352 19952 0 9696
+A starts in cents 250
+4 gap AABB [0, 72, 142, 214] (13946, 13946) 2108
+A starts in cents 310
+4 gap AABB [0, 72, 142, 214] (19946, 7946) 2108
+A starts in cents 312
+4 gap AABB [0, 72, 142, 214] (20146, 7746) 2108
+A starts in cents 320
+8 gap AABBAABB [0, 72, 142, 214, 284, 356, 426, 498] (19862, 5862) 4276
+A starts in cents 325
+9 gap AABBAABBA [0, 72, 142, 214, 284, 356, 426, 498, 568] (10092, 15092) 4816
+A starts in cents 330
+12 gap AABBAABBAABB [0, 72, 142, 214, 284, 356, 426, 498, 568, 640, 710, 782] (19778, 3778) 6444
+A starts in cents 335
+13 gap AABBAABBAABBA [0, 72, 142, 214, 284, 356, 426, 498, 568, 640, 710, 782, 852] (10008, 13008) 6984
+A starts in cents 340
+16 gap AABBAABBAABBAABB [0, 72, 142, 214, 284, 356, 426, 498, 568, 640, 710, 782, 852, 924, 994, 1066] (19694, 1694) 8612
+A starts in cents 350
+17 gap AABBAABBAABBAABBA [0, 72, 142, 214, 284, 356, 426, 498, 568, 640, 710, 782, 852, 924, 994, 1066, 1136] (10424, 10424) 9152
+A starts in cents 352
+18 gap AABBAABBAABBAABBAA [0, 72, 142, 214, 284, 356, 426, 498, 568, 640, 710, 782, 852, 924, 994, 1066, 1136, 1208] (352, 19952) 9696
+A starts in cents 360
+14 gap AABBAABBAABBAA [0, 72, 142, 214, 284, 356, 426, 498, 568, 640, 710, 782, 852, 924] (2236, 20236) 7528
+cutoff gap best winning A splits unpaid 5+ runs 10340 42 18 [350, 351, 352, 353, 354, 355] 23 62
+cutoff gap best winning A splits unpaid 5+ runs 10340 72 18 [351, 352, 353, 354, 355] 25 62
+cutoff gap best winning A splits unpaid 5+ runs 10340 86 18 [351, 352, 353, 354, 355] 25 62
+cutoff gap best winning A splits unpaid 5+ runs 10340 100 18 [351, 352, 353, 354, 355] 25 62
+cutoff gap best winning A splits unpaid 5+ runs 10540 42 18 [351, 352, 353, 354, 355] 6 73
+cutoff gap best winning A splits unpaid 5+ runs 10540 72 18 [351, 352, 353, 354] 6 74
+cutoff gap best winning A splits unpaid 5+ runs 10540 86 18 [351, 352, 353, 354] 6 74
+cutoff gap best winning A splits unpaid 5+ runs 10540 100 18 [351, 352, 353, 354] 6 74
+cutoff gap best winning A splits unpaid 5+ runs 10640 42 18 [352, 353, 354] 5 71
+cutoff gap best winning A splits unpaid 5+ runs 10640 72 18 [352, 353] 5 72
+cutoff gap best winning A splits unpaid 5+ runs 10640 86 18 [352, 353] 5 72
+cutoff gap best winning A splits unpaid 5+ runs 10640 100 18 [352, 353] 5 72
+cutoff gap best winning A splits unpaid 5+ runs 10740 42 18 [353] 4 69
+cutoff gap best winning A splits unpaid 5+ runs 10740 72 17 [348, 349, 350, 351, 352] 5 70
+cutoff gap best winning A splits unpaid 5+ runs 10740 86 17 [348, 349, 350, 351, 352] 5 70
+cutoff gap best winning A splits unpaid 5+ runs 10740 100 17 [348, 349, 350, 351, 352] 5 70
+post opening continuous candidates on the whole spacing grid
+[42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100]
