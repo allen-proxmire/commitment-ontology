@@ -1,0 +1,25 @@
+beat, sides, cumulative progress, floor counts, leftover
+1 LR 15/19 11/15 0 0 0.789473684 0.733333333
+2 RL 434/285 434/285 1 1 0.522807018 0.522807018
+3 RL 11083/4845 643/285 2 2 0.2875129 0.256140351
+4 LR 187684/62985 10924/3705 2 2 0.979820592 0.948448043
+5 LR 2505419/692835 233873/62985 3 3 0.616184229 0.713153926
+6 RL 3013498/692835 3013498/692835 4 4 0.349517562 0.349517562
+7 RL 3454393/692835 3493153/692835 4 5 0.985881198 0.041825254
+8 LR 3895288/692835 11634184/2078505 5 5 0.622244835 0.59738081
+largest p allowing payment 5 on beat 7 14489/19380 0.7476264189886481
+offset above zero that first changes a prefix 0.020179407795506865
+matched state after beat 6 ((2.25, 1.75), (1.5, 1.0), -0.674499593, (0.349517562, 0.425641026), (4, 1), 1, (None, None), 1, 0.0, ())
+1001 weights checked, counts agree through beat 6. B then separates at the predicted threshold.
+length pairs equal-A-schedule equal-final-as-well unequal-shares-in-matches 2 2 2 1 1
+length pairs equal-A-schedule equal-final-as-well unequal-shares-in-matches 4 8 4 0 0
+length pairs equal-A-schedule equal-final-as-well unequal-shares-in-matches 6 32 16 4 4
+length pairs equal-A-schedule equal-final-as-well unequal-shares-in-matches 8 128 8 0 0
+length pairs equal-A-schedule equal-final-as-well unequal-shares-in-matches 10 512 32 0 0
+length pairs equal-A-schedule equal-final-as-well unequal-shares-in-matches 12 2048 128 0 0
+fixed sides, first unequal payment
+L ((1.2727272727, 'A', 1), (1.9090909091, 'A', 0), (2.5454545455, 'A', 1), (3.0909090909, 'B', 0), (3.8181818182, 'A', 0), (5.0909090909, 'A', 1))
+R ((1.2727272727, 'A', 1), (1.9090909091, 'A', 0), (3.0909090909, 'B', 0), (3.1818181818, 'A', 1), (3.8181818182, 'A', 0), (4.4545454545, 'A', 1))
+uniform initial fraction, shares 1/4 1/4 joint counts {(0, 0): Fraction(1, 2), (0, 1): Fraction(1, 4), (1, 1): Fraction(1, 4)}
+uniform initial fraction, shares 3/4 3/4 joint counts {(0, 1): Fraction(1, 4), (1, 1): Fraction(1, 4), (1, 2): Fraction(1, 2)}
+uniform initial fraction, shares 1/2 1/2 joint counts {(0, 1): Fraction(1, 2), (1, 1): Fraction(1, 2)}

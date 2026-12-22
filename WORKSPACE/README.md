@@ -252,3 +252,5 @@ Work in progress, to be sorted into the results docs, open notes and record.
 - `live_pair/` tests [two chains with supply always active](live_pair/LIVE_PAIR.md), configuration costs, a funded relationship reserve and what a later system can distinguish. Existing rules, grades and falsifiers unchanged.
 
 - `recombine/` asks [whether paid renewals can still interfere](recombine/RECOMBINE.md), with two mirrored routes, a single-count test, retained order and a second clock as a possible path marker. Existing rules, grades and falsifiers unchanged.
+
+- `common_count/` tests [one count at unequal local rates](common_count/COMMON_COUNT.md), including discrete beats, advance funding, order memory, interference and a second clock that can detect a later reservation. Existing rules, grades and falsifiers unchanged.
