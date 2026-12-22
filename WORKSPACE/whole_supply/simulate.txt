@@ -1,0 +1,3 @@
+dimension 1 runs 1024 rounds 128 predicted 29.438956 observed 29.455078 standard error 0.106115 min/max 20 40 longest empty streak 83 second round full 0.642578
+dimension 2 runs 1024 rounds 128 predicted 75.671379 observed 75.767578 standard error 0.211304 min/max 56 96 longest empty streak 26 second round full 0.564453
+dimension 3 runs 1024 rounds 128 predicted 102.123043 observed 101.753906 standard error 0.258726 min/max 76 130 longest empty streak 18 second round full 0.522461

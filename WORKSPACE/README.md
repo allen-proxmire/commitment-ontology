@@ -276,3 +276,5 @@ Work in progress, to be sorted into the results docs, open notes and record.
 - `drain_and_pump/` tests [how a neighbouring particle experiences fluctuating possibility](drain_and_pump/DRAIN_AND_PUMP.md). Covers the mean ratio flow, a repeating whole-unit supply, memory in transit, local timing and reversible traces. Existing rules, grades and falsifiers unchanged.
 
 - `autonomous_supply/` asks [whether a clock can keep going without scheduled refills](autonomous_supply/AUTONOMOUS_SUPPLY.md). Tests closed networks, the reach of paid hops, an infinite smooth supply, memory in an unfinished tick, synchrony and mean clock rates. Existing rules, grades and falsifiers unchanged.
+
+- `whole_supply/` examines [indefinite renewal from whole shipments](whole_supply/WHOLE_SUPPLY.md). Separates eventual delivery from a positive long-run rate, tracks temporary timing memory and compares reusable link stock with permanent maintenance costs. Existing rules, grades and falsifiers unchanged.

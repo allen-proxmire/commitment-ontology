@@ -1,0 +1,16 @@
+initial thirds 0 empty,full -> (final thirds, paid beats) (3, ()) (1, (1, 3))
+initial thirds 1 empty,full -> (final thirds, paid beats) (3, ()) (1, (1, 2))
+initial thirds 2 empty,full -> (final thirds, paid beats) (3, ()) (2, (1, 2))
+initial thirds 3 empty,full -> (final thirds, paid beats) (3, ()) (1, (1, 3))
+input words, final thirds and multiplicities [(1, 512), (3, 512)]
+rounds, no further unit, arrival on round k 1 0.4545454545 0.5454545455
+rounds, no further unit, arrival on round k 2 0.2066115702 0.2479338843
+rounds, no further unit, arrival on round k 3 0.0939143501 0.1126972201
+rounds, no further unit, arrival on round k 5 0.0194037913 0.0232845496
+rounds, no further unit, arrival on round k 10 0.0003765071 0.0004518085
+rounds, no further unit, arrival on round k 20 1.418e-07 1.701e-07
+mean K, variance K 11/6 55/36
+next success conditional on first success 5/11
+prepared input 10101 renewal beats [1, 3, 7, 9, 13, 15] final thirds 1
+prepared input 10011 renewal beats [1, 3, 10, 12, 13, 14] final thirds 1
+prepared input 11100 renewal beats [1, 3, 4, 5, 7, 8] final thirds 3
