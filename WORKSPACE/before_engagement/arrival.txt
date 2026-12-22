@@ -1,0 +1,5 @@
+release floor, fraction of arrival window with unequal gains, average gain gap
+63/11 1.0 0.2635046113
+68/11 0.2857142857 0.0752870318
+69/11 0.1428571429 0.0376435159
+70/11 0.0 0.0

@@ -260,3 +260,5 @@ Work in progress, to be sorted into the results docs, open notes and record.
 - `phase_memory/` asks [whether phase can carry unfinished progress](phase_memory/PHASE_MEMORY.md), including a shared clock, memory bounds, interference and unequal clocks with internal shipments. Existing rules, grades and falsifiers unchanged.
 
 - `paid_echo/` tests [a finite controller and a second clock](paid_echo/PAID_ECHO.md), energy exchange, a sharp renewal decision against quantum readout, probabilistic timing and the cost of supplying unequal clocks. Existing rules, grades and falsifiers unchanged.
+
+- `before_engagement/` tests [what another particle can learn before engagement](before_engagement/BEFORE_ENGAGEMENT.md), a temporary return to shared supply, a delayed detector, and a two-renewal memory with interference. Existing rules, grades and falsifiers unchanged.
