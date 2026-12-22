@@ -1,0 +1,2 @@
+side, beats, paid, minimum F, boundary change >1e-8, last half mean rate, geometric rate 25 800 569 2.26947922 32 0.70784478 0.70582137
+side, beats, paid, minimum F, boundary change >1e-8, last half mean rate, geometric rate 49 800 569 2.27057875 150 0.70800584 0.70598313

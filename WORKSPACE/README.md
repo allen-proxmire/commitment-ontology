@@ -274,3 +274,5 @@ Work in progress, to be sorted into the results docs, open notes and record.
 - `kept_answers/` summarizes [recent progress on what a neighbour can learn before engagement](kept_answers/RECENT_PROGRESS.md). Tests complete allocations, repeated tentative answers, physical memory, energy-conserving recovery and the cost of moving while waiting. Existing rules, grades and falsifiers unchanged.
 
 - `drain_and_pump/` tests [how a neighbouring particle experiences fluctuating possibility](drain_and_pump/DRAIN_AND_PUMP.md). Covers the mean ratio flow, a repeating whole-unit supply, memory in transit, local timing and reversible traces. Existing rules, grades and falsifiers unchanged.
+
+- `autonomous_supply/` asks [whether a clock can keep going without scheduled refills](autonomous_supply/AUTONOMOUS_SUPPLY.md). Tests closed networks, the reach of paid hops, an infinite smooth supply, memory in an unfinished tick, synchrony and mean clock rates. Existing rules, grades and falsifiers unchanged.
