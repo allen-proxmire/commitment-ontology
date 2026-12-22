@@ -266,3 +266,5 @@ Work in progress, to be sorted into the results docs, open notes and record.
 - `anonymous_returns/` asks [whether returned possibility can keep its source anonymous](anonymous_returns/ANONYMOUS_RETURNS.md). Tests background returns, three competing clocks, recovery of interference, and the timing of engagement. Existing rules, grades and falsifiers unchanged.
 
 - `shared_returns/` tests [what a particle can learn by waiting its turn](shared_returns/SHARED_RETURNS.md). Covers spontaneous coordination, the cost of a relationship, limits on site-local recovery, and a possible detector coupling. Existing rules, grades and falsifiers unchanged.
+
+- `competing_claims/` investigates [what a neighbour can learn from a competing claim](competing_claims/COMPETING_CLAIMS.md). Tests joint grant statistics, moving memory, recovery during interaction and a conditional electrical response. Existing rules, grades and falsifiers unchanged.

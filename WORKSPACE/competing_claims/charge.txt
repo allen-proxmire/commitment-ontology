@@ -1,0 +1,6 @@
+C6 energies 1.5714285714285714 2.571428571428571 meter angle 0.39269908169872414 C8 completion given bright 0.518622970386317
+extra duration, common-phase gap, meter gap, completion span, 81 vs 82 gap overall and conditioned 0.0 0.0 0.0 0.0 0.0 0.0
+extra duration, common-phase gap, meter gap, completion span, 81 vs 82 gap overall and conditioned 0.25 0.0 0.01099111871 3.794526e-05 2.9692e-07 2.78472e-06
+extra duration, common-phase gap, meter gap, completion span, 81 vs 82 gap overall and conditioned 0.5 0.0 0.04328110031 0.0001494218 1.16922e-06 1.096573e-05
+extra duration, common-phase gap, meter gap, completion span, 81 vs 82 gap overall and conditioned 1.0 0.0 0.16252767841 0.00056110355 4.39062e-06 4.117815e-05
+extra duration, common-phase gap, meter gap, completion span, 81 vs 82 gap overall and conditioned 3.14159265359 0.0 0.70710678119 0.00244118496 1.910222e-05 0.00017915315

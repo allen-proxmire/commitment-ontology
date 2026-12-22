@@ -1,0 +1,24 @@
+period, first dispatch time, continuous benchmark 0.2 0.8 0.62317218
+period, first dispatch time, continuous benchmark 0.1 0.7 0.62317218
+period, first dispatch time, continuous benchmark 0.05 0.65 0.62317218
+period, first dispatch time, continuous benchmark 0.025 0.625 0.62317218
+closed first 6 exchanges, settled comparisons only [(19, 1, 0.95, 2.15), (32, -1, 1.95, 1.15), (53, 1, 0.95, 2.15), (66, -1, 1.95, 1.15), (86, 1, 0.95, 2.15), (99, -1, 1.95, 1.15)]
+common oscillation, period of shuttle, net trial progress for two offsets, exact 1.0 1.0 -1.0 0
+common oscillation, period of shuttle, net trial progress for two offsets, exact 0.5 0.0 0.0 0
+common oscillation, period of shuttle, net trial progress for two offsets, exact 0.25 0.0 0.0 0
+common oscillation, period of shuttle, net trial progress for two offsets, exact 0.125 0.0 0.0 0
+quadratic log stocks, laps, error 4 0.0041666667
+quadratic log stocks, laps, error 8 0.0010416667
+quadratic log stocks, laps, error 16 0.0002604167
+quadratic log stocks, laps, error 32 6.51042e-05
+resolution, distinguishable states, pairs checked 2 3 3
+resolution, distinguishable states, pairs checked 10 19 171
+resolution, distinguishable states, pairs checked 100 199 19701
+resolution, distinguishable states, pairs checked 1000 1999 1997001
+reserve progress, overlap and best equal-prior success 0.7278778115 0.803325817 0.992985497 0.5591181079
+one-cycle phase aliases +.25 and -.75, positive drive=1, dispatch times 0.75 1.75
+static gradient paired midpoint score, first end-of-interval authorization, 4 half-lap samples 1.0 2.0
+equal oscillation paired midpoint score, first end-of-interval authorization, 4 half-lap samples 0.0 None
+single feed sees identical samples 2.56805083 1.55760157 2.56805083 1.55760157
+feeds, whole cargo units simultaneously affordable with total 3.5 and one protected free unit 1 1
+feeds, whole cargo units simultaneously affordable with total 3.5 and one protected free unit 2 0
