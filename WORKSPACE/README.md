@@ -272,3 +272,5 @@ Work in progress, to be sorted into the results docs, open notes and record.
 - `shared_rule/` asks [whether the same rule can handle every competition](shared_rule/SHARED_RULE.md). Tests fixed allocation, what one newcomer can detect, one travelling feed, reversible proposals and motion during a wait. Existing rules, grades and falsifiers unchanged.
 
 - `kept_answers/` summarizes [recent progress on what a neighbour can learn before engagement](kept_answers/RECENT_PROGRESS.md). Tests complete allocations, repeated tentative answers, physical memory, energy-conserving recovery and the cost of moving while waiting. Existing rules, grades and falsifiers unchanged.
+
+- `drain_and_pump/` tests [how a neighbouring particle experiences fluctuating possibility](drain_and_pump/DRAIN_AND_PUMP.md). Covers the mean ratio flow, a repeating whole-unit supply, memory in transit, local timing and reversible traces. Existing rules, grades and falsifiers unchanged.
