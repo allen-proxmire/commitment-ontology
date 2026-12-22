@@ -268,3 +268,5 @@ Work in progress, to be sorted into the results docs, open notes and record.
 - `shared_returns/` tests [what a particle can learn by waiting its turn](shared_returns/SHARED_RETURNS.md). Covers spontaneous coordination, the cost of a relationship, limits on site-local recovery, and a possible detector coupling. Existing rules, grades and falsifiers unchanged.
 
 - `competing_claims/` investigates [what a neighbour can learn from a competing claim](competing_claims/COMPETING_CLAIMS.md). Tests joint grant statistics, moving memory, recovery during interaction and a conditional electrical response. Existing rules, grades and falsifiers unchanged.
+
+- `shared_rule/` asks [whether the same rule can handle every competition](shared_rule/SHARED_RULE.md). Tests fixed allocation, what one newcomer can detect, one travelling feed, reversible proposals and motion during a wait. Existing rules, grades and falsifiers unchanged.

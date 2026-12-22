@@ -1,0 +1,6 @@
+both columns agree with original walk, schedule ()
+both columns agree with original walk, schedule (1, 4)
+both columns agree with original walk, schedule (1, 12)
+both columns agree with original walk, schedule (4, 7)
+both columns agree with original walk, schedule (11, 12)
+bank upper, bank plus pending lower 0.3725106989338075 0.4972523470486302
