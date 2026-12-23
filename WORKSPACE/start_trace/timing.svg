@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="940" height="405" viewBox="0 0 940 405" role="img">
+<title>Four local readings reveal more about starting supply than who went first</title>
+<rect width="940" height="405" fill="#f7f9fb"/>
+<text x="26" y="38" font-family="DejaVu Sans, sans-serif" font-size="25" fill="#18354b" font-weight="700" text-anchor="start">What could B learn from the first four deliveries?</text>
+<text x="26" y="67" font-family="DejaVu Sans, sans-serif" font-size="16" fill="#18354b" font-weight="400" text-anchor="start">Each time, read only whether B is ready and where its carrier is. Both small pools start unknown.</text>
+<text x="308" y="104" font-family="DejaVu Sans, sans-serif" font-size="17" fill="#007264" font-weight="700" text-anchor="start">Starting supply</text>
+<text x="535" y="104" font-family="DejaVu Sans, sans-serif" font-size="17" fill="#aa461c" font-weight="700" text-anchor="start">First neighbour</text>
+<path d="M307 119 v207" stroke="#cad5df" stroke-width="1.4"/>
+<text x="307" y="349" font-family="DejaVu Sans, sans-serif" font-size="14" fill="#18354b" font-weight="400" text-anchor="middle">50% chance</text>
+<path d="M407 119 v207" stroke="#cad5df" stroke-width="1.4"/>
+<text x="407" y="349" font-family="DejaVu Sans, sans-serif" font-size="14" fill="#18354b" font-weight="400" text-anchor="middle">60%</text>
+<path d="M507 119 v207" stroke="#cad5df" stroke-width="1.4"/>
+<text x="507" y="349" font-family="DejaVu Sans, sans-serif" font-size="14" fill="#18354b" font-weight="400" text-anchor="middle">70%</text>
+<path d="M607 119 v207" stroke="#cad5df" stroke-width="1.4"/>
+<text x="607" y="349" font-family="DejaVu Sans, sans-serif" font-size="14" fill="#18354b" font-weight="400" text-anchor="middle">80%</text>
+<path d="M707 119 v207" stroke="#cad5df" stroke-width="1.4"/>
+<text x="707" y="349" font-family="DejaVu Sans, sans-serif" font-size="14" fill="#18354b" font-weight="400" text-anchor="middle">90%</text>
+<path d="M807 119 v207" stroke="#cad5df" stroke-width="1.4"/>
+<text x="807" y="349" font-family="DejaVu Sans, sans-serif" font-size="14" fill="#18354b" font-weight="400" text-anchor="middle">100%</text>
+<text x="25" y="158" font-family="DejaVu Sans, sans-serif" font-size="16" fill="#18354b" font-weight="600" text-anchor="start">Count pending returns</text>
+<rect x="307" y="130" width="488.89" height="16" rx="3" fill="#007264"/>
+<text x="804.89" y="143" font-family="DejaVu Sans, sans-serif" font-size="15" fill="#007264" font-weight="700" text-anchor="start">98.9%</text>
+<rect x="307" y="158" width="268.92" height="16" rx="3" fill="#aa461c"/>
+<text x="584.92" y="171" font-family="DejaVu Sans, sans-serif" font-size="15" fill="#aa461c" font-weight="700" text-anchor="start">76.9%</text>
+<text x="25" y="230" font-family="DejaVu Sans, sans-serif" font-size="16" fill="#18354b" font-weight="600" text-anchor="start">Add a 10% chance of delay</text>
+<rect x="307" y="202" width="480.47" height="16" rx="3" fill="#007264"/>
+<text x="796.47" y="215" font-family="DejaVu Sans, sans-serif" font-size="15" fill="#007264" font-weight="700" text-anchor="start">98.0%</text>
+<rect x="307" y="230" width="236.33" height="16" rx="3" fill="#aa461c"/>
+<text x="552.33" y="243" font-family="DejaVu Sans, sans-serif" font-size="15" fill="#aa461c" font-weight="700" text-anchor="start">73.6%</text>
+<text x="25" y="302" font-family="DejaVu Sans, sans-serif" font-size="16" fill="#18354b" font-weight="600" text-anchor="start">Request refills immediately</text>
+<rect x="307" y="274" width="255.74" height="16" rx="3" fill="#007264"/>
+<text x="571.74" y="287" font-family="DejaVu Sans, sans-serif" font-size="15" fill="#007264" font-weight="700" text-anchor="start">75.6%</text>
+<rect x="307" y="302" width="243.65" height="16" rx="3" fill="#aa461c"/>
+<text x="559.65" y="315" font-family="DejaVu Sans, sans-serif" font-size="15" fill="#aa461c" font-weight="700" text-anchor="start">74.4%</text>
+<text x="26" y="389" font-family="DejaVu Sans, sans-serif" font-size="15" fill="#18354b" font-weight="400" text-anchor="start">Eight-beat refills. Each row uses 4,096 test runs, with separate runs to learn how to read the clues.</text>
+</svg>

@@ -1,0 +1,15 @@
+control 0 weighted observations 1414796544
+start rich / mismatch / joint / full 0.500000000 0.500000000 1.000000000 1.000000000
+first winner old two / add mismatch / replace rich / add A only / add C only 0.509861296 0.970089325 0.970089325 0.509861296 0.509861296
+explicit paired rule 0.970089325 rule with known start 0.970089325
+full boundary with direct flag 0.970089325
+control 1 weighted observations 2829593088
+start rich / mismatch / joint / full 0.500000000 0.500000000 0.500000000 0.513959423
+first winner old two / add mismatch / replace rich / add A only / add C only 0.509861296 0.509861296 0.509861296 0.509861296 0.509861296
+explicit paired rule 0.509861296 rule with known start 0.970089325
+full boundary with direct flag 0.526046476
+control 2 weighted observations 5659186176
+start rich / mismatch / joint / full 0.500000000 0.500000000 0.500000000 0.513959423
+first winner old two / add mismatch / replace rich / add A only / add C only 0.509861296 0.509861296 0.500000000 0.509861296 0.509861296
+explicit paired rule 0.500000000 rule with known start 0.970089325
+full boundary with direct flag 0.526046476

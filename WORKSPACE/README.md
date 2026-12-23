@@ -292,3 +292,5 @@ Work in progress, to be sorted into the results docs, open notes and record.
 - `return_memory/` tests [whether return timing can carry an earlier clue](return_memory/RETURN_MEMORY.md). Includes autonomous competition, exact timing optimization, five clock speeds on one network and a reversible supply–charge–light energy budget. Existing rules, grades and falsifiers unchanged.
 
 - `circulation/` asks [what a relationship can remember](circulation/CIRCULATION.md). Tests return visits without reading clock progress, repeated competition, the effect of a known start, blocked time at greater distance and kinetic energy transfer. Existing rules, grades and falsifiers unchanged.
+
+- `start_trace/` asks [what a particle can learn from the way possibility comes back](start_trace/START_TRACE.md). Tests starting supply and first-neighbour identity, competing refill traffic, a two-position memory, slow clocks and alternative energy laws. Existing rules, grades and falsifiers unchanged.
