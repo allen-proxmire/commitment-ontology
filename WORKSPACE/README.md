@@ -310,3 +310,5 @@ Work in progress, to be sorted into the results docs, open notes and record.
 - `cycle_recognition/` tests [whether a former partner can leave a trace in cycle progress](cycle_recognition/CYCLE_RECOGNITION.md). Includes the effect of waiting, delivery competition without a reader, whole local refills and circulation with phase noise. Existing rules, grades and falsifiers unchanged.
 
 - `living_exchange/` tests [whether the same circulating supply can keep two particles going](living_exchange/LIVING_EXCHANGE.md). Includes real renewal costs, immediate returns versus a unit staying until renewal, finite neighbouring supplies and a trace after independent renewal. Existing rules, grades and falsifiers unchanged.
+
+- `equal_feeds/` tests [whether identical units can keep a relationship going](equal_feeds/EQUAL_FEEDS.md). Includes a local decision using cycle progress, a third party's arrival count, redistribution among eight working sites and repeated encounters. Existing rules, grades and falsifiers unchanged.

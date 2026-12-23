@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 402" width="840" height="402" role="img" aria-labelledby="title desc">
+<title id="title">Two units, one rule</title>
+<desc id="desc">One or two whole units are always in flight. A holds one from time 0.18 to 0.79 and B holds one from 1.09 to 1.69. There is no gap in movement.</desc>
+<rect width="840" height="402" fill="#f8f7f0"/>
+<g fill="#183346" font-family="system-ui, sans-serif">
+<text x="30" y="43" text-anchor="start" fill="#183346" font-size="27" font-weight="700">Two units follow the same rule</text>
+<text x="30" y="72" text-anchor="start" fill="#183346" font-size="17" font-weight="450">Either place can keep a unit briefly while the other unit travels.</text>
+<text x="30" y="138" text-anchor="start" fill="#183346" font-size="17" font-weight="600">In motion</text>
+<rect x="164.000" y="114" width="628.200" height="36" fill="#e3e8e6"/>
+<text x="30" y="211" text-anchor="start" fill="#183346" font-size="17" font-weight="600">Stays at A</text>
+<rect x="164.000" y="187" width="628.200" height="36" fill="#e3e8e6"/>
+<text x="30" y="268" text-anchor="start" fill="#183346" font-size="17" font-weight="600">Stays at B</text>
+<rect x="164.000" y="244" width="628.200" height="36" fill="#e3e8e6"/>
+<rect x="164.000" y="114" width="62.820" height="36" fill="#174967"/>
+<text x="195.41" y="138" text-anchor="middle" fill="white" font-size="17" font-weight="700">2</text>
+<rect x="226.820" y="114" width="213.008" height="36" fill="#417c80"/>
+<text x="333.3242253" y="138" text-anchor="middle" fill="white" font-size="17" font-weight="700">1</text>
+<rect x="439.828" y="114" width="104.700" height="36" fill="#174967"/>
+<text x="492.1784506" y="138" text-anchor="middle" fill="white" font-size="17" font-weight="700">2</text>
+<rect x="544.528" y="114" width="210.610" height="36" fill="#417c80"/>
+<text x="649.8336864" y="138" text-anchor="middle" fill="white" font-size="17" font-weight="700">1</text>
+<rect x="755.139" y="114" width="37.061" height="36" fill="#174967"/>
+<text x="773.6694611" y="138" text-anchor="middle" fill="white" font-size="17" font-weight="700">2</text>
+<rect x="226.820" y="187" width="213.008" height="36" fill="#a4492b"/>
+<text x="333.3242253" y="211" text-anchor="middle" fill="white" font-size="15" font-weight="650">0.18 to 0.79</text>
+<rect x="544.528" y="244" width="210.610" height="36" fill="#a4492b"/>
+<text x="649.8336864" y="268" text-anchor="middle" fill="white" font-size="15" font-weight="650">1.09 to 1.69</text>
+<text x="164" y="315" text-anchor="middle" fill="#193948" font-size="14" font-weight="450">0.0</text>
+<text x="268.7" y="315" text-anchor="middle" fill="#193948" font-size="14" font-weight="450">0.3</text>
+<text x="373.4" y="315" text-anchor="middle" fill="#193948" font-size="14" font-weight="450">0.6</text>
+<text x="478.1" y="315" text-anchor="middle" fill="#193948" font-size="14" font-weight="450">0.9</text>
+<text x="582.8" y="315" text-anchor="middle" fill="#193948" font-size="14" font-weight="450">1.2</text>
+<text x="687.5" y="315" text-anchor="middle" fill="#193948" font-size="14" font-weight="450">1.5</text>
+<text x="792.2" y="315" text-anchor="middle" fill="#193948" font-size="14" font-weight="450">1.8</text>
+<text x="30" y="315" text-anchor="start" fill="#183346" font-size="15" font-weight="550">Model time</text>
+<text x="30" y="363" text-anchor="start" fill="#183346" font-size="16" font-weight="600">At 0.18, A has just sent a unit. Even the fastest crossing takes 0.24.</text>
+<text x="30" y="386" text-anchor="start" fill="#183346" font-size="16" font-weight="450">A can keep the new arrival because the earlier unit is still on its way.</text>
+</g></svg>
