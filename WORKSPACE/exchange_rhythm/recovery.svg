@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="496" viewBox="0 0 900 496" role="img" aria-labelledby="title desc">
+<title id="title">What remains of a half-cycle setback?</title>
+<desc id="desc">The average relative timing error falls from 0.5 cycles to 0.062 with supply-dependent speed and stays above 0.35 for both controls.</desc>
+<rect width="900" height="496" fill="#fff"/>
+<g font-family="DejaVu Sans,sans-serif">
+<text x="38" y="44" font-size="29" fill="#142e47" font-weight="700" text-anchor="start">How much of the setback remains?</text>
+<text x="38" y="78" font-size="19" fill="#142e47" font-weight="400" text-anchor="start">Mean error in the timing between two clocks, measured in cycles</text>
+<path d="M84 390 L638 390" stroke="#d7dfe6" fill="none"/>
+<text x="64" y="396" font-size="17" fill="#142e47" font-weight="400" text-anchor="end">0.0</text>
+<path d="M84 336 L638 336" stroke="#d7dfe6" fill="none"/>
+<text x="64" y="342" font-size="17" fill="#142e47" font-weight="400" text-anchor="end">0.1</text>
+<path d="M84 282 L638 282" stroke="#d7dfe6" fill="none"/>
+<text x="64" y="288" font-size="17" fill="#142e47" font-weight="400" text-anchor="end">0.2</text>
+<path d="M84 228 L638 228" stroke="#d7dfe6" fill="none"/>
+<text x="64" y="234" font-size="17" fill="#142e47" font-weight="400" text-anchor="end">0.3</text>
+<path d="M84 174 L638 174" stroke="#d7dfe6" fill="none"/>
+<text x="64" y="180" font-size="17" fill="#142e47" font-weight="400" text-anchor="end">0.4</text>
+<path d="M84 120 L638 120" stroke="#d7dfe6" fill="none"/>
+<text x="64" y="126" font-size="17" fill="#142e47" font-weight="400" text-anchor="end">0.5</text>
+<text x="86" y="417" font-size="16" fill="#142e47" font-weight="400" text-anchor="middle">0</text>
+<text x="155" y="417" font-size="16" fill="#142e47" font-weight="400" text-anchor="middle">1</text>
+<text x="224" y="417" font-size="16" fill="#142e47" font-weight="400" text-anchor="middle">2</text>
+<text x="293" y="417" font-size="16" fill="#142e47" font-weight="400" text-anchor="middle">3</text>
+<text x="362" y="417" font-size="16" fill="#142e47" font-weight="400" text-anchor="middle">4</text>
+<text x="431" y="417" font-size="16" fill="#142e47" font-weight="400" text-anchor="middle">5</text>
+<text x="500" y="417" font-size="16" fill="#142e47" font-weight="400" text-anchor="middle">6</text>
+<text x="569" y="417" font-size="16" fill="#142e47" font-weight="400" text-anchor="middle">7</text>
+<text x="638" y="417" font-size="16" fill="#142e47" font-weight="400" text-anchor="middle">8</text>
+<polyline points="86,120.0 155,129.296 224,136.57 293,142.857 362,152.354 431,162.857 500,168.375 569,176.476 638,187.508" fill="none" stroke="#924523" stroke-width="3.5" stroke-dasharray="7 4"/>
+<circle cx="86" cy="120.0" r="4" fill="#924523"/>
+<circle cx="155" cy="129.296" r="4" fill="#924523"/>
+<circle cx="224" cy="136.57" r="4" fill="#924523"/>
+<circle cx="293" cy="142.857" r="4" fill="#924523"/>
+<circle cx="362" cy="152.354" r="4" fill="#924523"/>
+<circle cx="431" cy="162.857" r="4" fill="#924523"/>
+<circle cx="500" cy="168.375" r="4" fill="#924523"/>
+<circle cx="569" cy="176.476" r="4" fill="#924523"/>
+<circle cx="638" cy="187.508" r="4" fill="#924523"/>
+<path d="M638 187.508 L666 159" fill="none" stroke="#924523"/>
+<text x="676" y="164" font-size="18" fill="#924523" font-weight="700" text-anchor="start">Empty speed</text>
+<text x="676" y="187" font-size="17" fill="#924523" font-weight="400" text-anchor="start">0.375 cycles</text>
+<polyline points="86,120.0 155,142.713 224,166.619 293,174.438 362,181.194 431,185.903 500,189.13 569,192.84 638,196.349" fill="none" stroke="#7055a0" stroke-width="3.5" stroke-dasharray="2 5"/>
+<circle cx="86" cy="120.0" r="4" fill="#7055a0"/>
+<circle cx="155" cy="142.713" r="4" fill="#7055a0"/>
+<circle cx="224" cy="166.619" r="4" fill="#7055a0"/>
+<circle cx="293" cy="174.438" r="4" fill="#7055a0"/>
+<circle cx="362" cy="181.194" r="4" fill="#7055a0"/>
+<circle cx="431" cy="185.903" r="4" fill="#7055a0"/>
+<circle cx="500" cy="189.13" r="4" fill="#7055a0"/>
+<circle cx="569" cy="192.84" r="4" fill="#7055a0"/>
+<circle cx="638" cy="196.349" r="4" fill="#7055a0"/>
+<path d="M638 196.349 L666 217" fill="none" stroke="#7055a0"/>
+<text x="676" y="222" font-size="18" fill="#7055a0" font-weight="700" text-anchor="start">Full speed</text>
+<text x="676" y="245" font-size="17" fill="#7055a0" font-weight="400" text-anchor="start">0.359 cycles</text>
+<polyline points="86,120.0 155,308.872 224,346.826 293,352.15 362,355.817 431,355.173 500,354.196 569,355.817 638,356.603" fill="none" stroke="#006e63" stroke-width="3.5" stroke-dasharray="none"/>
+<circle cx="86" cy="120.0" r="4" fill="#006e63"/>
+<circle cx="155" cy="308.872" r="4" fill="#006e63"/>
+<circle cx="224" cy="346.826" r="4" fill="#006e63"/>
+<circle cx="293" cy="352.15" r="4" fill="#006e63"/>
+<circle cx="362" cy="355.817" r="4" fill="#006e63"/>
+<circle cx="431" cy="355.173" r="4" fill="#006e63"/>
+<circle cx="500" cy="354.196" r="4" fill="#006e63"/>
+<circle cx="569" cy="355.817" r="4" fill="#006e63"/>
+<circle cx="638" cy="356.603" r="4" fill="#006e63"/>
+<path d="M638 356.603 L666 343" fill="none" stroke="#006e63"/>
+<text x="676" y="348" font-size="18" fill="#006e63" font-weight="700" text-anchor="start">Exchange</text>
+<text x="676" y="371" font-size="17" fill="#006e63" font-weight="400" text-anchor="start">0.062 cycles</text>
+<text x="360" y="454" font-size="18" fill="#142e47" font-weight="700" text-anchor="middle">Time since the setback</text>
+<text x="38" y="482" font-size="15" fill="#486073" font-weight="400" text-anchor="start">2,786 matched trials   •   Two circulating units   •   Mean one-way travel time 0.40</text>
+</g></svg>
