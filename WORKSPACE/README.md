@@ -308,3 +308,5 @@ Work in progress, to be sorted into the results docs, open notes and record.
 - `unclocked_supply/` tests [what a current supply can reveal without a stored arrival history](unclocked_supply/UNCLOCKED_SUPPLY.md). Includes a probability bound for a simplified hub, relative timing by pulse exchanges, fractional collection and finite returning carriers. Existing rules, grades and falsifiers unchanged.
 
 - `cycle_recognition/` tests [whether a former partner can leave a trace in cycle progress](cycle_recognition/CYCLE_RECOGNITION.md). Includes the effect of waiting, delivery competition without a reader, whole local refills and circulation with phase noise. Existing rules, grades and falsifiers unchanged.
+
+- `living_exchange/` tests [whether the same circulating supply can keep two particles going](living_exchange/LIVING_EXCHANGE.md). Includes real renewal costs, immediate returns versus a unit staying until renewal, finite neighbouring supplies and a trace after independent renewal. Existing rules, grades and falsifiers unchanged.

@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="856" height="430" viewBox="0 0 856 430" role="img" aria-labelledby="t d">
+<title id="t">Six renewals use up the free supply while one unit keeps moving</title>
+<desc id="d">The first two rows show contacts at A and B. Each renewal reduces the free amount at one place by a quarter of a unit. Following the sixth renewal both clocks stop. The one moving unit continues to cross.</desc>
+<rect width="856" height="430" fill="#f7f6f1"/>
+<g font-family="system-ui, sans-serif" fill="#153449">
+<text x="26" y="37" font-size="26" font-weight="690" fill="#153449" text-anchor="start">Both clocks stop while one unit keeps moving</text>
+<text x="26" y="66" font-size="16" font-weight="450" fill="#153449" text-anchor="start">Each filled circle is a renewal. Each hollow circle is a return without renewal.</text>
+<text x="30" y="120" font-size="16" font-weight="600" fill="#153449" text-anchor="start">Contact at A</text>
+<line x1="157" y1="115" x2="804" y2="115" stroke="#a6b3b9"/>
+<text x="30" y="170" font-size="16" font-weight="600" fill="#153449" text-anchor="start">Contact at B</text>
+<line x1="157" y1="165" x2="804" y2="165" stroke="#a6b3b9"/>
+<line x1="186.4" x2="186.4" y1="123" y2="333" stroke="#116860" stroke-dasharray="3,5" opacity=".48"/>
+<circle cx="186.4" cy="115" r="7" stroke="#116860" stroke-width="2.2" fill="#116860"/>
+<circle cx="215.8" cy="165" r="7" stroke="#a44c26" stroke-width="2.2" fill="#f7f6f1"/>
+<circle cx="245.2" cy="115" r="7" stroke="#116860" stroke-width="2.2" fill="#f7f6f1"/>
+<line x1="274.6" x2="274.6" y1="173" y2="333" stroke="#a44c26" stroke-dasharray="3,5" opacity=".48"/>
+<circle cx="274.6" cy="165" r="7" stroke="#a44c26" stroke-width="2.2" fill="#a44c26"/>
+<circle cx="304.0" cy="115" r="7" stroke="#116860" stroke-width="2.2" fill="#f7f6f1"/>
+<circle cx="333.4" cy="165" r="7" stroke="#a44c26" stroke-width="2.2" fill="#f7f6f1"/>
+<line x1="362.8" x2="362.8" y1="123" y2="333" stroke="#116860" stroke-dasharray="3,5" opacity=".48"/>
+<circle cx="362.8" cy="115" r="7" stroke="#116860" stroke-width="2.2" fill="#116860"/>
+<circle cx="392.2" cy="165" r="7" stroke="#a44c26" stroke-width="2.2" fill="#f7f6f1"/>
+<circle cx="421.6" cy="115" r="7" stroke="#116860" stroke-width="2.2" fill="#f7f6f1"/>
+<line x1="451.0" x2="451.0" y1="173" y2="333" stroke="#a44c26" stroke-dasharray="3,5" opacity=".48"/>
+<circle cx="451.0" cy="165" r="7" stroke="#a44c26" stroke-width="2.2" fill="#a44c26"/>
+<circle cx="480.4" cy="115" r="7" stroke="#116860" stroke-width="2.2" fill="#f7f6f1"/>
+<circle cx="509.8" cy="165" r="7" stroke="#a44c26" stroke-width="2.2" fill="#f7f6f1"/>
+<circle cx="539.2" cy="115" r="7" stroke="#116860" stroke-width="2.2" fill="#f7f6f1"/>
+<circle cx="568.6" cy="165" r="7" stroke="#a44c26" stroke-width="2.2" fill="#f7f6f1"/>
+<line x1="598.0" x2="598.0" y1="123" y2="333" stroke="#116860" stroke-dasharray="3,5" opacity=".48"/>
+<circle cx="598.0" cy="115" r="7" stroke="#116860" stroke-width="2.2" fill="#116860"/>
+<circle cx="627.4" cy="165" r="7" stroke="#a44c26" stroke-width="2.2" fill="#f7f6f1"/>
+<circle cx="656.8" cy="115" r="7" stroke="#116860" stroke-width="2.2" fill="#f7f6f1"/>
+<line x1="686.2" x2="686.2" y1="173" y2="333" stroke="#a44c26" stroke-dasharray="3,5" opacity=".48"/>
+<circle cx="686.2" cy="165" r="7" stroke="#a44c26" stroke-width="2.2" fill="#a44c26"/>
+<circle cx="715.6" cy="115" r="7" stroke="#116860" stroke-width="2.2" fill="#f7f6f1"/>
+<circle cx="745.0" cy="165" r="7" stroke="#a44c26" stroke-width="2.2" fill="#f7f6f1"/>
+<circle cx="774.4" cy="115" r="7" stroke="#116860" stroke-width="2.2" fill="#f7f6f1"/>
+<circle cx="803.8" cy="165" r="7" stroke="#a44c26" stroke-width="2.2" fill="#f7f6f1"/>
+<text x="30" y="215" font-size="16" font-weight="600" fill="#153449" text-anchor="start">Free supply</text>
+<text x="135" y="338.0" font-size="13" font-weight="450" fill="#193948" text-anchor="end">0</text>
+<line x1="157" x2="804" y1="333.0" y2="333.0" stroke="#d3dbd8"/>
+<text x="135" y="308.0" font-size="13" font-weight="450" fill="#193948" text-anchor="end">0.25</text>
+<line x1="157" x2="804" y1="303.0" y2="303.0" stroke="#d3dbd8"/>
+<text x="135" y="278.0" font-size="13" font-weight="450" fill="#193948" text-anchor="end">0.5</text>
+<line x1="157" x2="804" y1="273.0" y2="273.0" stroke="#d3dbd8"/>
+<text x="135" y="248.0" font-size="13" font-weight="450" fill="#193948" text-anchor="end">0.75</text>
+<line x1="157" x2="804" y1="243.0" y2="243.0" stroke="#d3dbd8"/>
+<path d="M157 243.0 H186.4 V273.0 H215.8 V273.0 H245.2 V273.0 H274.6 V273.0 H304.0 V273.0 H333.4 V273.0 H362.8 V303.0 H392.2 V303.0 H421.6 V303.0 H451.0 V303.0 H480.4 V303.0 H509.8 V303.0 H539.2 V303.0 H568.6 V303.0 H598.0 V333.0 H627.4 V333.0 H656.8 V333.0 H686.2 V333.0 H715.6 V333.0 H745.0 V333.0 H774.4 V333.0 H803.8 V333.0" fill="none" stroke="#116860" stroke-width="3.5" />
+<path d="M157 243.0 H186.4 V243.0 H215.8 V243.0 H245.2 V243.0 H274.6 V273.0 H304.0 V273.0 H333.4 V273.0 H362.8 V273.0 H392.2 V273.0 H421.6 V273.0 H451.0 V303.0 H480.4 V303.0 H509.8 V303.0 H539.2 V303.0 H568.6 V303.0 H598.0 V303.0 H627.4 V303.0 H656.8 V303.0 H686.2 V333.0 H715.6 V333.0 H745.0 V333.0 H774.4 V333.0 H803.8 V333.0" fill="none" stroke="#a44c26" stroke-width="3.5" stroke-dasharray="6,4"/>
+<text x="30" y="363" font-size="14" font-weight="450" fill="#153449" text-anchor="start">Model time</text>
+<text x="157.0" y="363" font-size="14" font-weight="450" fill="#193948" text-anchor="middle">0</text>
+<text x="274.6" y="363" font-size="14" font-weight="450" fill="#193948" text-anchor="middle">1.2</text>
+<text x="392.2" y="363" font-size="14" font-weight="450" fill="#193948" text-anchor="middle">2.4</text>
+<text x="509.8" y="363" font-size="14" font-weight="450" fill="#193948" text-anchor="middle">3.6</text>
+<text x="627.4" y="363" font-size="14" font-weight="450" fill="#193948" text-anchor="middle">4.8</text>
+<text x="686.2" y="363" font-size="14" font-weight="450" fill="#193948" text-anchor="middle">5.4</text>
+<text x="803.8" y="363" font-size="14" font-weight="450" fill="#193948" text-anchor="middle">6.6</text>
+<text x="30" y="404" font-size="15" font-weight="650" fill="#116860" text-anchor="start">A   solid</text>
+<text x="145" y="404" font-size="15" font-weight="650" fill="#a44c26" text-anchor="start">B   dashed</text>
+<text x="270" y="404" font-size="16" font-weight="600" fill="#153449" text-anchor="start">After 5.4, both places have zero free supply.</text>
+</g></svg>
