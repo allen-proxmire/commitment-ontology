@@ -296,3 +296,5 @@ Work in progress, to be sorted into the results docs, open notes and record.
 - `start_trace/` asks [what a particle can learn from the way possibility comes back](start_trace/START_TRACE.md). Tests starting supply and first-neighbour identity, competing refill traffic, a two-position memory, slow clocks and alternative energy laws. Existing rules, grades and falsifiers unchanged.
 
 - `paid_switch/` asks [whether a relationship can pay for its own memory](paid_switch/PAID_SWITCH.md). Tests local construction and fuel costs, clearing inherited balances, timing feedback, longer clock runs and the effect of energy exchange on delivery. Existing rules, grades and falsifiers unchanged.
+
+- `open_lane/` tests [when a relationship can make a fresh start](open_lane/OPEN_LANE.md). Includes competing handovers, local detection of new starts, effects on who participates, clock capacity and the energy and timing of repeated delivery checks. Existing rules, grades and falsifiers unchanged.

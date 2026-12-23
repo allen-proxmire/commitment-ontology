@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="968" height="494" viewBox="0 0 968 494" role="img">
+<title>More pairs compete, leaving B less time to clear old information</title>
+<rect width="968" height="494" fill="#f7f9fb"/>
+<text x="26" y="39" font-family="DejaVu Sans, sans-serif" font-size="25" fill="#17364b" font-weight="700" text-anchor="start">Crowded handovers leave less time to clear an old clue</text>
+<text x="26" y="70" font-family="DejaVu Sans, sans-serif" font-size="16" fill="#17364b" font-weight="400" text-anchor="start">B keeps its fuel and clock as new pairs compete for access. Each setting covers 2,048 handovers.</text>
+<text x="26" y="117" font-family="DejaVu Sans, sans-serif" font-size="18" fill="#17364b" font-weight="700" text-anchor="start">Handovers with no break</text>
+<text x="26" y="142" font-family="DejaVu Sans, sans-serif" font-size="14" fill="#4d6271" font-weight="400" text-anchor="start">Share starting immediately</text>
+<text x="420" y="117" font-family="DejaVu Sans, sans-serif" font-size="18" fill="#17364b" font-weight="700" text-anchor="start">Can B identify the new starting supply?</text>
+<path d="M389 101 L389 453" stroke="#ccd8df" stroke-width="1"/>
+<circle cx="428" cy="144" r="5" fill="#006658"/>
+<text x="440" y="149" font-family="DejaVu Sans, sans-serif" font-size="14" fill="#006658" font-weight="600" text-anchor="start">Spend unpaired fuel</text>
+<circle cx="638" cy="144" r="5" fill="#a33d14"/>
+<text x="650" y="149" font-family="DejaVu Sans, sans-serif" font-size="14" fill="#a33d14" font-weight="600" text-anchor="start">Drain each beat</text>
+<circle cx="805" cy="144" r="5" fill="#566189"/>
+<text x="817" y="149" font-family="DejaVu Sans, sans-serif" font-size="14" fill="#566189" font-weight="600" text-anchor="start">Keep all fuel</text>
+<path d="M482 394.0 L926 394.0" stroke="#ccd8df" stroke-width="1"/>
+<text x="469" y="399.0" font-family="DejaVu Sans, sans-serif" font-size="14" fill="#4d6271" font-weight="400" text-anchor="end">50%</text>
+<path d="M482 344.1 L926 344.1" stroke="#ccd8df" stroke-width="1"/>
+<text x="469" y="349.1" font-family="DejaVu Sans, sans-serif" font-size="14" fill="#4d6271" font-weight="400" text-anchor="end">60%</text>
+<path d="M482 294.2 L926 294.2" stroke="#ccd8df" stroke-width="1"/>
+<text x="469" y="299.2" font-family="DejaVu Sans, sans-serif" font-size="14" fill="#4d6271" font-weight="400" text-anchor="end">70%</text>
+<path d="M482 244.3 L926 244.3" stroke="#ccd8df" stroke-width="1"/>
+<text x="469" y="249.3" font-family="DejaVu Sans, sans-serif" font-size="14" fill="#4d6271" font-weight="400" text-anchor="end">80%</text>
+<path d="M482 194.4 L926 194.4" stroke="#ccd8df" stroke-width="1"/>
+<text x="469" y="199.4" font-family="DejaVu Sans, sans-serif" font-size="14" fill="#4d6271" font-weight="400" text-anchor="end">90%</text>
+<text x="27" y="198" font-family="DejaVu Sans, sans-serif" font-size="15" fill="#17364b" font-weight="600" text-anchor="start">1 pair</text>
+<rect x="97" y="182" width="24.69" height="22" rx="3" fill="#366489"/>
+<text x="130.69" y="199" font-family="DejaVu Sans, sans-serif" font-size="15" fill="#17364b" font-weight="600" text-anchor="start">11.4%</text>
+<text x="503" y="419" font-family="DejaVu Sans, sans-serif" font-size="15" fill="#17364b" font-weight="600" text-anchor="middle">1</text>
+<circle cx="503" cy="177.0" r="5" fill="#006658"/>
+<text x="503" y="165.0" font-family="DejaVu Sans, sans-serif" font-size="15" fill="#006658" font-weight="700" text-anchor="middle">93.5%</text>
+<circle cx="503" cy="244.7" r="5" fill="#a33d14"/>
+<circle cx="503" cy="336.9" r="5" fill="#566189"/>
+<text x="27" y="259" font-family="DejaVu Sans, sans-serif" font-size="15" fill="#17364b" font-weight="600" text-anchor="start">2 pairs</text>
+<rect x="97" y="243" width="63.04" height="22" rx="3" fill="#366489"/>
+<text x="169.04" y="260" font-family="DejaVu Sans, sans-serif" font-size="15" fill="#17364b" font-weight="600" text-anchor="start">29.1%</text>
+<text x="634" y="419" font-family="DejaVu Sans, sans-serif" font-size="15" fill="#17364b" font-weight="600" text-anchor="middle">2</text>
+<path d="M503 177.0 L634 207.1" stroke="#006658" stroke-width="3"/>
+<circle cx="634" cy="207.1" r="5" fill="#006658"/>
+<text x="634" y="195.1" font-family="DejaVu Sans, sans-serif" font-size="15" fill="#006658" font-weight="700" text-anchor="middle">87.5%</text>
+<path d="M503 244.7 L634 290.9" stroke="#a33d14" stroke-width="3"/>
+<circle cx="634" cy="290.9" r="5" fill="#a33d14"/>
+<path d="M503 336.9 L634 340.5" stroke="#566189" stroke-width="3"/>
+<circle cx="634" cy="340.5" r="5" fill="#566189"/>
+<text x="27" y="320" font-family="DejaVu Sans, sans-serif" font-size="15" fill="#17364b" font-weight="600" text-anchor="start">4 pairs</text>
+<rect x="97" y="304" width="127.89" height="22" rx="3" fill="#366489"/>
+<text x="233.89" y="321" font-family="DejaVu Sans, sans-serif" font-size="15" fill="#17364b" font-weight="600" text-anchor="start">58.9%</text>
+<text x="765" y="419" font-family="DejaVu Sans, sans-serif" font-size="15" fill="#17364b" font-weight="600" text-anchor="middle">4</text>
+<path d="M634 207.1 L765 256.6" stroke="#006658" stroke-width="3"/>
+<circle cx="765" cy="256.6" r="5" fill="#006658"/>
+<text x="765" y="244.60000000000002" font-family="DejaVu Sans, sans-serif" font-size="15" fill="#006658" font-weight="700" text-anchor="middle">77.5%</text>
+<path d="M634 290.9 L765 333.6" stroke="#a33d14" stroke-width="3"/>
+<circle cx="765" cy="333.6" r="5" fill="#a33d14"/>
+<path d="M634 340.5 L765 337.5" stroke="#566189" stroke-width="3"/>
+<circle cx="765" cy="337.5" r="5" fill="#566189"/>
+<text x="27" y="381" font-family="DejaVu Sans, sans-serif" font-size="15" fill="#17364b" font-weight="600" text-anchor="start">8 pairs</text>
+<rect x="97" y="365" width="204.18" height="22" rx="3" fill="#366489"/>
+<text x="310.18" y="382" font-family="DejaVu Sans, sans-serif" font-size="15" fill="#17364b" font-weight="600" text-anchor="start">94.1%</text>
+<text x="896" y="419" font-family="DejaVu Sans, sans-serif" font-size="15" fill="#17364b" font-weight="600" text-anchor="middle">8</text>
+<path d="M765 256.6 L896 322.9" stroke="#006658" stroke-width="3"/>
+<circle cx="896" cy="322.9" r="5" fill="#006658"/>
+<text x="896" y="310.9" font-family="DejaVu Sans, sans-serif" font-size="15" fill="#006658" font-weight="700" text-anchor="middle">64.2%</text>
+<path d="M765 333.6 L896 338.9" stroke="#a33d14" stroke-width="3"/>
+<circle cx="896" cy="338.9" r="5" fill="#a33d14"/>
+<path d="M765 337.5 L896 336.6" stroke="#566189" stroke-width="3"/>
+<circle cx="896" cy="336.6" r="5" fill="#566189"/>
+<text x="691" y="446" font-family="DejaVu Sans, sans-serif" font-size="15" fill="#17364b" font-weight="700" text-anchor="middle">Competing pairs</text>
+<text x="26" y="476" font-family="DejaVu Sans, sans-serif" font-size="14" fill="#4d6271" font-weight="400" text-anchor="start">The spending rules here apply only between relationships. The observer knows when each relationship ends.</text>
+</svg>
