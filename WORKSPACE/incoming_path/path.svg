@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="548" viewBox="0 0 900 548" role="img" aria-labelledby="name desc">
+<title id="name">Can the second departure respond to the first?</title>
+<desc id="desc">The two departures are 0.020 time units apart. Extending the occupied stretch from 0.015 to 0.030 raises the fraction showing repeated visits from both neighbours from zero to 75.6 percent.</desc>
+<rect width="900" height="548" fill="white"/><g font-family="DejaVu Sans,sans-serif">
+<text x="38" y="47" font-size="28" fill="#102d43" font-weight="700" text-anchor="start">Can the second departure respond to the first?</text>
+<text x="38" y="82" font-size="18" fill="#102d43" font-weight="400" text-anchor="start">Two units leave 0.020 time units apart. The first takes the upper path.</text>
+<text x="40" y="129" font-size="19" fill="#a84221" font-weight="700" text-anchor="start">First unit has cleared the entrance</text>
+<path d="M83 198 L151 175 H395 M83 198 L151 221 H395" stroke="#94a9b4" fill="none" stroke-width="4"/>
+<path d="M151 175 h96.0" stroke="#a84221" stroke-opacity=".23" stroke-width="23"/>
+<path d="M151 221 h96.0" stroke="#a84221" stroke-opacity=".23" stroke-width="23"/>
+<circle cx="83" cy="198" r="19" fill="#102d43"/><circle cx="279" cy="175" r="12" fill="#a84221"/>
+<text x="83" y="204" font-size="16" fill="white" font-weight="700" text-anchor="middle">2</text>
+<text x="279" y="180" font-size="14" fill="white" font-weight="700" text-anchor="middle">1</text>
+<text x="40" y="268" font-size="17" fill="#102d43" font-weight="400" text-anchor="start">Occupied for 0.015 time units</text>
+<text x="460" y="156" font-size="16" fill="#102d43" font-weight="400" text-anchor="start">Repeated visits from both sides</text>
+<rect x="460" y="165" width="300" height="17" fill="#e4ebef"/><rect x="460" y="165" width="0.0" height="17" fill="#a84221"/>
+<text x="775" y="180" font-size="17" fill="#a84221" font-weight="700" text-anchor="start">0.00%</text>
+<text x="460" y="218" font-size="16" fill="#102d43" font-weight="400" text-anchor="start">Timing recovered after a shift</text>
+<rect x="460" y="227" width="300" height="17" fill="#e4ebef"/><rect x="460" y="227" width="74.4" height="17" fill="#a84221"/>
+<text x="775" y="242" font-size="17" fill="#a84221" font-weight="700" text-anchor="start">24.80%</text>
+<text x="40" y="305" font-size="19" fill="#00695c" font-weight="700" text-anchor="start">First unit still occupies the entrance</text>
+<path d="M83 374 L151 351 H395 M83 374 L151 397 H395" stroke="#94a9b4" fill="none" stroke-width="4"/>
+<path d="M151 351 h192.0" stroke="#00695c" stroke-opacity=".23" stroke-width="23"/>
+<path d="M151 397 h192.0" stroke="#00695c" stroke-opacity=".23" stroke-width="23"/>
+<circle cx="83" cy="374" r="19" fill="#102d43"/><circle cx="279" cy="351" r="12" fill="#00695c"/>
+<text x="83" y="380" font-size="16" fill="white" font-weight="700" text-anchor="middle">2</text>
+<text x="279" y="356" font-size="14" fill="white" font-weight="700" text-anchor="middle">1</text>
+<text x="40" y="444" font-size="17" fill="#102d43" font-weight="400" text-anchor="start">Occupied for 0.030 time units</text>
+<text x="460" y="332" font-size="16" fill="#102d43" font-weight="400" text-anchor="start">Repeated visits from both sides</text>
+<rect x="460" y="341" width="300" height="17" fill="#e4ebef"/><rect x="460" y="341" width="226.79999999999998" height="17" fill="#00695c"/>
+<text x="775" y="356" font-size="17" fill="#00695c" font-weight="700" text-anchor="start">75.60%</text>
+<text x="460" y="394" font-size="16" fill="#102d43" font-weight="400" text-anchor="start">Timing recovered after a shift</text>
+<rect x="460" y="403" width="300" height="17" fill="#e4ebef"/><rect x="460" y="403" width="168.45" height="17" fill="#00695c"/>
+<text x="775" y="418" font-size="17" fill="#00695c" font-weight="700" text-anchor="start">56.15%</text>
+<path d="M40 470 H855" stroke="#bacbd0"/>
+<text x="40" y="502" font-size="18" fill="#102d43" font-weight="700" text-anchor="start">In the first case either path is equally likely. In the second the lower path wins.</text>
+<text x="40" y="530" font-size="16" fill="#102d43" font-weight="400" text-anchor="start">2,000 matched starts per condition   •   Five sites   •   Mean travel time 0.40</text>
+</g></svg>

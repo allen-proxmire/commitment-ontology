@@ -334,3 +334,5 @@ Work in progress, to be sorted into the results docs, open notes and record.
 - `chain_recovery/` derives [how a timing change spreads through five clocks](chain_recovery/CHAIN.md). Compares shared and separate places, predicts relative recovery during orderly exchange, varies the clock law and tests redistribution timed by local traffic. Existing rules, grades and falsifiers unchanged.
 
 - `three_way/` tests [what changes when a third particle arrives](three_way/THREE.md). Derives the extra time afforded by declining a second visitor, follows late recoveries and distinguishes timing traces from recorded amounts. Existing rules, grades and falsifiers unchanged.
+
+- `incoming_path/` tests [what moving possibility can tell the next particle](incoming_path/PATH.md). Compares incoming and outgoing traffic, tests local detection of missed commitments and measures how a later visitor can read a third particle’s record. Existing rules, grades and falsifiers unchanged.
