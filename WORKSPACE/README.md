@@ -324,3 +324,5 @@ Work in progress, to be sorted into the results docs, open notes and record.
 - `refill_clock/` tests [what a particle can read from its own renewal](refill_clock/REFILL.md). Swapped waiting times separate changes in traffic from clock alignment. Includes refill memory, equal circulating budgets and withdrawals that mimic renewal. Existing rules, grades and falsifiers unchanged.
 
 - `refill_action/` tests [acting at refill while the timing clue is available](refill_action/ACTION.md). Tracks whether B still holds C's previous offer, varies the next flight time, and compares individual and group outcomes, circulating budgets and delayed recognition. Existing rules, grades and falsifiers unchanged.
+
+- `first_offer/` tests [how an earlier offer can prepare the next opening](first_offer/FIRST_OFFER.md) with all six mobile units accounted for. Includes a matched replay, group renewal comparisons, local redistribution and recognition with variable delays. Existing rules, grades and falsifiers unchanged.

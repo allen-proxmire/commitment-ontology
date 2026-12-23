@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="506" viewBox="0 0 960 506" role="img">
+<title>One exchange, replayed three ways</title>
+<desc>Only in the ordinary run has B released the first offer before the follow-up arrives. With immediate reflection, A takes the place. Without faster progress the first offer is still there.</desc>
+<rect width="960" height="506" fill="#fafbf8"/>
+<g font-family="DejaVu Sans, sans-serif" fill="#152f3b">
+<text x="26.00" y="41" font-weight="700" font-size="26" text-anchor="start" fill="#152f3b">Who is B holding when the second offer arrives?</text>
+<text x="26.00" y="73" font-weight="400" font-size="16" text-anchor="start" fill="#152f3b">One midpoint run, replayed with the same arrival times. Time starts when C sends its first offer.</text>
+<text x="242.00" y="119" font-weight="600" font-size="16" text-anchor="middle" fill="#152f3b">First arrives</text>
+<text x="242.00" y="142" font-weight="400" font-size="15" text-anchor="middle" fill="#152f3b">0.474</text>
+<path d="M242.00 152 L242.00 412" stroke="#9aaab1" stroke-width="1"/>
+<text x="407.01" y="119" font-weight="600" font-size="16" text-anchor="middle" fill="#152f3b">A arrives</text>
+<text x="407.01" y="142" font-weight="400" font-size="15" text-anchor="middle" fill="#152f3b">0.645</text>
+<path d="M407.01 152 L407.01 412" stroke="#9aaab1" stroke-width="1"/>
+<text x="794.00" y="119" font-weight="600" font-size="16" text-anchor="middle" fill="#152f3b">Second arrives</text>
+<text x="794.00" y="142" font-weight="400" font-size="15" text-anchor="middle" fill="#152f3b">1.046</text>
+<path d="M794.00 152 L794.00 412" stroke="#9aaab1" stroke-width="1"/>
+<text x="26.00" y="142" font-weight="600" font-size="17" text-anchor="start" fill="#152f3b">B’s response</text>
+<text x="26.00" y="209" font-weight="600" font-size="17" text-anchor="start" fill="#152f3b">Hold as usual</text>
+<path d="M242.00 204 L794.00 204" stroke="#d7e1de" stroke-width="40"/>
+<path d="M242.00 204 L763.76 204" stroke="#116c68" stroke-width="40"/>
+<text x="502.88" y="210" font-weight="600" font-size="16" text-anchor="middle" fill="#fff">C’s first offer</text>
+<text x="818.00" y="210" font-weight="700" font-size="17" text-anchor="start" fill="#116c68">Accepts</text>
+<text x="26.00" y="295" font-weight="600" font-size="17" text-anchor="start" fill="#152f3b">Send straight back</text>
+<path d="M242.00 290 L794.00 290" stroke="#d7e1de" stroke-width="40"/>
+<path d="M407.01 290 L794.00 290" stroke="#874327" stroke-width="40"/>
+<text x="600.51" y="296" font-weight="600" font-size="16" text-anchor="middle" fill="#fff">A’s unit</text>
+<text x="818.00" y="296" font-weight="700" font-size="17" text-anchor="start" fill="#874327">Declines</text>
+<text x="26.00" y="381" font-weight="600" font-size="17" text-anchor="start" fill="#152f3b">Hold, no speed gain</text>
+<path d="M242.00 376 L794.00 376" stroke="#d7e1de" stroke-width="40"/>
+<path d="M242.00 376 L794.00 376" stroke="#116c68" stroke-width="40"/>
+<text x="518.00" y="382" font-weight="600" font-size="16" text-anchor="middle" fill="#fff">C’s first offer</text>
+<text x="818.00" y="382" font-weight="700" font-size="17" text-anchor="start" fill="#874327">Declines</text>
+<text x="759.76" y="174" font-weight="600" font-size="15" text-anchor="end" fill="#116c68">Renews at 1.015</text>
+<path d="M763.76 177 L763.76 229" stroke="#116c68" stroke-width="2"/>
+<path d="M26.00 428 L934.00 428" stroke="#b9c8c8" stroke-width="1"/>
+<text x="26.00" y="458" font-weight="400" font-size="16" text-anchor="start" fill="#152f3b">Pale sections show when B has room. C sends the follow-up at 0.585 in every replay.</text>
+<text x="26.00" y="484" font-weight="600" font-size="16" text-anchor="start" fill="#152f3b">In the first row, B opens just 0.031 time units before that offer arrives.</text>
+</g></svg>
