@@ -314,3 +314,5 @@ Work in progress, to be sorted into the results docs, open notes and record.
 - `equal_feeds/` tests [whether identical units can keep a relationship going](equal_feeds/EQUAL_FEEDS.md). Includes a local decision using cycle progress, a third party's arrival count, redistribution among eight working sites and repeated encounters. Existing rules, grades and falsifiers unchanged.
 
 - `emergent_rhythm/` tests [whether two particles can find a rhythm of their own](emergent_rhythm/RHYTHM.md). Includes independent histories, timing a third particle’s offer from passing supply, scarcity and the limits of coordination in a six-site ring. Existing rules, grades and falsifiers unchanged.
+
+- `learning_returns/` tests [what a particle can learn from what comes back](learning_returns/LEARNING.md). Includes the full cost of practice, a physical stop on the route, two neighbours sharing a renewal, and replacement or loss of a neighbour. Existing rules, grades and falsifiers unchanged.
