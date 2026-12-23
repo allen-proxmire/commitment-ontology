@@ -332,3 +332,5 @@ Work in progress, to be sorted into the results docs, open notes and record.
 - `exchange_rhythm/` tests [whether exchange brings clocks back into rhythm](exchange_rhythm/RHYTHM.md). Derives the timing of crossing units and compares return times, reserve protection and local redistribution. Existing rules, grades and falsifiers unchanged.
 
 - `chain_recovery/` derives [how a timing change spreads through five clocks](chain_recovery/CHAIN.md). Compares shared and separate places, predicts relative recovery during orderly exchange, varies the clock law and tests redistribution timed by local traffic. Existing rules, grades and falsifiers unchanged.
+
+- `three_way/` tests [what changes when a third particle arrives](three_way/THREE.md). Derives the extra time afforded by declining a second visitor, follows late recoveries and distinguishes timing traces from recorded amounts. Existing rules, grades and falsifiers unchanged.
