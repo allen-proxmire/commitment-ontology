@@ -1,0 +1,204 @@
+layout 0 seed 65314000 paired 80000 30000
+wait 0 room 0.42750 wrap 0.26850 modal_hit 0.15443
+recover fill 0.15443 fill_local 0.15513 x 0.15443 local 0.15350 fine 0.14790
+early fill 0.502229 0.0000036
+early fill_local 0.509070 0.0007389
+early gap 0.596260 0.0338130
+now x 0.501170 -0.0000108
+now stock 0.505897 0.0004909
+now local 0.504151 -0.0000928
+now fine 0.505880 -0.0018799
+now fill 0.501304 -0.0000012
+now remember 0.563769 0.0150686
+now counted 0.609777 0.0587969
+now reset 0.536688 0.0070502
+now random 0.504793 0.0000419
+now zero 0.532076 0.0055429
+now original 0.504143 0.0000210
+now uniform 0.499345 -0.0000361
+wait 1 room 0.29867 wrap 0.09940 modal_hit 0.13087
+recover fill 0.90060 fill_local 0.90197 x 0.14607 local 0.14150 fine 0.14477
+early fill 0.673724 0.0972870
+early fill_local 0.673753 0.1001994
+early gap 0.681847 0.1031115
+now x 0.649923 0.0766758
+now stock 0.528967 0.0023927
+now local 0.654116 0.0803592
+now fine 0.656849 0.0814949
+now fill 0.601996 0.0301257
+now remember 0.736811 0.1892549
+now counted 0.755429 0.2293843
+now reset 0.649923 0.0766758
+now random 0.501139 -0.0000236
+now zero 0.636025 0.0695779
+now original 0.514491 0.0007081
+now uniform 0.501749 0.0000023
+wait_minus_send_x 0.148753 0.003820
+wait_minus_send_zero 0.103949 0.003648
+wait_minus_send_original 0.010348 0.004044
+wait_minus_send_uniform 0.002405 0.004249
+0_zero_minus_original 0.027933 0.003803
+0_reset_minus_x 0.035518 0.003740
+0_x_minus_random -0.003623 0.004077
+0_counted_minus_local 0.105626 0.003979
+1_zero_minus_original 0.121534 0.004291
+1_reset_minus_x 0.000000 0.000000
+1_x_minus_random 0.148784 0.004239
+1_counted_minus_local 0.101313 0.002958
+interaction 0.093601 0.005545
+layout 0 seed 67721000 paired 80000 30000
+wait 0 room 0.43343 wrap 0.26833 modal_hit 0.15423
+recover fill 0.15423 fill_local 0.15410 x 0.15423 local 0.15317 fine 0.14367
+early fill 0.502570 0.0000233
+early fill_local 0.510324 0.0000701
+early gap 0.597839 0.0353274
+now x 0.502397 -0.0000014
+now stock 0.503489 0.0003105
+now local 0.504958 -0.0002087
+now fine 0.497869 -0.0025966
+now fill 0.497585 -0.0000961
+now remember 0.562584 0.0159713
+now counted 0.617919 0.0685115
+now reset 0.540119 0.0078278
+now random 0.500430 -0.0000475
+now zero 0.533933 0.0061203
+now original 0.498664 -0.0000739
+now uniform 0.500427 -0.0000791
+wait 1 room 0.29887 wrap 0.10140 modal_hit 0.12883
+recover fill 0.89860 fill_local 0.90017 x 0.14440 local 0.14197 fine 0.14210
+early fill 0.668943 0.0952035
+early fill_local 0.669044 0.0988733
+early gap 0.681823 0.1033852
+now x 0.645254 0.0729529
+now stock 0.534780 0.0032892
+now local 0.650129 0.0769930
+now fine 0.656294 0.0803342
+now fill 0.602873 0.0299867
+now remember 0.733504 0.1863237
+now counted 0.753985 0.2287281
+now reset 0.645254 0.0729529
+now random 0.493156 -0.0000999
+now zero 0.634181 0.0665356
+now original 0.515585 0.0006044
+now uniform 0.497403 -0.0000833
+wait_minus_send_x 0.142857 0.003797
+wait_minus_send_zero 0.100249 0.003643
+wait_minus_send_original 0.016921 0.004078
+wait_minus_send_uniform -0.003024 0.004217
+0_zero_minus_original 0.035269 0.003756
+0_reset_minus_x 0.037723 0.003704
+0_x_minus_random 0.001967 0.004046
+0_counted_minus_local 0.112961 0.003976
+1_zero_minus_original 0.118596 0.004303
+1_reset_minus_x 0.000000 0.000000
+1_x_minus_random 0.152097 0.004259
+1_counted_minus_local 0.103856 0.002946
+interaction 0.083327 0.005603
+shuffle 0 65314000 80000 30000 room 0.29797
+shuffled x 0.501039 -0.0002317
+shuffled zero 0.631854 0.0653551
+shuffle 0 67721000 80000 30000 room 0.29627
+shuffled x 0.500707 -0.0001817
+shuffled zero 0.635904 0.0714358
+layout 2 seed 65314000 paired 79999 29998
+wait 0 room 0.29315 wrap 0.17661 modal_hit 0.22031
+recover fill 0.22031 fill_local 0.22028 x 0.22031 local 0.21941 fine 0.21665
+early fill 0.499622 -0.0001420
+early fill_local 0.509895 -0.0003577
+early gap 0.557230 0.0130548
+now x 0.508595 0.0000926
+now stock 0.518211 0.0014346
+now local 0.510090 0.0005275
+now fine 0.505473 -0.0022926
+now fill 0.500028 -0.0000626
+now remember 0.505986 -0.0000965
+now counted 0.565834 0.0135735
+now reset 0.515625 0.0009561
+now random 0.498235 -0.0000758
+now zero 0.517586 0.0010775
+now original 0.500334 0.0000349
+now uniform 0.500051 -0.0000785
+wait 1 room 0.33536 wrap 0.10107 modal_hit 0.21908
+recover fill 0.89893 fill_local 0.89889 x 0.23928 local 0.23795 fine 0.24348
+early fill 0.596629 0.0336883
+early fill_local 0.598044 0.0341911
+early gap 0.607332 0.0474632
+now x 0.529698 0.0024682
+now stock 0.514404 0.0010494
+now local 0.529458 0.0035279
+now fine 0.530478 0.0018127
+now fill 0.576832 0.0228444
+now remember 0.595178 0.0320042
+now counted 0.619214 0.0468315
+now reset 0.529698 0.0024682
+now random 0.498833 -0.0001219
+now zero 0.528832 0.0023241
+now original 0.502891 0.0001244
+now uniform 0.500778 -0.0001026
+wait_minus_send_x 0.021103 0.004616
+wait_minus_send_zero 0.011247 0.004429
+wait_minus_send_original 0.002557 0.004269
+wait_minus_send_uniform 0.000727 0.004234
+0_zero_minus_original 0.017252 0.004348
+0_reset_minus_x 0.007030 0.004023
+0_x_minus_random 0.010361 0.004489
+0_counted_minus_local 0.055744 0.004495
+1_zero_minus_original 0.025941 0.004220
+1_reset_minus_x 0.000000 0.000000
+1_x_minus_random 0.030865 0.004259
+1_counted_minus_local 0.089755 0.003871
+interaction 0.008689 0.006199
+layout 2 seed 67721000 paired 79999 29998
+wait 0 room 0.29195 wrap 0.17775 modal_hit 0.21808
+recover fill 0.21808 fill_local 0.21851 x 0.21808 local 0.21815 fine 0.21495
+early fill 0.501521 -0.0000729
+early fill_local 0.506976 -0.0000130
+early gap 0.557074 0.0132695
+now x 0.502755 -0.0000119
+now stock 0.516419 0.0010670
+now local 0.509960 0.0003490
+now fine 0.499830 -0.0027237
+now fill 0.494863 -0.0000943
+now remember 0.513082 0.0005062
+now counted 0.562097 0.0123820
+now reset 0.512828 0.0008197
+now random 0.499469 -0.0001810
+now zero 0.518285 0.0009322
+now original 0.498540 -0.0001058
+now uniform 0.496857 -0.0000788
+wait 1 room 0.34166 wrap 0.10064 modal_hit 0.22315
+recover fill 0.89936 fill_local 0.89946 x 0.23732 local 0.23622 fine 0.24638
+early fill 0.599286 0.0341935
+early fill_local 0.599285 0.0346146
+early gap 0.608571 0.0467291
+now x 0.527803 0.0022131
+now stock 0.516938 0.0010772
+now local 0.523414 0.0028683
+now fine 0.523782 0.0003909
+now fill 0.574917 0.0225146
+now remember 0.597506 0.0319879
+now counted 0.618039 0.0475022
+now reset 0.527803 0.0022131
+now random 0.504980 0.0000372
+now zero 0.523632 0.0016629
+now original 0.504161 0.0001455
+now uniform 0.503104 -0.0000123
+wait_minus_send_x 0.025048 0.004569
+wait_minus_send_zero 0.005347 0.004388
+wait_minus_send_original 0.005621 0.004276
+wait_minus_send_uniform 0.006247 0.004232
+0_zero_minus_original 0.019745 0.004365
+0_reset_minus_x 0.010073 0.004111
+0_x_minus_random 0.003286 0.004483
+0_counted_minus_local 0.052136 0.004459
+1_zero_minus_original 0.019471 0.004203
+1_reset_minus_x 0.000000 0.000000
+1_x_minus_random 0.022823 0.004287
+1_counted_minus_local 0.094625 0.003881
+interaction -0.000274 0.006175
+shuffle 2 65314000 80000 30000 room 0.33743
+shuffled x 0.493775 -0.0001758
+shuffled zero 0.526595 0.0017097
+shuffle 2 67721000 80000 30000 room 0.33743
+shuffled x 0.498137 -0.0002193
+shuffled zero 0.524787 0.0018921

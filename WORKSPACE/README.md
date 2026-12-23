@@ -320,3 +320,5 @@ Work in progress, to be sorted into the results docs, open notes and record.
 - `local_timing/` tests [what a particle can do with its current supply and cycle](local_timing/LOCAL_TIMING.md). Includes a common route without a dedicated return, causal timing checks, local supply loops and independently timed departures. Existing rules, grades and falsifiers unchanged.
 
 - `supply_information/` measures [what a particle's condition can reveal about its neighbour](supply_information/SUPPLY.md). Includes predictive information from supply, cycle progress and refill timing, changing travel distances, working replacements and release triggered by a local stock decrease. Existing rules, grades and falsifiers unchanged.
+
+- `refill_clock/` tests [what a particle can read from its own renewal](refill_clock/REFILL.md). Swapped waiting times separate changes in traffic from clock alignment. Includes refill memory, equal circulating budgets and withdrawals that mimic renewal. Existing rules, grades and falsifiers unchanged.

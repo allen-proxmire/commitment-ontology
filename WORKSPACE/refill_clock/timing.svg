@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="466" viewBox="0 0 920 466" role="img">
+<title>Reading B’s opening at C’s second decision</title>
+<desc>With a fixed midpoint, shuffling delays across runs takes the real clock down to chance. A standardized clock started at dispatch still reaches 63 percent.</desc>
+<rect width="920" height="466" fill="#f8faf9"/>
+<g font-family="DejaVu Sans, sans-serif" fill="#153540">
+<text x="28" y="40" font-size="26" font-weight="700" fill="#153540" text-anchor="start">Can C’s clock tell whether B has room?</text>
+<text x="28" y="69" font-size="17" font-weight="400" fill="#153540" text-anchor="start">Balanced accuracy at the second decision. Guessing scores 50%.</text>
+<text x="279" y="115" font-size="18" font-weight="700" fill="#153540" text-anchor="start">Fixed midpoint</text>
+<text x="279" y="145" font-size="14" font-weight="400" fill="#476271" text-anchor="middle">50%</text>
+<path d="M279 155 L279 385" stroke="#93a5ad" stroke-width="1"/>
+<text x="354" y="145" font-size="14" font-weight="400" fill="#476271" text-anchor="middle">55%</text>
+<path d="M354 155 L354 385" stroke="#dce5e6" stroke-width="1"/>
+<text x="429" y="145" font-size="14" font-weight="400" fill="#476271" text-anchor="middle">60%</text>
+<path d="M429 155 L429 385" stroke="#dce5e6" stroke-width="1"/>
+<text x="504" y="145" font-size="14" font-weight="400" fill="#476271" text-anchor="middle">65%</text>
+<path d="M504 155 L504 385" stroke="#dce5e6" stroke-width="1"/>
+<text x="28" y="194" font-size="18" font-weight="600" fill="#153540" text-anchor="start">Send immediately</text>
+<path d="M279 178 L281.6752499999999 178" stroke="#086a64" stroke-width="10"/>
+<circle cx="281.6752499999999" cy="178" r="5" fill="#086a64"/>
+<text x="292.6752499999999" y="183" font-size="15" font-weight="600" fill="#086a64" text-anchor="start">50.2%</text>
+<path d="M279 203 L328.50674999999995 203" stroke="#a64317" stroke-width="10"/>
+<circle cx="328.50674999999995" cy="203" r="5" fill="#a64317"/>
+<text x="339.50674999999995" y="208" font-size="15" font-weight="600" fill="#a64317" text-anchor="start">53.3%</text>
+<text x="28" y="276" font-size="18" font-weight="600" fill="#153540" text-anchor="start">Swap waiting times</text>
+<path d="M279 260 L280.30949999999996 260" stroke="#086a64" stroke-width="10"/>
+<circle cx="280.30949999999996" cy="260" r="5" fill="#086a64"/>
+<text x="291.30949999999996" y="265" font-size="15" font-weight="600" fill="#086a64" text-anchor="start">50.1%</text>
+<path d="M279 285 L479.81850000000003 285" stroke="#a64317" stroke-width="10"/>
+<circle cx="479.81850000000003" cy="285" r="5" fill="#a64317"/>
+<text x="490.81850000000003" y="290" font-size="15" font-weight="600" fill="#a64317" text-anchor="start">63.4%</text>
+<text x="28" y="358" font-size="18" font-weight="600" fill="#153540" text-anchor="start">Wait for renewal</text>
+<path d="M279 342 L500.38274999999993 342" stroke="#086a64" stroke-width="10"/>
+<circle cx="500.38274999999993" cy="342" r="5" fill="#086a64"/>
+<text x="511.38274999999993" y="347" font-size="15" font-weight="600" fill="#086a64" text-anchor="start">64.8%</text>
+<path d="M279 367 L481.6545 367" stroke="#a64317" stroke-width="10"/>
+<circle cx="481.6545" cy="367" r="5" fill="#a64317"/>
+<text x="492.6545" y="372" font-size="15" font-weight="600" fill="#a64317" text-anchor="start">63.5%</text>
+<text x="605" y="115" font-size="18" font-weight="700" fill="#153540" text-anchor="start">Changing distances</text>
+<text x="605" y="145" font-size="14" font-weight="400" fill="#476271" text-anchor="middle">50%</text>
+<path d="M605 155 L605 385" stroke="#93a5ad" stroke-width="1"/>
+<text x="680" y="145" font-size="14" font-weight="400" fill="#476271" text-anchor="middle">55%</text>
+<path d="M680 155 L680 385" stroke="#dce5e6" stroke-width="1"/>
+<text x="755" y="145" font-size="14" font-weight="400" fill="#476271" text-anchor="middle">60%</text>
+<path d="M755 155 L755 385" stroke="#dce5e6" stroke-width="1"/>
+<text x="830" y="145" font-size="14" font-weight="400" fill="#476271" text-anchor="middle">65%</text>
+<path d="M830 155 L830 385" stroke="#dce5e6" stroke-width="1"/>
+<path d="M605 178 L613.5124999999999 178" stroke="#086a64" stroke-width="10"/>
+<circle cx="613.5124999999999" cy="178" r="5" fill="#086a64"/>
+<text x="624.5124999999999" y="183" font-size="15" font-weight="600" fill="#086a64" text-anchor="start">50.6%</text>
+<path d="M605 203 L631.90325 203" stroke="#a64317" stroke-width="10"/>
+<circle cx="631.90325" cy="203" r="5" fill="#a64317"/>
+<text x="642.90325" y="208" font-size="15" font-weight="600" fill="#a64317" text-anchor="start">51.8%</text>
+<path d="M605 260 L598.9340000000001 260" stroke="#086a64" stroke-width="10"/>
+<circle cx="598.9340000000001" cy="260" r="5" fill="#086a64"/>
+<text x="609.9340000000001" y="265" font-size="15" font-weight="600" fill="#086a64" text-anchor="start">49.6%</text>
+<path d="M605 285 L643.5365 285" stroke="#a64317" stroke-width="10"/>
+<circle cx="643.5365" cy="285" r="5" fill="#a64317"/>
+<text x="654.5365" y="290" font-size="15" font-weight="600" fill="#a64317" text-anchor="start">52.6%</text>
+<path d="M605 342 L648.12575 342" stroke="#086a64" stroke-width="10"/>
+<circle cx="648.12575" cy="342" r="5" fill="#086a64"/>
+<text x="659.12575" y="347" font-size="15" font-weight="600" fill="#086a64" text-anchor="start">52.9%</text>
+<path d="M605 367 L644.348 367" stroke="#a64317" stroke-width="10"/>
+<circle cx="644.348" cy="367" r="5" fill="#a64317"/>
+<text x="655.348" y="372" font-size="15" font-weight="600" fill="#a64317" text-anchor="start">52.6%</text>
+<path d="M28 402 L892 402" stroke="#bccdce" stroke-width="1"/>
+<path d="M32 433 L55 433" stroke="#086a64" stroke-width="10"/>
+<text x="68" y="439" font-size="17" font-weight="400" fill="#153540" text-anchor="start">C’s actual clock</text>
+<path d="M305 433 L328 433" stroke="#a64317" stroke-width="10"/>
+<text x="341" y="439" font-size="17" font-weight="400" fill="#153540" text-anchor="start">Standardized test clock started at dispatch</text>
+</g></svg>
