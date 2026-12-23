@@ -1,0 +1,9 @@
+seed 115820001 parts 520 progress 0.224244648 speed_factor 1.022118513 alpha 0.439850734
+first_contact 0.474053082 competitor 0.645150258 actual_release 1.015049593 second 1.046403378 alternate_release 1.090306811
+early_loss 0.171097176 width 0.075257219 horizon 1.238376825
+time 0.559601670 held 0 reversed 1
+time 0.830099925 held 0 reversed 0
+time 1.015049693 held 1 reversed 0
+time 1.046403378 held 1 reversed 0
+time 1.090306711 held 1 reversed 0
+time 1.090306911 held 1 reversed 1
