@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 535" width="920" height="535" role="img">
+<title>When does B accept an offer sent at refill?</title>
+<desc>At the fixed midpoint, last-quarter refills lead to 48.5 percent acceptance for the usual trip, versus 5.7 percent for half the time and 15.8 percent for double.</desc>
+<rect width="920" height="535" fill="#fafbf9"/>
+<g font-family="DejaVu Sans, sans-serif" fill="#102f3c">
+<text x="30" y="44" font-weight="700" text-anchor="start" font-size="27" fill="#123541">When does B accept an offer sent at refill?</text>
+<text x="30" y="76" font-weight="400" text-anchor="start" font-size="17" fill="#123541">Fixed midpoint  ·  First refill in 30,000 runs  ·  Share of attempts accepted</text>
+<text x="30" y="130" font-weight="700" text-anchor="start" font-size="18" fill="#123541">Travel time</text>
+<text x="548" y="113" font-weight="600" text-anchor="middle" font-size="17" fill="#123541">C’s progress when the refill arrives</text>
+<text x="297" y="146" font-weight="500" text-anchor="middle" font-size="16" fill="#123541">First quarter</text>
+<text x="464" y="146" font-weight="500" text-anchor="middle" font-size="16" fill="#123541">Second quarter</text>
+<text x="631" y="146" font-weight="500" text-anchor="middle" font-size="16" fill="#123541">Third quarter</text>
+<text x="798" y="146" font-weight="500" text-anchor="middle" font-size="16" fill="#123541">Last quarter</text>
+<text x="30" y="195" font-weight="400" text-anchor="start" font-size="18" fill="#123541">5% of usual</text>
+<rect x="217" y="161" width="160" height="51" rx="5" fill="rgb(53, 120, 120)"/>
+<text x="297" y="195" font-weight="700" text-anchor="middle" font-size="21" fill="#ffffff">47.0%</text>
+<rect x="384" y="161" width="160" height="51" rx="5" fill="rgb(25, 101, 101)"/>
+<text x="464" y="195" font-weight="700" text-anchor="middle" font-size="21" fill="#ffffff">54.3%</text>
+<rect x="551" y="161" width="160" height="51" rx="5" fill="rgb(182, 208, 208)"/>
+<text x="631" y="195" font-weight="700" text-anchor="middle" font-size="21" fill="#0b2931">13.5%</text>
+<rect x="718" y="161" width="160" height="51" rx="5" fill="rgb(191, 214, 214)"/>
+<text x="798" y="195" font-weight="700" text-anchor="middle" font-size="21" fill="#0b2931">11.2%</text>
+<text x="30" y="252" font-weight="400" text-anchor="start" font-size="18" fill="#123541">Half</text>
+<rect x="217" y="218" width="160" height="51" rx="5" fill="rgb(96, 149, 149)"/>
+<text x="297" y="252" font-weight="700" text-anchor="middle" font-size="21" fill="#ffffff">35.9%</text>
+<rect x="384" y="218" width="160" height="51" rx="5" fill="rgb(195, 216, 216)"/>
+<text x="464" y="252" font-weight="700" text-anchor="middle" font-size="21" fill="#0b2931">10.2%</text>
+<rect x="551" y="218" width="160" height="51" rx="5" fill="rgb(216, 231, 231)"/>
+<text x="631" y="252" font-weight="700" text-anchor="middle" font-size="21" fill="#0b2931">4.8%</text>
+<rect x="718" y="218" width="160" height="51" rx="5" fill="rgb(212, 228, 228)"/>
+<text x="798" y="252" font-weight="700" text-anchor="middle" font-size="21" fill="#0b2931">5.7%</text>
+<text x="30" y="309" font-weight="700" text-anchor="start" font-size="18" fill="#123541">Usual</text>
+<rect x="217" y="275" width="160" height="51" rx="5" fill="rgb(139, 178, 178)"/>
+<text x="297" y="309" font-weight="700" text-anchor="middle" font-size="21" fill="#0b2931">24.8%</text>
+<rect x="384" y="275" width="160" height="51" rx="5" fill="rgb(183, 208, 208)"/>
+<text x="464" y="309" font-weight="700" text-anchor="middle" font-size="21" fill="#0b2931">13.3%</text>
+<rect x="551" y="275" width="160" height="51" rx="5" fill="rgb(126, 169, 169)"/>
+<text x="631" y="309" font-weight="700" text-anchor="middle" font-size="21" fill="#0b2931">28.1%</text>
+<rect x="718" y="275" width="160" height="51" rx="5" fill="rgb(47, 116, 116)"/>
+<text x="798" y="309" font-weight="700" text-anchor="middle" font-size="21" fill="#ffffff">48.5%</text>
+<text x="30" y="366" font-weight="400" text-anchor="start" font-size="18" fill="#123541">One and a half</text>
+<rect x="217" y="332" width="160" height="51" rx="5" fill="rgb(100, 152, 152)"/>
+<text x="297" y="366" font-weight="700" text-anchor="middle" font-size="21" fill="#ffffff">34.8%</text>
+<rect x="384" y="332" width="160" height="51" rx="5" fill="rgb(39, 111, 111)"/>
+<text x="464" y="366" font-weight="700" text-anchor="middle" font-size="21" fill="#ffffff">50.6%</text>
+<rect x="551" y="332" width="160" height="51" rx="5" fill="rgb(8, 89, 89)"/>
+<text x="631" y="366" font-weight="700" text-anchor="middle" font-size="21" fill="#ffffff">58.8%</text>
+<rect x="718" y="332" width="160" height="51" rx="5" fill="rgb(78, 137, 137)"/>
+<text x="798" y="366" font-weight="700" text-anchor="middle" font-size="21" fill="#ffffff">40.4%</text>
+<text x="30" y="423" font-weight="400" text-anchor="start" font-size="18" fill="#123541">Double</text>
+<rect x="217" y="389" width="160" height="51" rx="5" fill="rgb(78, 137, 137)"/>
+<text x="297" y="423" font-weight="700" text-anchor="middle" font-size="21" fill="#ffffff">40.5%</text>
+<rect x="384" y="389" width="160" height="51" rx="5" fill="rgb(44, 114, 114)"/>
+<text x="464" y="423" font-weight="700" text-anchor="middle" font-size="21" fill="#ffffff">49.4%</text>
+<rect x="551" y="389" width="160" height="51" rx="5" fill="rgb(129, 172, 172)"/>
+<text x="631" y="423" font-weight="700" text-anchor="middle" font-size="21" fill="#0b2931">27.1%</text>
+<rect x="718" y="389" width="160" height="51" rx="5" fill="rgb(173, 202, 202)"/>
+<text x="798" y="423" font-weight="700" text-anchor="middle" font-size="21" fill="#0b2931">15.8%</text>
+<text x="30" y="480" font-weight="600" text-anchor="start" font-size="17" fill="#123541">The same 6,013 last-quarter refills were tested at all five travel times.</text>
+<text x="30" y="508" font-weight="400" text-anchor="start" font-size="16" fill="#123541">Only the follow-up flight changed. Every last-quarter offer reached B.</text>
+</g></svg>

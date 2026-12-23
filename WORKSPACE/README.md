@@ -322,3 +322,5 @@ Work in progress, to be sorted into the results docs, open notes and record.
 - `supply_information/` measures [what a particle's condition can reveal about its neighbour](supply_information/SUPPLY.md). Includes predictive information from supply, cycle progress and refill timing, changing travel distances, working replacements and release triggered by a local stock decrease. Existing rules, grades and falsifiers unchanged.
 
 - `refill_clock/` tests [what a particle can read from its own renewal](refill_clock/REFILL.md). Swapped waiting times separate changes in traffic from clock alignment. Includes refill memory, equal circulating budgets and withdrawals that mimic renewal. Existing rules, grades and falsifiers unchanged.
+
+- `refill_action/` tests [acting at refill while the timing clue is available](refill_action/ACTION.md). Tracks whether B still holds C's previous offer, varies the next flight time, and compares individual and group outcomes, circulating budgets and delayed recognition. Existing rules, grades and falsifiers unchanged.
