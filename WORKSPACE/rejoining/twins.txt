@@ -1,0 +1,14 @@
+seed 394
+A clock 17 pool 7 donor 3 route 33
+C clock 102 pool 5 donor 1 route 34
+D clock 72 pool 5 donor 3 route 35
+arrivals 43-D 44-C 46-A 79-C 87-D
+payment 70 old D replacement A offers 1
+payment 110 old C replacement C offers 2
+seed 457
+A clock 17 pool 7 donor 3 route 33
+C clock 60 pool 5 donor 3 route 34
+D clock 113 pool 5 donor 1 route 35
+arrivals 43-D 44-C 46-A 79-D 87-C
+payment 70 old D replacement A offers 1
+payment 110 old C replacement D offers 2
