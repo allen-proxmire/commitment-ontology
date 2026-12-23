@@ -302,3 +302,5 @@ Work in progress, to be sorted into the results docs, open notes and record.
 - `rejoining/` tests [whether a neighbour can lose access and return while still supplied](rejoining/REJOINING.md). Includes a third partner, identical arrival histories with different winners, whole-unit capacity constraints and energy-paid capture without repeated checks. Existing rules, grades and falsifiers unchanged.
 
 - `live_routes/` tests [whether two places can reconnect after their direct link disappears](live_routes/LIVE_ROUTES.md). Includes a former partner versus a stranger, what a paid local comparison can reveal, whole-unit ratio flow and finite receiver outlets. Existing rules, grades and falsifiers unchanged.
+
+- `paired_traces/` tests [whether residual fluctuations help former partners reconnect](paired_traces/PAIRED_TRACES.md). Includes equal traffic, messages on changing routes, timing comparisons before reconnection, fractional returns and repeated use of finite storage. Existing rules, grades and falsifiers unchanged.
