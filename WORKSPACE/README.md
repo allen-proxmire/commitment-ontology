@@ -304,3 +304,5 @@ Work in progress, to be sorted into the results docs, open notes and record.
 - `live_routes/` tests [whether two places can reconnect after their direct link disappears](live_routes/LIVE_ROUTES.md). Includes a former partner versus a stranger, what a paid local comparison can reveal, whole-unit ratio flow and finite receiver outlets. Existing rules, grades and falsifiers unchanged.
 
 - `paired_traces/` tests [whether residual fluctuations help former partners reconnect](paired_traces/PAIRED_TRACES.md). Includes equal traffic, messages on changing routes, timing comparisons before reconnection, fractional returns and repeated use of finite storage. Existing rules, grades and falsifiers unchanged.
+
+- `unclocked_supply/` tests [what a current supply can reveal without a stored arrival history](unclocked_supply/UNCLOCKED_SUPPLY.md). Includes a probability bound for a simplified hub, relative timing by pulse exchanges, fractional collection and finite returning carriers. Existing rules, grades and falsifiers unchanged.

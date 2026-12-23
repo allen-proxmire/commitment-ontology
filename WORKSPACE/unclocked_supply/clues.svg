@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="442" viewBox="0 0 840 442" role="img" aria-labelledby="title desc">
+<title id="title">Which clues survived the delay?</title>
+<desc id="desc">Comparing current amounts alone gave chance level recognition. Stored arrival times and 16 echo exchanges gave about 75 percent accuracy on balanced routes, falling near chance when one direction took longer.</desc>
+<rect width="840" height="442" fill="#f7f6f0"/>
+<g fill="#183443" font-family="system-ui,sans-serif">
+<text x="30" y="42" font-weight="700" font-size="26" text-anchor="start" fill="#183443">Recognizing a former partner after the break</text>
+<text x="30" y="72" font-weight="400" font-size="16" text-anchor="start" fill="#183443">Independent clocks   /   Both candidates had a previous partner</text>
+<path d="M368.0 118V344" stroke="#abb8b7" stroke-width="2" />
+<text x="368.0" y="108" font-weight="550" font-size="13" text-anchor="middle" fill="#183443">50%</text>
+<path d="M458.0 118V344" stroke="#abb8b7" stroke-width="1" />
+<text x="458.0" y="108" font-weight="550" font-size="13" text-anchor="middle" fill="#183443">60%</text>
+<path d="M548.0 118V344" stroke="#abb8b7" stroke-width="1" />
+<text x="548.0" y="108" font-weight="550" font-size="13" text-anchor="middle" fill="#183443">70%</text>
+<path d="M638.0 118V344" stroke="#abb8b7" stroke-width="1" />
+<text x="638.0" y="108" font-weight="550" font-size="13" text-anchor="middle" fill="#183443">80%</text>
+<path d="M728.0 118V344" stroke="#abb8b7" stroke-width="1" />
+<text x="728.0" y="108" font-weight="550" font-size="13" text-anchor="middle" fill="#183443">90%</text>
+<path d="M818.0 118V344" stroke="#abb8b7" stroke-width="1" />
+<text x="818.0" y="108" font-weight="550" font-size="13" text-anchor="middle" fill="#183443">100%</text>
+<text x="368.0" y="367" font-weight="600" font-size="14" text-anchor="middle" fill="#183443">chance</text>
+<text x="30" y="148" font-weight="550" font-size="16" text-anchor="start" fill="#183443">Current amounts only</text>
+<path d="M368.0 143 H366.806" stroke="#196459" stroke-width="5"/><circle cx="366.806" cy="143" r="6" fill="#196459"/>
+<text x="379.8057" y="148" font-weight="650" font-size="15" text-anchor="start" fill="#196459">49.9%</text>
+<text x="30" y="190" font-weight="550" font-size="16" text-anchor="start" fill="#183443">Same test, fresh sample</text>
+<path d="M368.0 185 H369.103" stroke="#196459" stroke-width="5"/><circle cx="369.103" cy="185" r="6" fill="#196459"/>
+<text x="382.1025" y="190" font-weight="650" font-size="15" text-anchor="start" fill="#196459">50.1%</text>
+<text x="30" y="244" font-weight="550" font-size="16" text-anchor="start" fill="#183443">History, 16 balanced echoes</text>
+<path d="M368.0 239 H590.105" stroke="#994223" stroke-width="5"/><circle cx="590.105" cy="239" r="6" fill="#994223"/>
+<text x="603.1047" y="244" font-weight="650" font-size="15" text-anchor="start" fill="#994223">74.7%</text>
+<text x="30" y="286" font-weight="550" font-size="16" text-anchor="start" fill="#183443">History, 16 uneven echoes</text>
+<path d="M368.0 281 H398.060" stroke="#994223" stroke-width="5"/><circle cx="398.060" cy="281" r="6" fill="#994223"/>
+<text x="411.05999999999995" y="286" font-weight="650" font-size="15" text-anchor="start" fill="#994223">53.3%</text>
+<text x="30" y="328" font-weight="550" font-size="16" text-anchor="start" fill="#183443">History, perfect alignment</text>
+<path d="M368.0 323 H658.325" stroke="#994223" stroke-width="5"/><circle cx="658.325" cy="323" r="6" fill="#994223"/>
+<text x="671.3246999999999" y="328" font-weight="650" font-size="15" text-anchor="start" fill="#994223">82.3%</text>
+<text x="30" y="402" font-weight="400" font-size="15" text-anchor="start" fill="#183443">The history tests assume stored event times. Perfect alignment is a reference case.</text>
+<text x="30" y="424" font-weight="400" font-size="15" text-anchor="start" fill="#183443">The supply tests use one reply and no event log. These experiments use different inputs.</text>
+</g></svg>
