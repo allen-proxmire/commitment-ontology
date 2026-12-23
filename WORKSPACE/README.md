@@ -300,3 +300,5 @@ Work in progress, to be sorted into the results docs, open notes and record.
 - `open_lane/` tests [when a relationship can make a fresh start](open_lane/OPEN_LANE.md). Includes competing handovers, local detection of new starts, effects on who participates, clock capacity and the energy and timing of repeated delivery checks. Existing rules, grades and falsifiers unchanged.
 
 - `rejoining/` tests [whether a neighbour can lose access and return while still supplied](rejoining/REJOINING.md). Includes a third partner, identical arrival histories with different winners, whole-unit capacity constraints and energy-paid capture without repeated checks. Existing rules, grades and falsifiers unchanged.
+
+- `live_routes/` tests [whether two places can reconnect after their direct link disappears](live_routes/LIVE_ROUTES.md). Includes a former partner versus a stranger, what a paid local comparison can reveal, whole-unit ratio flow and finite receiver outlets. Existing rules, grades and falsifiers unchanged.
