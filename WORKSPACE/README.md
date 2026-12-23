@@ -330,3 +330,5 @@ Work in progress, to be sorted into the results docs, open notes and record.
 - `opening_window/` derives [when holding the first offer helps the second](opening_window/OPENING.md). Includes an early-loss bound, tests with competing particles, a shared rule across changing routes and combined redistribution and recognition. Existing rules, grades and falsifiers unchanged.
 
 - `exchange_rhythm/` tests [whether exchange brings clocks back into rhythm](exchange_rhythm/RHYTHM.md). Derives the timing of crossing units and compares return times, reserve protection and local redistribution. Existing rules, grades and falsifiers unchanged.
+
+- `chain_recovery/` derives [how a timing change spreads through five clocks](chain_recovery/CHAIN.md). Compares shared and separate places, predicts relative recovery during orderly exchange, varies the clock law and tests redistribution timed by local traffic. Existing rules, grades and falsifiers unchanged.
