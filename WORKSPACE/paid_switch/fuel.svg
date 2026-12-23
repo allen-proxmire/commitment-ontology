@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 930 450" width="930" height="450" role="img">
+<title>Accuracy recovers as the previous supply is spent</title>
+<rect width="930" height="450" fill="#f6f9fa"/>
+<text x="28" y="39" font-family="DejaVu Sans, sans-serif" font-size="26" fill="#193851" font-weight="700" text-anchor="start">Can B make a fresh start?</text>
+<text x="28" y="69" font-family="DejaVu Sans, sans-serif" font-size="16" fill="#193851" font-weight="400" text-anchor="start">B spends one leftover portion per idle cycle. The previous balance ranges from zero to seven.</text>
+<text x="30" y="113" font-family="DejaVu Sans, sans-serif" font-size="16" fill="#00695d" font-weight="700" text-anchor="start">Correct readings of the new starting supply</text>
+<text x="86" y="342.0" font-family="DejaVu Sans, sans-serif" font-size="14" fill="#526875" font-weight="400" text-anchor="end">50%</text>
+<path d="M96 337.0 L635 337.0" stroke="#c6d2d7" stroke-width="1"/>
+<text x="86" y="304.0" font-family="DejaVu Sans, sans-serif" font-size="14" fill="#526875" font-weight="400" text-anchor="end">60%</text>
+<path d="M96 299.0 L635 299.0" stroke="#c6d2d7" stroke-width="1"/>
+<text x="86" y="266.0" font-family="DejaVu Sans, sans-serif" font-size="14" fill="#526875" font-weight="400" text-anchor="end">70%</text>
+<path d="M96 261.0 L635 261.0" stroke="#c6d2d7" stroke-width="1"/>
+<text x="86" y="228.0" font-family="DejaVu Sans, sans-serif" font-size="14" fill="#526875" font-weight="400" text-anchor="end">80%</text>
+<path d="M96 223.0 L635 223.0" stroke="#c6d2d7" stroke-width="1"/>
+<text x="86" y="190.0" font-family="DejaVu Sans, sans-serif" font-size="14" fill="#526875" font-weight="400" text-anchor="end">90%</text>
+<path d="M96 185.0 L635 185.0" stroke="#c6d2d7" stroke-width="1"/>
+<text x="86" y="152.0" font-family="DejaVu Sans, sans-serif" font-size="14" fill="#526875" font-weight="400" text-anchor="end">100%</text>
+<path d="M96 147.0 L635 147.0" stroke="#c6d2d7" stroke-width="1"/>
+<circle cx="104" cy="337.0" r="5" fill="#00695d"/>
+<text x="104" y="366" font-family="DejaVu Sans, sans-serif" font-size="15" fill="#193851" font-weight="400" text-anchor="middle">0</text>
+<text x="104" y="324.0" font-family="DejaVu Sans, sans-serif" font-size="15" fill="#00695d" font-weight="700" text-anchor="middle">50.0%</text>
+<path d="M104 337.0 L169 292.1" stroke="#00695d" stroke-width="3"/>
+<circle cx="169" cy="292.1" r="5" fill="#00695d"/>
+<text x="169" y="366" font-family="DejaVu Sans, sans-serif" font-size="15" fill="#193851" font-weight="400" text-anchor="middle">1</text>
+<text x="169" y="279.1" font-family="DejaVu Sans, sans-serif" font-size="15" fill="#00695d" font-weight="700" text-anchor="middle">61.8%</text>
+<path d="M169 292.1 L234 292.1" stroke="#00695d" stroke-width="3"/>
+<circle cx="234" cy="292.1" r="5" fill="#00695d"/>
+<text x="234" y="366" font-family="DejaVu Sans, sans-serif" font-size="15" fill="#193851" font-weight="400" text-anchor="middle">2</text>
+<path d="M234 292.1 L299 247.2" stroke="#00695d" stroke-width="3"/>
+<circle cx="299" cy="247.2" r="5" fill="#00695d"/>
+<text x="299" y="366" font-family="DejaVu Sans, sans-serif" font-size="15" fill="#193851" font-weight="400" text-anchor="middle">3</text>
+<text x="299" y="234.2" font-family="DejaVu Sans, sans-serif" font-size="15" fill="#00695d" font-weight="700" text-anchor="middle">73.6%</text>
+<path d="M299 247.2 L364 247.2" stroke="#00695d" stroke-width="3"/>
+<circle cx="364" cy="247.2" r="5" fill="#00695d"/>
+<text x="364" y="366" font-family="DejaVu Sans, sans-serif" font-size="15" fill="#193851" font-weight="400" text-anchor="middle">4</text>
+<path d="M364 247.2 L429 202.29" stroke="#00695d" stroke-width="3"/>
+<circle cx="429" cy="202.29" r="5" fill="#00695d"/>
+<text x="429" y="366" font-family="DejaVu Sans, sans-serif" font-size="15" fill="#193851" font-weight="400" text-anchor="middle">5</text>
+<text x="429" y="189.29" font-family="DejaVu Sans, sans-serif" font-size="15" fill="#00695d" font-weight="700" text-anchor="middle">85.4%</text>
+<path d="M429 202.29 L494 202.29" stroke="#00695d" stroke-width="3"/>
+<circle cx="494" cy="202.29" r="5" fill="#00695d"/>
+<text x="494" y="366" font-family="DejaVu Sans, sans-serif" font-size="15" fill="#193851" font-weight="400" text-anchor="middle">6</text>
+<path d="M494 202.29 L559 157.39" stroke="#00695d" stroke-width="3"/>
+<circle cx="559" cy="157.39" r="5" fill="#00695d"/>
+<text x="559" y="366" font-family="DejaVu Sans, sans-serif" font-size="15" fill="#193851" font-weight="400" text-anchor="middle">7</text>
+<text x="559" y="144.39" font-family="DejaVu Sans, sans-serif" font-size="15" fill="#00695d" font-weight="700" text-anchor="middle">97.3%</text>
+<path d="M559 157.39 L624 157.39" stroke="#00695d" stroke-width="3"/>
+<circle cx="624" cy="157.39" r="5" fill="#00695d"/>
+<text x="624" y="366" font-family="DejaVu Sans, sans-serif" font-size="15" fill="#193851" font-weight="400" text-anchor="middle">8</text>
+<text x="362" y="398" font-family="DejaVu Sans, sans-serif" font-size="15" fill="#193851" font-weight="700" text-anchor="middle">Idle cycles before the next relationship</text>
+<path d="M661 103 L661 389" stroke="#cad6dc" stroke-width="1"/>
+<text x="685" y="136" font-family="DejaVu Sans, sans-serif" font-size="17" fill="#193851" font-weight="700" text-anchor="start">After seven cycles</text>
+<text x="685" y="171" font-family="DejaVu Sans, sans-serif" font-size="15" fill="#526875" font-weight="400" text-anchor="start">Every store is empty.</text>
+<text x="685" y="194" font-family="DejaVu Sans, sans-serif" font-size="15" fill="#526875" font-weight="400" text-anchor="start">B has spent an average</text>
+<text x="685" y="217" font-family="DejaVu Sans, sans-serif" font-size="15" fill="#526875" font-weight="400" text-anchor="start">of 0.4375 units clearing</text>
+<text x="685" y="240" font-family="DejaVu Sans, sans-serif" font-size="15" fill="#526875" font-weight="400" text-anchor="start">the old balance.</text>
+<text x="685" y="288" font-family="DejaVu Sans, sans-serif" font-size="16" fill="#A24114" font-weight="700" text-anchor="start">Why the flat steps?</text>
+<text x="685" y="316" font-family="DejaVu Sans, sans-serif" font-size="15" fill="#526875" font-weight="400" text-anchor="start">An extra cycle flips some</text>
+<text x="685" y="339" font-family="DejaVu Sans, sans-serif" font-size="15" fill="#526875" font-weight="400" text-anchor="start">correct readings as well</text>
+<text x="685" y="362" font-family="DejaVu Sans, sans-serif" font-size="15" fill="#526875" font-weight="400" text-anchor="start">as some incorrect ones.</text>
+<text x="28" y="433" font-family="DejaVu Sans, sans-serif" font-size="14" fill="#526875" font-weight="400" text-anchor="start">Each point uses 4,096 simulated starts. Scores cover deliveries 33 through 80 with eight portions per refill.</text>
+</svg>
