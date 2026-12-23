@@ -1,5 +1,0 @@
-case, W, lapse, spatial scalar, orthonormal Ricci eigenvalues, max |N Ric - Hess N|
-flat 1.0 0.9 0.0 [0. 0. 0.] 0.2
-shortcut 1.105170918 0.904837418 -0.016374615 [-0.16374615  0.07368577  0.07368577] 0.018096748
-scalar-flat 1.1025 0.904761905 0.0 [-0.14924308  0.07462154  0.07462154] 2.7755576e-17
-two-center midpoint 1.1025 0.904761905 0.0 residual diagonal [ 0.0090703  -0.00453515 -0.00453515]

@@ -1,8 +1,0 @@
-first line of A 80 optimal discrimination 0.815956223747386
-first line of A 160 optimal discrimination 0.81591435546241
-first line of A 320 optimal discrimination 0.8159435657329491
-first line of A 480 optimal discrimination 0.8159460031593165
-first line of B 80 optimal discrimination 0.7912017812023824
-first line of B 160 optimal discrimination 0.791378481974052
-first line of B 320 optimal discrimination 0.7914004633559577
-first line of B 480 optimal discrimination 0.7914030448236025

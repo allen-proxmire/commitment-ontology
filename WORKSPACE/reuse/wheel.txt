@@ -1,3 +1,0 @@
-initial words, link and clocks plus previous reading and date, including wheel 256 1 256
-paired bits, wheel turns, last beat, permanent units, final comparison memory 1024 128 69666 2049 2
-individual signals, wheel turns, last beat, permanent units, final comparison memory 1024 128 34850 1025 2

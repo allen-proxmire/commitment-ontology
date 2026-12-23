@@ -4,7 +4,7 @@ Results only. Grades are in [`TECHNICAL_APPENDIX.md`](../TECHNICAL_APPENDIX.md);
 
 ## The addition
 
-To the terms and rules of [`SPACE_AND_GRAVITY.md`](SPACE_AND_GRAVITY.md), one statement: **commitments happen at a rate.** Matter has a phase, where it is in its cycle, and a particle carries it between its commitments. On a resolved one-rate trajectory, one nominal renewal interval corresponds to one radian of phase advance in magnitude, not a whole 2π turn (C4, C5, C10; relativistic continuum). The unresolved branches keep their own phases and share one count.
+To the terms and rules of [`SPACE_AND_GRAVITY.md`](SPACE_AND_GRAVITY.md), one statement: **commitments happen at a rate.** Matter has a phase, where it is in its cycle, and a particle carries it between its commitments.
 
 ## One particle
 

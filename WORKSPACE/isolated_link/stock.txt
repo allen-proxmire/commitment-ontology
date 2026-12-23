@@ -1,8 +1,0 @@
-frequency, mean net, mean abs current, mean x*j, mean x*P1, peak j
-0.25 0.0 0.238732403 0.0 0.803847577 0.375
-1.0 0.0 0.954929612 0.0 0.803847577 1.5
-4.0 0.0 3.819718447 0.0 0.803847577 6.0
-instantaneous jumps, x times conditional P1, half activity at 2-1 0.34657359027997264 0.34657359027997264
-free budget incl 1 protected, maximum paired paid returns at delta=.01 and two renewals each 1 0
-free budget incl 1 protected, maximum paired paid returns at delta=.01 and two renewals each 2 50
-free budget incl 1 protected, maximum paired paid returns at delta=.01 and two renewals each 6 250

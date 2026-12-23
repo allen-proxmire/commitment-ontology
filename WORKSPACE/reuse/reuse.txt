@@ -1,9 +1,0 @@
-constant return path, payments per clock, final beat, initial and final free+cargo+reserve, record 1024 33792 1026.0 2.0 1024
-after 1000 further beats State(a=2, b=3, donor=3, xa=61, xb=60, turn=0, cargo=0, refill=0, reserve=0, ca=1024, cb=1024)
-word, sender payments, arrivals, receiver payments, immediate at arrival, residuals 0 [1, 35, 70] [33, 67, 102] [34, 68, 102] [0, 0, 1] [2, 4, 2]
-word, sender payments, arrivals, receiver payments, immediate at arrival, residuals 1 [1, 36, 69] [33, 68, 101] [34, 68, 102] [0, 1, 0] [2, 0, 2]
-word, sender payments, arrivals, receiver payments, immediate at arrival, residuals 0101 [1, 35, 70, 104, 137, 171, 206, 240, 273] [33, 67, 102, 136, 169, 203, 238, 272, 305] [34, 68, 102, 136, 170, 204, 238, 272, 306] [0, 0, 1, 1, 0, 0, 1, 1, 0] [2, 4, 2, 0, 2, 4, 2, 0, 2]
-word, sender payments, arrivals, receiver payments, immediate at arrival, residuals 1001 [1, 36, 69, 103, 138, 171, 206, 240, 273] [33, 68, 101, 135, 170, 203, 238, 272, 305] [34, 68, 102, 136, 170, 204, 238, 272, 306] [0, 1, 0, 0, 1, 0, 1, 1, 0] [2, 0, 2, 4, 2, 4, 2, 0, 2]
-8-bit preparations, different immediate traces, distinct terminal states including time 256 256 1 (578, State(a=2, b=3, donor=3, xa=61, xb=2, turn=0, cargo=0, refill=0, reserve=0, ca=17, cb=17))
-1024 paired messages, payments per clock, last beat, record, budget in whole units 2049 69666 2049 2054.0
-different beats for two words differing in first pair only [34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100, 101]

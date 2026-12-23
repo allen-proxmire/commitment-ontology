@@ -1,5 +1,0 @@
-unique total, site ledger, anonymous delay counts, one source, all ordered probes 1 1 1 720 720
-local recorded amounts for six neighbors and old/new 0.21 0.21 0.21 0.21 0.21 0.21 0.16 0.14
-number of histories, minimum binary digits to recover order 720 10
-steps of positive retention before depletion, total-only 10
-six acts: ordered locations, labeled count vectors, unordered count vectors, total 46656 462 11 1

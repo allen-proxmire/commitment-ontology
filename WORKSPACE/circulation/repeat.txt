@@ -1,9 +1,0 @@
-independent beat-by-beat checks 20000
-m, transient, internal period, winner period, winner sequence prefix, mean duration 1 1 4 2 CACA 34.0
-m, transient, internal period, winner period, winner sequence prefix, mean duration 2 2 28 2 ACACACACACACACACACACACACACAC 34.285714285714285
-m, transient, internal period, winner period, winner sequence prefix, mean duration 3 1 28 2 CACACACACACACACACACACACACACA 34.357142857142854
-m, transient, internal period, winner period, winner sequence prefix, mean duration 4 2 60 2 ACACACACACACACACACACACACACACACAC 35.2
-m, transient, internal period, winner period, winner sequence prefix, mean duration 6 4 12 2 CACACACACACA 37.0
-m, transient, internal period, winner period, winner sequence prefix, mean duration 11 1 28 2 CACACACACACACACACACACACACACA 34.357142857142854
-m, transient, internal period, winner period, winner sequence prefix, mean duration 33 1 28 2 CACACACACACACACACACACACACACA 34.357142857142854
-4096 rounds, elapsed beats, reserve draws, units in record, terminal state 140727 4096 4096 State(a=114, c=35, b=0, pool=7, da=3, dc=3, phase=0)

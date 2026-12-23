@@ -1,1 +1,0 @@
-Full-state checks passed: n=1..7, five detunings, seven configurations.

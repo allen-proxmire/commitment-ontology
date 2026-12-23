@@ -1,9 +1,0 @@
-Gram determinant 2.89391235595e-09
-best symmetric probability A wins when waiting 0.7376655069
-skip A P range, gap, 81 vs 82 gap 0.8236660512 0.8927650064 0.0690989552 0.0004982648
-uniform P range, gap, 81 vs 82 gap 0.6745605771 0.681217353 0.0066567759 5.20891e-05
-minimax P range, gap, 81 vs 82 gap 0.6585409262 0.6588280733 0.0002871471 4.5722e-06
-favor A P range, gap, 81 vs 82 gap 0.5754381896 0.6000131768 0.0245749872 0.0001709987
-policies checked 4851
-uniform chance both newcomers paid, range and gap 0.3491211543 0.3624347061 0.0133135518
-one guaranteed newcomer, chance for each 0.5 unused slot probability range [0.1508763792, 0.2000263537]

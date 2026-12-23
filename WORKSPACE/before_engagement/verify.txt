@@ -1,1 +1,0 @@
-32768 words, 1250 labels, all supply states consistent, maximum matrix error < 1e-12

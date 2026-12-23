@@ -1,6 +1,0 @@
-B-L singlet, F, T 1 -1/3 -1/3 -1/3 -1 -1 -1/3 -1/3 1/3 1/3 -1/3 1/3 1/3 1/3 1/3 1
-B-L of X -2/3 -2/3 -2/3 0 0
-neutral pair components 40
-same-charge L prime singlet Majorana pair chi, B-L 10 2
-light 15 chi traces -5 -125
-directions 261 full unit singular values 16, truncated rank 14 of 15

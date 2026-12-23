@@ -1,3 +1,0 @@
-cases 8 best fixed 2 0.62500000 best threshold 4 0.87500000 final 0.87500000 both 0.87500000 mask 37 lags 2 0 0 1 0 0 0
-cases 100352 best fixed 0 0.65467554 best threshold 7 0.68286631 final 0.73782286 both 0.76011440 mask 43 lags 0 0 0 2 1 0 1
-cases 10838016 best fixed 3 0.63472106 best threshold 8 0.65277427 final 0.72624713 both 0.74930845 mask 107 lags 0 2 0 2 1 0 1

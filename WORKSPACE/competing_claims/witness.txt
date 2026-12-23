@@ -1,6 +1,0 @@
-pulses 1 and 12, inputs 135 and 225 degrees
-one-slot probabilities 0.183466101 0.13755148074
-difference, most negative cancellation, both-paid gap floor, at least one newcomer gap floor 0.04591462026 -0.01827526954 0.02763935072 0.01381967536
-coherent conditional effect eigenvalues [0.4943122143, 0.5806475763]
-joint one-newcomer probability span, coherent and dephased 0.0 0.0388346035
-dephased pair gap 0.0388051906

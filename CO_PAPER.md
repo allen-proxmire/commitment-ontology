@@ -99,7 +99,7 @@ Two things move on the network, and they differ:
 - **Renewal (C1).** A particle's commitment engages ħ of adjacent free possibility and releases what it held back to the free stock, less its record. It adds one to its count and repeats while fed. Grade: posited.
 - **Mass is a rate (C4).** Every commitment engages ħ. Mass is the repeat rate, ω₀ = mc²/ħ. Grade: posited.
 - **Record (C3).** Each repeat keeps δħ as record. Record only grows, dR/dt ≥ 0, and it is not possibility. Grade: posited (retention); candidate (the fixed share δħ).
-- **Phase (C5).** A particle carries a phase, where it stands within its cycle. On a resolved one-rate trajectory, in the relativistic continuum, the magnitude of its phase advance is one radian per nominal repeat interval, not one full 2π cycle (C4, C10). Across unresolved branches it has one count and a phase for each branch. Its amplitude carries phase between commitments; the normalization does not assert that every completion advances phase discontinuously. This is the matter sector's one addition. Grade: posited.
+- **Phase (C5).** A particle carries a phase that advances one cycle per repeat: where it stands within its current cycle. This is the matter sector's one addition. Grade: posited.
 - **Engagement (C8).** A commitment may engage a quantum in transit through a channel: a final state with its width Γ. Each possible engager makes contact at the rate its line allows, R_i κ_i(Δ)|a(e_i)|² with R_i = 4|V_i|²/(ħ²Γ_i) at weak coupling and κ_i the line-shape weight; the first contact whose chain reaches N is the engagement. A contact is an engagement when two things hold:
   - its final state is broad against the coupling, |V| < ħΓ/4;
   - the chain it opens reaches N quanta, counted as quanta handed on by the system's own interactions through light (the electromagnetic coupling: free photons, and charges and magnetic moments on each other); strong and weak hand-ons do not count.
@@ -152,7 +152,7 @@ This is a static form. Read in time, the inflow is diffusion, far too slow to se
 
   𝒩 = e^{−U} = 1 − U + U²/2 − …,  g₀₀ = −𝒩² = −(1 − 2U + 2U² − …).
 
-**Routes.** By P6, in the static form, a draw also sets the stretch of the places around it. On a fixed spatial slice the proper length of a route is the sum of its hop lengths. In the static isotropic comparison, each hop has its reference length multiplied by the mean of its endpoint stretches. Ratios of successive stretches multiply to the endpoint ratio. The local stretch at rest is W = P∞/P_free = e^{U} in the weak-field model (posited, given the stretch, candidate). Thus the local spatial metric is
+**Routes.** By P6, in the static form, a draw also sets the stretch of the places around it. A route's length is the product of its places' stretch factors, which at rest give P∞/P_free = e^{U} (posited, given the stretch; candidate):
 
   g_ij = e^{2U} δ_ij = (1 + 2U + …) δ_ij.
 

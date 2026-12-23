@@ -91,7 +91,7 @@ $$H^2=\frac{8\pi G}{3}\rho-\frac{k}{a^2}+\frac{\Lambda c^2}{3}.$$
 
 ## Quantum mechanics
 
-**Waves.** Matter has a phase: where it is in its cycle. For a particle on a resolved path at one rate, a nominal tick corresponds to one radian of phase, not a whole turn. When two routes meet, the only consistent way to combine them is quantum mechanics' rule:
+**Waves.** Matter ticks, so it has a phase: where it is in its cycle. When two routes meet, the only consistent way to combine them is quantum mechanics' rule:
 
 $$p=\left|\sqrt{p_1}\,e^{i\theta_1}+\sqrt{p_2}\,e^{i\theta_2}\right|^2 .$$
 

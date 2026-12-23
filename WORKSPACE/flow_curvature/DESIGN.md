@@ -1,5 +1,0 @@
-# Finite graph check
-
-Exploratory design written before running the finite graph examples. There is no external registration. Use node labels, unit measure and the positive graph Laplacian only for the diagnostic. Take heat scales 0.5, 1, 2, 4, 8, 16. Select the first adjacent pair for which both central logarithmic return slopes (negative twice the log derivative) are within 0.4 of 3, and the RMS fractional change of the eight center-to-probe distances is below 10 percent. Use the later scale. Report no selection if it fails. These tolerances and the target dimension are choices.
-
-Use the origin and eight fixed probes, clipped cubic controls and nested finite irregular clouds. Compare distances to coordinates only after selection, using the first probe for a single length calibration. Report relative RMS on the remaining seven. Report failures and a scale-independent test of shape on all scales. Include a 2D negative control. This tests recovery of a known geometry. It cannot establish dimension or topology from nothing.

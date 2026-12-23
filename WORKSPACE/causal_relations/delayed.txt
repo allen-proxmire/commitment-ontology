@@ -1,3 +1,0 @@
-m, curvature time, latest sample, contrast 8 13 14 -1.434503069e-03
-m, curvature time, latest sample, contrast 9 15 16 -1.275347299e-03
-m, curvature time, latest sample, contrast 10 17 18 +3.813866306e-05

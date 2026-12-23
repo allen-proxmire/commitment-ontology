@@ -1,6 +1,0 @@
-subdivisions, lower, midpoint, upper, min stock via upper 16 0.20905439 0.24838155 0.3389458 1.77690196
-subdivisions, lower, midpoint, upper, min stock via upper 32 0.22590187 0.25055764 0.30120236 1.91622721
-subdivisions, lower, midpoint, upper, min stock via upper 64 0.23677643 0.25164449 0.27959938 2.00083422
-subdivisions, lower, midpoint, upper, min stock via upper 128 0.24347239 0.25218777 0.26746963 2.04996703
-certified upper billionths 32 336606514
-certified upper billionths 64 309183780

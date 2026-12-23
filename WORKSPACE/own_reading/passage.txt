@@ -1,9 +1,0 @@
-preparation, stall probability, optimal later success, remaining contrast, inverse contrast sharp 0 1.0 0.0 1
-preparation, stall probability, optimal later success, remaining contrast, inverse contrast sharp 0.25 0.875 0.0 1
-preparation, stall probability, optimal later success, remaining contrast, inverse contrast sharp 0.5 0.75 0.0 1
-preparation, stall probability, optimal later success, remaining contrast, inverse contrast spread 0 0.9330127 0.5 1
-preparation, stall probability, optimal later success, remaining contrast, inverse contrast spread 0.25 0.8336349 0.5 1
-preparation, stall probability, optimal later success, remaining contrast, inverse contrast spread 0.5 0.75 0.5 1
-preparation, stall probability, optimal later success, remaining contrast, inverse contrast uniform 0 0.5 1.0 1
-preparation, stall probability, optimal later success, remaining contrast, inverse contrast uniform 0.25 0.5 1.0 1
-preparation, stall probability, optimal later success, remaining contrast, inverse contrast uniform 0.5 0.5 1.0 1

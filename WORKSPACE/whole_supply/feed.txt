@@ -1,6 +1,0 @@
-round, reusable units, shuttle crossings, cargo hops, renewals, cargo left 1 300 300 0 2 124
-round, reusable units, shuttle crossings, cargo hops, renewals, cargo left 100 300 30000 757 70 90
-round, reusable units, shuttle crossings, cargo hops, renewals, cargo left 1000 300 300000 9485 244 3
-per link per round, closed cube cap, infinite cube cap, per cargo hop renewal cap 1/1024 640 512 25807570947
-per link per round, closed cube cap, infinite cube cap, per cargo hop renewal cap 1/64 40 32 6440067
-per link per round, closed cube cap, infinite cube cap, per cargo hop renewal cap 1/8 5 4 14739

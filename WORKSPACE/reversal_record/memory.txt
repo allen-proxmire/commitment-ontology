@@ -1,6 +1,0 @@
-Bell signs: max local distance, joint distance, mutual information (nats)
-0.0 1.0 1.386294361
-thermal tag: environment distance, visibility before/after/undo 0.0 1.0 0.0 1.0
-n, per-site distance, joint distance 4 0.25 1
-n, per-site distance, joint distance 32 0.03125 1
-n, per-site distance, joint distance 128 0.0078125 1

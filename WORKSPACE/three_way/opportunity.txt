@@ -1,3 +1,0 @@
-seed N first_two_valid before_pooled extra_window too_late pooled_both flexible_both reserved_both delay extra_width max_error
-228100000 100000 99965 55404 10618 33943 0 55404 66022 0.04301104 0.07107863 3.33e-16
-229100000 100000 99968 55857 10562 33549 0 55857 66419 0.04298008 0.07133518 4.44e-16

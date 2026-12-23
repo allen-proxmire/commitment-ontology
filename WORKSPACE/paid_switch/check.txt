@@ -1,2 +1,0 @@
-earlier lane reproduced for 256 starts
-individual transport and clock checks passed

@@ -1,4 +1,0 @@
-permutations and partitions checked; one-way transitions with a closed destination
-34406 0
-unitary block checks, maximum error 580 2.7e-15
-integer shift: last negative maps to 0 inverse at zero -1

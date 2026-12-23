@@ -1,6 +1,0 @@
-loss, restore, live stationary fraction, live probability at t=5,50 0.2 0.2 0.5 0.56766764 0.5
-loss, restore, live stationary fraction, live probability at t=5,50 0.2 0.01 0.04761905 0.38089309 0.04764527
-loss, restore, live stationary fraction, live probability at t=5,50 0.2 0.0 0.0 0.36787944 4.54e-05
-single permanent closure, extra retained amount, remaining P, total
-0.0 3.0 3.0
-0.01 2.99 3.0

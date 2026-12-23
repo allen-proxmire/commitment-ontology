@@ -1,1 +1,0 @@
-individual transport and clock checks passed

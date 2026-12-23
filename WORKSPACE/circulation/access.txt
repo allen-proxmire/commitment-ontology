@@ -1,6 +1,0 @@
-lag 0 B changed 0 flag changed 0 B accuracy actual/swapped 0.59577353 0.59577353 immediate accuracy 0.84949025 0.84949025
-lag 1 B changed 7844610 flag changed 2011393 B accuracy actual/swapped 0.66410403 0.60838200 immediate accuracy 0.61098607 0.84982891
-lag 2 B changed 7844610 flag changed 2956328 B accuracy actual/swapped 0.79471568 0.60809724 immediate accuracy 0.50077944 0.85026969
-lag 3 B changed 7844610 flag changed 2956328 B accuracy actual/swapped 0.65555748 0.60796864 immediate accuracy 0.50077944 0.85026969
-lag 4 B changed 7844610 flag changed 2956328 B accuracy actual/swapped 0.50133790 0.60801543 immediate accuracy 0.50077944 0.85026969
-lag 5 B changed 7844610 flag changed 2956328 B accuracy actual/swapped 0.50133790 0.60801543 immediate accuracy 0.50077944 0.85026969
