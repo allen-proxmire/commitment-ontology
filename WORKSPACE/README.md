@@ -318,3 +318,5 @@ Work in progress, to be sorted into the results docs, open notes and record.
 - `learning_returns/` tests [what a particle can learn from what comes back](learning_returns/LEARNING.md). Includes the full cost of practice, a physical stop on the route, two neighbours sharing a renewal, and replacement or loss of a neighbour. Existing rules, grades and falsifiers unchanged.
 
 - `local_timing/` tests [what a particle can do with its current supply and cycle](local_timing/LOCAL_TIMING.md). Includes a common route without a dedicated return, causal timing checks, local supply loops and independently timed departures. Existing rules, grades and falsifiers unchanged.
+
+- `supply_information/` measures [what a particle's condition can reveal about its neighbour](supply_information/SUPPLY.md). Includes predictive information from supply, cycle progress and refill timing, changing travel distances, working replacements and release triggered by a local stock decrease. Existing rules, grades and falsifiers unchanged.
